@@ -1,19 +1,79 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T10:12:58.010Z",
-  "checkedAt": 1795860778010,
+  "generatedAt": "2026-11-28T18:50:54.839Z",
+  "checkedAt": 1795891854839,
   "data": [
+    {
+      "headline": "盤中速報 - TLM大跌8.54%，報0.00092美元",
+      "link": "https://news.cnyes.com/news/id/6674630",
+      "publishedAt": 1795890019000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1795891854839
+    },
+    {
+      "headline": "2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1",
+      "link": "https://news.cnyes.com/news/id/6674608",
+      "publishedAt": 1795881670000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台灣政經"
+      ],
+      "fetchedAt": 1795891854839
+    },
+    {
+      "headline": "輝達股價面臨劇烈波動！黃仁勳將出席國會聽證、Dan Ives：全世界都在關注",
+      "link": "https://news.cnyes.com/news/id/6674395",
+      "publishedAt": 1795871405000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1795891854839
+    },
+    {
+      "headline": "黃仁勳深陷調查風暴恐缺席輝達GTC！大會首次落地華盛頓、算力商機與美國戰略成焦點",
+      "link": "https://news.cnyes.com/news/id/6674394",
+      "publishedAt": 1795867805000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1795891854839
+    },
+    {
+      "headline": "SpaceX不需要贏AI競賽也能斬獲「最大財富」！出租32.5萬顆輝達晶片給Anthropic、布局AI算力商機",
+      "link": "https://news.cnyes.com/news/id/6674397",
+      "publishedAt": 1795864204000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1795891854839
+    },
     {
       "headline": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
       "link": "https://news.cnyes.com/news/id/6674396",
       "publishedAt": 1795860605000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過17.41億美元，BETA(BETA)24小時漲幅達64%",
@@ -25,7 +85,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "野村重申「這幾檔」台股「買入」評級！看好2027年AI伺服器市場、上調營收預估",
@@ -37,7 +97,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - TLM大漲9.78%，報0.00103美元",
@@ -49,7 +109,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - KAVA大漲18.66%，報0.029美元",
@@ -61,7 +121,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "伸興、程泰集團達成董事提名共識 程泰獲1席",
@@ -73,7 +133,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "英國啟動冷戰後最大戰時動員準備！10萬預備役收通知、歐洲多國加速備戰",
@@ -85,7 +145,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "〈第一金法說〉AI重點筆記2026/11/27",
@@ -97,7 +157,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "美國空軍核心雲端平台Cloud One遭駭！軍機作戰、彈藥庫存資料恐面臨風險",
@@ -109,7 +169,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "一地雞毛！上市地位將被取消 恆大汽車造車黃粱一夢",
@@ -121,10 +181,10 @@
       "categories": [
         "大陸政經"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
-      "headline": "熱門股〉貿聯-KY獲利創高、展望正向 投信11月來大買力挺周漲29%",
+      "headline": "〈熱門股〉貿聯-KY獲利創高、展望正向 投信11月來大買力挺周漲29%",
       "link": "https://news.cnyes.com/news/id/6674416",
       "publishedAt": 1795840854000,
       "source": "鉅亨頭條",
@@ -133,7 +193,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - KAVA大漲8.14%，報0.027美元",
@@ -145,7 +205,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "〈熱門股〉王品成資金避風港 穩居觀光餐旅股王",
@@ -157,7 +217,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "黃仁勳回鍋輝達CEO台股噴漲3310點創紀錄、富邦006208分割投票、融資維持率120%上路 本周大事回顧",
@@ -169,7 +229,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "〈台新新光金法說〉AI重點筆記2026/11/27",
@@ -181,7 +241,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "〈國泰金法說〉AI重點筆記2026/11/27",
@@ -193,7 +253,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過19.39億美元，BETA(BETA)24小時漲幅達64%",
@@ -205,7 +265,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "〈熱門股〉健策三片式均熱片明年量產 周漲逾3成",
@@ -217,7 +277,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "前高盛策略師警告：風險資產將全面崩跌 逼得Fed 12月放棄升息",
@@ -229,7 +289,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "〈熱門股〉川湖獲法人力挺谷底反彈周漲逾3成 新廠擴建時程提前2年",
@@ -241,7 +301,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "高利率壓垮房市！冰島待售新公寓年增85% 建商新案急喊卡",
@@ -253,7 +313,7 @@
       "categories": [
         "歐亞股"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元",
@@ -265,7 +325,7 @@
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：元大金(2885-TW)目標價調降至70元，幅度約5.41%",
@@ -277,7 +337,7 @@
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：第一金(2892-TW)目標價調升至40元，幅度約8.11%",
@@ -289,7 +349,7 @@
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "〈美股盤後〉AI強勢回血！標普創2025年4月來最佳單周 Sandisk飆16% Anthropic重返IPO價",
@@ -301,7 +361,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Madrigal Pharmaceuticals Inc(MDGL-US)EPS預估下修至-2.05元，預估目標價為665.00元",
@@ -313,7 +373,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Regency Centers公司(REG-US)EPS預估下修至2.32元，預估目標價為84.50元",
@@ -325,7 +385,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：KRC臨時(KIM-US)EPS預估上修至1.03元，預估目標價為26.50元",
@@ -337,7 +397,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：布里克斯摩爾房地產集團(BRX-US)EPS預估上修至1.2元，預估目標價為33.50元",
@@ -349,7 +409,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - 和康電訊(MTSI-US)大漲5.29%，報210.52美元",
@@ -361,7 +421,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - 科磊(KLAC-US)大漲5.01%，報140.93美元",
@@ -373,7 +433,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - 泰瑞達(TER-US)大漲5.36%，報223.53美元",
@@ -385,7 +445,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - 芯源系統(MPWR-US)大漲5.18%，報1256.47美元",
@@ -397,7 +457,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - 英特爾(INTC-US)大漲5.33%，報57.38美元",
@@ -409,7 +469,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     },
     {
       "headline": "盤中速報 - 英特格(ENTG-US)大漲5.09%，報134.9美元",
@@ -421,67 +481,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1795860778010
-    },
-    {
-      "headline": "盤中速報 - 萊迪思半導體(LSCC-US)大漲5.02%，報103.16美元",
-      "link": "https://news.cnyes.com/news/id/6674220",
-      "publishedAt": 1795799139000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1795860778010
-    },
-    {
-      "headline": "盤中速報 - 安森美半導體(ON-US)大漲5.02%，報65.62美元",
-      "link": "https://news.cnyes.com/news/id/6674216",
-      "publishedAt": 1795798183000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1795860778010
-    },
-    {
-      "headline": "盤中速報 - 大零幣大漲8.01%，報754.1美元",
-      "link": "https://news.cnyes.com/news/id/6674212",
-      "publishedAt": 1795797325000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1795860778010
-    },
-    {
-      "headline": "盤中速報 - 高通(QCOM-US)大漲5.06%，報177.2美元",
-      "link": "https://news.cnyes.com/news/id/6674211",
-      "publishedAt": 1795797322000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1795860778010
-    },
-    {
-      "headline": "盤中速報 - FET大漲8.77%，報0.1265美元",
-      "link": "https://news.cnyes.com/news/id/6674205",
-      "publishedAt": 1795795522000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1795860778010
+      "fetchedAt": 1795891854839
     }
   ],
   "failedSources": [],
