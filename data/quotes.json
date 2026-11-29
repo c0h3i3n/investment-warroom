@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-29T17:40:46.351248+00:00",
-  "generatedAt": "2026-11-29T17:40:46.351248+00:00",
+  "timestamp": "2026-11-29T23:59:00.643657+00:00",
+  "generatedAt": "2026-11-29T23:59:00.643657+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-11-30",
-    "attemptedAt": 1795974044324,
+    "attemptedAt": 1795996738222,
     "annual": {
       "year": 2026,
       "closed": [
@@ -33,7 +33,7 @@
         "2026-10-26",
         "2026-12-25"
       ],
-      "checkedAt": 1795891833461,
+      "checkedAt": 1795996738222,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     },
     "annuals": {
@@ -65,7 +65,7 @@
           "2026-10-26",
           "2026-12-25"
         ],
-        "checkedAt": 1795891833461,
+        "checkedAt": 1795996738222,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       },
       "2027": {
@@ -99,7 +99,7 @@
           "2027-12-25",
           "2027-12-31"
         ],
-        "checkedAt": 1795943859686,
+        "checkedAt": 1795996738222,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       }
     },
@@ -116,37 +116,30 @@
         "scope": "TAIFEX",
         "reason": "因薔琵颱風來襲，115年10月23日(星期五)臺灣期貨交易所集中交易市場休市1日(包含一般交易時段及盤後交易時段)，店頭集中結算業務暫停營業1日",
         "source": "https://www.taifex.com.tw/cht/index"
-      },
-      {
-        "date": "2026-07-10",
-        "scope": "TW",
-        "reason": "臺灣證券交易所集中交易市場115年7月10日休市一天",
-        "source": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d69ef76943019f46cb86bf0111",
-        "publishedAt": 1783599060000
       }
     ],
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1795974044324,
+        "checkedAt": 1795996738222,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1795974044324,
+        "checkedAt": 1795996738222,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1795974044324,
+        "checkedAt": 1795996738222,
         "error": null
       }
     },
     "preload": {
       "year": 2027,
       "status": "ready",
-      "attemptedAt": 1795943859686,
-      "verifiedAt": 1795943859686,
+      "attemptedAt": 1795996738222,
+      "verifiedAt": 1795996738222,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     }
   },
@@ -157,8 +150,8 @@
       "price": 92.4,
       "change": -0.45,
       "changePct": -0.48,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:01+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -167,8 +160,8 @@
       "price": 2180.0,
       "change": 35.0,
       "changePct": 1.63,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:02+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -177,8 +170,8 @@
       "price": 26.53,
       "change": -0.11,
       "changePct": -0.41,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:02+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -187,8 +180,8 @@
       "price": 29.26,
       "change": -0.26,
       "changePct": -0.88,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:02+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -197,8 +190,8 @@
       "price": 22.89,
       "change": -0.18,
       "changePct": -0.78,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:06+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -207,8 +200,8 @@
       "price": 15.79,
       "change": -0.04,
       "changePct": -0.25,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:26+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -217,8 +210,8 @@
       "price": 14.26,
       "change": -0.05,
       "changePct": -0.35,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:26+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -227,8 +220,8 @@
       "price": 12.25,
       "change": 0.19,
       "changePct": 1.58,
-      "asOf": "2026-11-27T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-11-27T05:30:27+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
