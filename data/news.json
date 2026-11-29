@@ -1,8 +1,128 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T08:38:18.453Z",
-  "checkedAt": 1795941498453,
+  "generatedAt": "2026-11-29T17:40:53.837Z",
+  "checkedAt": 1795974053837,
   "data": [
+    {
+      "headline": "遭外媒點名GB300流入中國 技嘉重訊澄清去年底銷往馬來西亞且合法合規",
+      "link": "https://news.cnyes.com/news/id/6674944",
+      "publishedAt": 1795965407000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "Claude遭控「暗中」干擾AI研究！擅改訓練參數浪費數天GPU算力、Anthropic陷信任危機",
+      "link": "https://news.cnyes.com/news/id/6674813",
+      "publishedAt": 1795960804000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "〈熱門股〉南亞搭上國安列車起飛 外資連5賣仍周漲17%",
+      "link": "https://news.cnyes.com/news/id/6674923",
+      "publishedAt": 1795960695000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "本週操盤筆記：美國非農就業報告、黃仁勳聽證會、邁威爾財報",
+      "link": "https://news.cnyes.com/news/id/6674347",
+      "publishedAt": 1795960203000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "德州急恢復1800項數據中心審批！SpaceX 240億美元設施獲准、新州長上任恐祭停建令",
+      "link": "https://news.cnyes.com/news/id/6674766",
+      "publishedAt": 1795957805000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "PCB供應緊張恐延續至2028年！AI伺服器需求引爆 玻璃布、銅箔、鑽針都吃緊",
+      "link": "https://news.cnyes.com/news/id/6674728",
+      "publishedAt": 1795954204000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "歐亞股"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "AI或已在密碼學取得重大突破！專家示警銀行交易與機密通訊最快數月內面臨風險",
+      "link": "https://news.cnyes.com/news/id/6674724",
+      "publishedAt": 1795950602000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "三星進軍人形機器人！明年1月CES將首度展示、布局AI工廠與機器人市場",
+      "link": "https://news.cnyes.com/news/id/6674742",
+      "publishedAt": 1795947002000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "歐亞股"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "大選與公投案落幕 工商協進會籲朝野良性協作、中央地方攜手拚經濟",
+      "link": "https://news.cnyes.com/news/id/6674867",
+      "publishedAt": 1795946469000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "鉅亨買幣速報 - 比特幣(BTC)24小時成交量超過5.76億美元，BETA(BETA)24小時漲幅達64%",
+      "link": "https://news.cnyes.com/news/id/6674862",
+      "publishedAt": 1795943721000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1795974053837
+    },
     {
       "headline": "馬斯克震怒！星鏈遭伊朗用於軍事行動、美軍也違規使用低價星盾服務",
       "link": "https://news.cnyes.com/news/id/6674726",
@@ -13,7 +133,31 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1795941498453
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "盤中速報 - KAVA大跌9.27%，報0.027美元",
+      "link": "https://news.cnyes.com/news/id/6674817",
+      "publishedAt": 1795935020000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "盤中速報 - TLM大跌9.64%，報0.00091美元",
+      "link": "https://news.cnyes.com/news/id/6674807",
+      "publishedAt": 1795933219000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "烏克蘭、歐洲要求將川普女婿踢出談判團隊！稱讚普丁是「政治大師」、批俄烏戰爭是代理人戰爭惹議",
@@ -25,7 +169,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1795941498453
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "納坦雅胡讓步！同意與艾森科特輪流出任以色列總理、由對手率先執政",
@@ -37,7 +181,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1795941498453
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵",
@@ -49,7 +193,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795941498453
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "「存金」更便利！臺銀首創數位帳戶與黃金存摺線上同步申辦 再抽萬元回饋",
@@ -61,7 +205,19 @@
       "categories": [
         "銀行"
       ],
-      "fetchedAt": 1795941498453
+      "fetchedAt": 1795974053837
+    },
+    {
+      "headline": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過7.84億美元，BETA(BETA)24小時漲幅達64%",
+      "link": "https://news.cnyes.com/news/id/6674713",
+      "publishedAt": 1795918517000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "SpaceX百萬衛星計畫獲准點火 台系網通廠啟碁、友訊、耀登全面受惠",
@@ -73,7 +229,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1795941498453
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "盤中速報 - TLM大跌8.54%，報0.00092美元",
@@ -85,7 +241,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1795891854839
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1",
@@ -97,7 +253,7 @@
       "categories": [
         "台灣政經"
       ],
-      "fetchedAt": 1795941498453
+      "fetchedAt": 1795974053837
     },
     {
       "headline": "輝達股價面臨劇烈波動！黃仁勳將出席國會聽證、Dan Ives：全世界都在關注",
@@ -324,162 +480,6 @@
       "feedRegion": "INTL",
       "categories": [
         "台股新聞"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過19.39億美元，BETA(BETA)24小時漲幅達64%",
-      "link": "https://news.cnyes.com/news/id/6674363",
-      "publishedAt": 1795832120000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1795891854839
-    },
-    {
-      "headline": "〈熱門股〉健策三片式均熱片明年量產 周漲逾3成",
-      "link": "https://news.cnyes.com/news/id/6674169",
-      "publishedAt": 1795831806000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "前高盛策略師警告：風險資產將全面崩跌 逼得Fed 12月放棄升息",
-      "link": "https://news.cnyes.com/news/id/6673731",
-      "publishedAt": 1795831805000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "〈熱門股〉川湖獲法人力挺谷底反彈周漲逾3成 新廠擴建時程提前2年",
-      "link": "https://news.cnyes.com/news/id/6674232",
-      "publishedAt": 1795831206000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "高利率壓垮房市！冰島待售新公寓年增85% 建商新案急喊卡",
-      "link": "https://news.cnyes.com/news/id/6671670",
-      "publishedAt": 1795831205000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "歐亞股"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元",
-      "link": "https://news.cnyes.com/news/id/6674323",
-      "publishedAt": 1795824675000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：元大金(2885-TW)目標價調降至70元，幅度約5.41%",
-      "link": "https://news.cnyes.com/news/id/6674322",
-      "publishedAt": 1795824651000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：第一金(2892-TW)目標價調升至40元，幅度約8.11%",
-      "link": "https://news.cnyes.com/news/id/6674321",
-      "publishedAt": 1795824620000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "〈美股盤後〉AI強勢回血！標普創2025年4月來最佳單周 Sandisk飆16% Anthropic重返IPO價",
-      "link": "https://news.cnyes.com/news/id/6674256",
-      "publishedAt": 1795810802000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：Madrigal Pharmaceuticals Inc(MDGL-US)EPS預估下修至-2.05元，預估目標價為665.00元",
-      "link": "https://news.cnyes.com/news/id/6674275",
-      "publishedAt": 1795810532000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：Regency Centers公司(REG-US)EPS預估下修至2.32元，預估目標價為84.50元",
-      "link": "https://news.cnyes.com/news/id/6674249",
-      "publishedAt": 1795803340000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：KRC臨時(KIM-US)EPS預估上修至1.03元，預估目標價為26.50元",
-      "link": "https://news.cnyes.com/news/id/6674248",
-      "publishedAt": 1795803337000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1795941498453
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：布里克斯摩爾房地產集團(BRX-US)EPS預估上修至1.2元，預估目標價為33.50元",
-      "link": "https://news.cnyes.com/news/id/6674247",
-      "publishedAt": 1795803335000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
       ],
       "fetchedAt": 1795941498453
     }
