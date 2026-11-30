@@ -1,8 +1,80 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T07:57:27.469Z",
-  "checkedAt": 1796025447469,
+  "generatedAt": "2026-11-30T08:42:59.430Z",
+  "checkedAt": 1796028179430,
   "data": [
+    {
+      "headline": "〈港股盤後〉價量齊揚 物理AI與硬體股全線爆發 恒指上漲0.9%",
+      "link": "https://news.cnyes.com/news/id/6675576",
+      "publishedAt": 1796027742000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "港股"
+      ],
+      "fetchedAt": 1796028179430
+    },
+    {
+      "headline": "〈陸股盤後〉滬指連三紅 11月漲逾2% 終止月線二連黑",
+      "link": "https://news.cnyes.com/news/id/6675481",
+      "publishedAt": 1796027460000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "歐亞股"
+      ],
+      "fetchedAt": 1796028179430
+    },
+    {
+      "headline": "只隔9天！00後華人創辦的AI新創 宣布突破黎曼猜想「升級版」",
+      "link": "https://news.cnyes.com/news/id/6675441",
+      "publishedAt": 1796026814000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796028179430
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：健策(3653-TW)目標價調降至8650元，幅度約4.16%",
+      "link": "https://news.cnyes.com/news/id/6675564",
+      "publishedAt": 1796026221000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1796028179430
+    },
+    {
+      "headline": "菱生積極擴產明年Q1淡季落底 Q2隨記憶體客戶拉貨重返成長",
+      "link": "https://news.cnyes.com/news/id/6675562",
+      "publishedAt": 1796026205000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796028179430
+    },
+    {
+      "headline": "回國創業、把Kimi做成美國頂尖AI的勁敵 中國AI人才為何愈來愈想回家？",
+      "link": "https://news.cnyes.com/news/id/6675442",
+      "publishedAt": 1796026204000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "大陸政經"
+      ],
+      "fetchedAt": 1796028179430
+    },
     {
       "headline": "佳宸12/1登錄興櫃、參考價千元創紀錄 訂單看到明年Q4",
       "link": "https://news.cnyes.com/news/id/6675528",
@@ -13,7 +85,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "南韓直播主展開iPhone Duo竟當場爆裂！蘋果售後政策轉彎、中國市場銷量預測腰斬",
@@ -25,7 +97,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "接受密集調查 黃仁勳預計首度缺席GTC DC大會",
@@ -37,7 +109,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "長江儲存搶下中國NAND龍頭 三星、SK海力士加快升級中國廠",
@@ -49,7 +121,7 @@
       "categories": [
         "A股"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "智賦科12/1登錄興櫃 兩大AI應用動能延續推升明年營運",
@@ -61,7 +133,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "台股強彈外資歸隊補貨342億 三大法人聯手買超528.81億元",
@@ -73,7 +145,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "〈台股盤後〉台股百花齊放狂飆1811點創第4大漲點 衝上4萬1千點收復月年線",
@@ -85,7 +157,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "AI榮景現「致命弱點」！《大賣空》艾斯曼：三大雲端巨頭七成AI收入 都靠OpenAI與Anthropic撐",
@@ -97,7 +169,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "川普：美國因為黃仁勳才在晶片領先 其價值就像洋基傳奇貝比魯斯",
@@ -109,7 +181,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "從蘋果挖來不到2年 LV中國業績下滑、傳總裁將遭撤換",
@@ -121,7 +193,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "21位頂尖密碼學家聯手成立CIRG 正面回應AI破解加密演算法傳言",
@@ -133,7 +205,7 @@
       "categories": [
         "幣圈"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "以色列組閣談了2小時仍破局 納坦雅胡輪值總理夢碎",
@@ -145,7 +217,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "伊朗貨幣創史低！最高國安官員警告：美若再開戰 伊朗將掀本世紀最大經濟危機 最新反制工具是「它」",
@@ -157,7 +229,7 @@
       "categories": [
         "外匯"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "SpaceX怒批《華郵》報導失實！否認伊朗利用星鏈攻擊美軍",
@@ -169,7 +241,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "川普致電後輝達回聘黃仁勳 美眾議員質疑存在個人財政利益衝突",
@@ -181,7 +253,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "〈財委會質詢〉彭金隆：處置股檢討最快年底公布 2027關鍵字選「鑫」期許三業共榮",
@@ -193,7 +265,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "〈焦點股〉光通訊超過10檔亮燈漲停 受惠AI伺服器升級高速光模組",
@@ -205,7 +277,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "墨石資本旗下 Datou Holding 獲 Nasdaq 核准保留「DATO」交易代碼",
@@ -217,7 +289,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "台股回神！百萬股東ETF誰最會漲？00981A近一周狂飆16.15%奪冠",
@@ -229,7 +301,7 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "歷史數據敲警鐘！華爾街分析師：美股在升息周期反彈 更容易演變成「二次探底」",
@@ -241,7 +313,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元",
@@ -253,7 +325,7 @@
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "健康幣兌換開跑！12月1日新制一表看 11項癌症與血脂新藥納健保",
@@ -265,7 +337,7 @@
       "categories": [
         "台灣政經"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "盤中速報 - 集中市場加權指數上漲1597.71點至40905.79點，漲幅4.06%",
@@ -277,7 +349,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "正德看明年散裝市況 「運價更具波動性」",
@@ -289,7 +361,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "AI行業好日子要到頭了？輝達未來3天迎四場關鍵事件 黃仁勳國會作證牽動AI交易",
@@ -301,7 +373,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "台灣10月製造業連亮第6顆黃紅燈 超過3成業者亮繁榮紅燈",
@@ -313,7 +385,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "高利率尾聲還要追長債？00992B鎖定7%以上高票息，短天期非投等債更有機會？",
@@ -325,7 +397,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "鎧俠攜輝達驗證SSD直連GPU 瞄準AI記憶體擴容新戰場",
@@ -337,7 +409,7 @@
       "categories": [
         "歐亞股"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "〈台股開盤〉選後台積領軍電子股反攻 早盤漲逾1,300點站回4萬 光通訊、ASIC走強",
@@ -349,7 +421,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "技嘉強調GB300合法出口馬來西亞並啟動追查 美方禁令不影響庫存與明年成長動能",
@@ -361,7 +433,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "美元指數攀高湧換匯潮！合庫雙幣優利定存 美元最高4.2%澳幣4.05%",
@@ -373,7 +445,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "盤中速報 - 櫃買市場加權指數上漲11.44點至297.21點，漲幅4%",
@@ -385,7 +457,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "盤中速報 - 集中市場加權指數上漲1222.24點至40530.32點，漲幅3.11%",
@@ -397,7 +469,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     },
     {
       "headline": "盤中速報 - 櫃買市場加權指數上漲10.29點至296.06點，漲幅3.6%",
@@ -409,79 +481,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1796025447469
-    },
-    {
-      "headline": "盤中速報 - 集中市場加權指數上漲960.19點至40268.27點，漲幅2.44%",
-      "link": "https://news.cnyes.com/news/id/6675080",
-      "publishedAt": 1796000434000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1796025447469
-    },
-    {
-      "headline": "盤中速報 - 櫃買市場加權指數上漲5.95點至291.72點，漲幅2.08%",
-      "link": "https://news.cnyes.com/news/id/6675079",
-      "publishedAt": 1796000433000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1796025447469
-    },
-    {
-      "headline": "12月有「紅包行情」？台股上漲機率破8成 主動式ETF反彈逾13%完勝大盤",
-      "link": "https://news.cnyes.com/news/id/6674957",
-      "publishedAt": 1795998604000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "ETF"
-      ],
-      "fetchedAt": 1796025447469
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：豐泰(9910-TW)EPS預估下修至4.03元，預估目標價為57.5元",
-      "link": "https://news.cnyes.com/news/id/6675020",
-      "publishedAt": 1795997461000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1796025447469
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.9元，預估目標價為127.1元",
-      "link": "https://news.cnyes.com/news/id/6675019",
-      "publishedAt": 1795997460000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1796025447469
-    },
-    {
-      "headline": "〈台股風向球〉連環套誰解？脫離最壞狀況的轉折看一訊號",
-      "link": "https://news.cnyes.com/news/id/6674983",
-      "publishedAt": 1795993575000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796025447469
+      "fetchedAt": 1796028179430
     }
   ],
   "failedSources": [],
