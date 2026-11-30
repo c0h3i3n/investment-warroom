@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-29T23:59:00.643657+00:00",
-  "generatedAt": "2026-11-29T23:59:00.643657+00:00",
+  "timestamp": "2026-11-30T07:57:17.796314+00:00",
+  "generatedAt": "2026-11-30T07:57:17.796314+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-11-30",
-    "attemptedAt": 1795996738222,
+    "attemptedAt": 1796025436130,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,17 +121,17 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1795996738222,
+        "checkedAt": 1796025436130,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1795996738222,
+        "checkedAt": 1796025436130,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1795996738222,
+        "checkedAt": 1796025436130,
         "error": null
       }
     },
@@ -147,81 +147,81 @@
     {
       "symbol": "0050.TW",
       "name": "",
-      "price": 92.4,
-      "change": -0.45,
-      "changePct": -0.48,
-      "asOf": "2026-11-27T05:30:01+00:00",
-      "source": "Yahoo Finance",
+      "price": 96.9,
+      "change": 4.5,
+      "changePct": 4.87,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "2330.TW",
       "name": "",
-      "price": 2180.0,
-      "change": 35.0,
-      "changePct": 1.63,
-      "asOf": "2026-11-27T05:30:02+00:00",
-      "source": "Yahoo Finance",
+      "price": 2280.0,
+      "change": 100.0,
+      "changePct": 4.59,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00679B.TW",
       "name": "",
-      "price": 26.53,
-      "change": -0.11,
-      "changePct": -0.41,
-      "asOf": "2026-11-27T05:30:02+00:00",
-      "source": "Yahoo Finance",
+      "price": 26.37,
+      "change": -0.16,
+      "changePct": -0.6,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00878.TW",
       "name": "",
-      "price": 29.26,
-      "change": -0.26,
-      "changePct": -0.88,
-      "asOf": "2026-11-27T05:30:02+00:00",
-      "source": "Yahoo Finance",
+      "price": 29.84,
+      "change": 0.58,
+      "changePct": 1.98,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00929.TW",
       "name": "",
-      "price": 22.89,
-      "change": -0.18,
-      "changePct": -0.78,
-      "asOf": "2026-11-27T05:30:06+00:00",
-      "source": "Yahoo Finance",
+      "price": 23.45,
+      "change": 0.56,
+      "changePct": 2.45,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00933B.TW",
       "name": "",
-      "price": 15.79,
-      "change": -0.04,
-      "changePct": -0.25,
-      "asOf": "2026-11-27T05:30:26+00:00",
-      "source": "Yahoo Finance",
+      "price": 15.76,
+      "change": -0.03,
+      "changePct": -0.19,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00937B.TW",
       "name": "",
-      "price": 14.26,
-      "change": -0.05,
-      "changePct": -0.35,
-      "asOf": "2026-11-27T05:30:26+00:00",
-      "source": "Yahoo Finance",
+      "price": 14.24,
+      "change": -0.02,
+      "changePct": -0.14,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "009800.TW",
       "name": "",
-      "price": 12.25,
-      "change": 0.19,
-      "changePct": 1.58,
-      "asOf": "2026-11-27T05:30:27+00:00",
-      "source": "Yahoo Finance",
+      "price": 12.37,
+      "change": 0.12,
+      "changePct": 0.98,
+      "asOf": "2026-11-30T06:30:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
