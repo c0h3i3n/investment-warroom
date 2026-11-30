@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30T21:16:14.064Z",
-  "expiresAt": "2026-11-30T22:01:14.064Z",
+  "checkedAt": "2026-11-30T23:16:09.895Z",
+  "expiresAt": "2026-12-01T00:01:09.895Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -299,7 +299,7 @@
     {
       "id": "quote:ORCL:time",
       "status": "pass",
-      "message": "ORCL 來源時間 2026-11-30T21:00:00.000Z／交易日檢查"
+      "message": "ORCL 來源時間 2026-11-30T21:03:34.000Z／交易日檢查"
     },
     {
       "id": "quote:ORCL:change",
@@ -339,7 +339,7 @@
     {
       "id": "quote:^GSPC:time",
       "status": "pass",
-      "message": "^GSPC 來源時間 2026-11-30T21:15:45.000Z／交易日檢查"
+      "message": "^GSPC 來源時間 2026-11-30T21:41:30.000Z／交易日檢查"
     },
     {
       "id": "quote:^GSPC:change",
@@ -349,7 +349,7 @@
     {
       "id": "quote:^IXIC:time",
       "status": "pass",
-      "message": "^IXIC 來源時間 2026-11-30T21:15:36.000Z／交易日檢查"
+      "message": "^IXIC 來源時間 2026-11-30T22:16:01.000Z／交易日檢查"
     },
     {
       "id": "quote:^IXIC:change",
@@ -359,7 +359,7 @@
     {
       "id": "quote:^SOX:time",
       "status": "pass",
-      "message": "^SOX 來源時間 2026-11-30T21:15:43.000Z／交易日檢查"
+      "message": "^SOX 來源時間 2026-11-30T22:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^SOX:change",
@@ -803,8 +803,9 @@
     },
     {
       "id": "sessions:ANET:post",
-      "status": "pass",
-      "message": "ANET 盤後報價類型、時間與時段邊界"
+      "status": "pending",
+      "message": "ANET 盤後報價類型、時間與時段邊界",
+      "occurrences": 1
     },
     {
       "id": "sessions:ANET:baseline",
@@ -914,13 +915,12 @@
     {
       "id": "sessions:ORCL:baseline",
       "status": "pass",
-      "message": "ORCL 盤後基準應為正常盤 110.428，實際 110.428"
+      "message": "ORCL 盤後基準應為正常盤 110.44，實際 110.44"
     },
     {
       "id": "sessions:ORCL:compare",
-      "status": "pending",
-      "message": "ORCL 同來源時間：自選股 110.44／正常盤 110.428",
-      "occurrences": 1
+      "status": "pass",
+      "message": "ORCL 同來源時間：自選股 110.44／正常盤 110.44"
     },
     {
       "id": "sessions:ORCL:previous-close",
