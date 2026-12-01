@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-11-30T21:14:54.114690+00:00",
-  "generatedAt": "2026-11-30T21:14:54.114690+00:00",
+  "timestamp": "2026-12-01T10:42:39.175045+00:00",
+  "generatedAt": "2026-12-01T10:42:39.175045+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-01",
-    "attemptedAt": 1796073292080,
+    "attemptedAt": 1796121757611,
     "annual": {
       "year": 2026,
       "closed": [
@@ -33,7 +33,7 @@
         "2026-10-26",
         "2026-12-25"
       ],
-      "checkedAt": 1795996738222,
+      "checkedAt": 1796121757611,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     },
     "annuals": {
@@ -65,7 +65,7 @@
           "2026-10-26",
           "2026-12-25"
         ],
-        "checkedAt": 1795996738222,
+        "checkedAt": 1796121757611,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       },
       "2027": {
@@ -99,7 +99,7 @@
           "2027-12-25",
           "2027-12-31"
         ],
-        "checkedAt": 1795996738222,
+        "checkedAt": 1796121757611,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       }
     },
@@ -121,25 +121,25 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1796073292080,
+        "checkedAt": 1796121757611,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1796073292080,
+        "checkedAt": 1796121757611,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1796073292080,
+        "checkedAt": 1796121757611,
         "error": null
       }
     },
     "preload": {
       "year": 2027,
       "status": "ready",
-      "attemptedAt": 1795996738222,
-      "verifiedAt": 1795996738222,
+      "attemptedAt": 1796121757611,
+      "verifiedAt": 1796121757611,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     }
   },
@@ -147,10 +147,10 @@
     {
       "symbol": "0050.TW",
       "name": "",
-      "price": 96.9,
-      "change": 4.5,
-      "changePct": 4.87,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "price": 97.9,
+      "change": 1.0,
+      "changePct": 1.03,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -158,69 +158,69 @@
       "symbol": "2330.TW",
       "name": "",
       "price": 2280.0,
-      "change": 100.0,
-      "changePct": 4.59,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "change": 0.0,
+      "changePct": 0.0,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00679B.TW",
       "name": "",
-      "price": 26.37,
-      "change": -0.16,
-      "changePct": -0.6,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "price": 26.23,
+      "change": -0.14,
+      "changePct": -0.53,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00878.TW",
       "name": "",
-      "price": 29.84,
-      "change": 0.58,
-      "changePct": 1.98,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "price": 29.97,
+      "change": 0.13,
+      "changePct": 0.44,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00929.TW",
       "name": "",
-      "price": 23.45,
-      "change": 0.56,
-      "changePct": 2.45,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "price": 23.72,
+      "change": 0.27,
+      "changePct": 1.15,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00933B.TW",
       "name": "",
-      "price": 15.76,
-      "change": -0.03,
-      "changePct": -0.19,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "price": 15.7,
+      "change": -0.06,
+      "changePct": -0.38,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "00937B.TW",
       "name": "",
-      "price": 14.24,
-      "change": -0.02,
-      "changePct": -0.14,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "price": 14.2,
+      "change": -0.04,
+      "changePct": -0.28,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
       "symbol": "009800.TW",
       "name": "",
-      "price": 12.37,
-      "change": 0.12,
-      "changePct": 0.98,
-      "asOf": "2026-11-30T06:30:00+00:00",
+      "price": 12.4,
+      "change": 0.03,
+      "changePct": 0.24,
+      "asOf": "2026-12-01T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -250,7 +250,7 @@
       "price": 365.37,
       "change": 12.03,
       "changePct": 3.4,
-      "asOf": "2026-11-30T21:00:00+00:00",
+      "asOf": "2026-11-30T21:00:02+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -350,7 +350,7 @@
       "price": 182.13,
       "change": 7.4,
       "changePct": 4.24,
-      "asOf": "2026-11-30T20:59:59+00:00",
+      "asOf": "2026-11-30T21:00:03+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -360,7 +360,7 @@
       "price": 187.74,
       "change": 9.03,
       "changePct": 5.05,
-      "asOf": "2026-11-30T21:00:00+00:00",
+      "asOf": "2026-11-30T21:00:03+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -380,7 +380,7 @@
       "price": 110.44,
       "change": 3.31,
       "changePct": 3.09,
-      "asOf": "2026-11-30T21:00:00+00:00",
+      "asOf": "2026-11-30T21:03:34+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
