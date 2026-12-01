@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T11:33:57.021Z",
-  "expiresAt": "2026-12-01T12:18:57.021Z",
-  "status": "pending",
+  "checkedAt": "2026-12-01T11:54:45.487Z",
+  "expiresAt": "2026-12-01T12:39:45.487Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 97,
     "skip": 17,
-    "pending": 1,
-    "warning": 0
+    "pending": 0,
+    "warning": 1
   },
   "checks": [
     {
@@ -553,9 +553,9 @@
     },
     {
       "id": "sessions:ANET:pre",
-      "status": "pending",
+      "status": "warning",
       "message": "ANET 盤前報價類型、時間與時段邊界",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "sessions:ANET:compare",
