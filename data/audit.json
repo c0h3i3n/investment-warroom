@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T18:15:46.410Z",
-  "expiresAt": "2026-12-02T19:00:46.410Z",
-  "status": "partial",
+  "checkedAt": "2026-12-02T21:44:51.308Z",
+  "expiresAt": "2026-12-02T22:29:51.308Z",
+  "status": "ok",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,8 +40,8 @@
     ]
   },
   "counts": {
-    "pass": 117,
-    "skip": 17,
+    "pass": 185,
+    "skip": 0,
     "pending": 0,
     "warning": 0
   },
@@ -149,7 +149,7 @@
     {
       "id": "quote:SPCX:time",
       "status": "pass",
-      "message": "SPCX 來源時間 2026-12-02T18:10:44.000Z／交易日檢查"
+      "message": "SPCX 來源時間 2026-12-02T21:00:00.000Z／交易日檢查"
     },
     {
       "id": "quote:SPCX:change",
@@ -159,7 +159,7 @@
     {
       "id": "quote:NVDA:time",
       "status": "pass",
-      "message": "NVDA 來源時間 2026-12-02T18:10:45.000Z／交易日檢查"
+      "message": "NVDA 來源時間 2026-12-02T21:00:00.000Z／交易日檢查"
     },
     {
       "id": "quote:NVDA:change",
@@ -169,7 +169,7 @@
     {
       "id": "quote:TSM:time",
       "status": "pass",
-      "message": "TSM 來源時間 2026-12-02T18:10:36.000Z／交易日檢查"
+      "message": "TSM 來源時間 2026-12-02T21:00:02.000Z／交易日檢查"
     },
     {
       "id": "quote:TSM:change",
@@ -179,7 +179,7 @@
     {
       "id": "quote:TSLA:time",
       "status": "pass",
-      "message": "TSLA 來源時間 2026-12-02T18:10:45.000Z／交易日檢查"
+      "message": "TSLA 來源時間 2026-12-02T21:00:00.000Z／交易日檢查"
     },
     {
       "id": "quote:TSLA:change",
@@ -189,7 +189,7 @@
     {
       "id": "quote:MSFT:time",
       "status": "pass",
-      "message": "MSFT 來源時間 2026-12-02T18:10:42.000Z／交易日檢查"
+      "message": "MSFT 來源時間 2026-12-02T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:MSFT:change",
@@ -199,7 +199,7 @@
     {
       "id": "quote:GOOGL:time",
       "status": "pass",
-      "message": "GOOGL 來源時間 2026-12-02T18:10:44.000Z／交易日檢查"
+      "message": "GOOGL 來源時間 2026-12-02T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:GOOGL:change",
@@ -209,7 +209,7 @@
     {
       "id": "quote:AMZN:time",
       "status": "pass",
-      "message": "AMZN 來源時間 2026-12-02T18:10:42.000Z／交易日檢查"
+      "message": "AMZN 來源時間 2026-12-02T21:00:00.000Z／交易日檢查"
     },
     {
       "id": "quote:AMZN:change",
@@ -219,7 +219,7 @@
     {
       "id": "quote:AAPL:time",
       "status": "pass",
-      "message": "AAPL 來源時間 2026-12-02T18:10:45.000Z／交易日檢查"
+      "message": "AAPL 來源時間 2026-12-02T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:AAPL:change",
@@ -229,7 +229,7 @@
     {
       "id": "quote:AMD:time",
       "status": "pass",
-      "message": "AMD 來源時間 2026-12-02T18:10:44.000Z／交易日檢查"
+      "message": "AMD 來源時間 2026-12-02T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:AMD:change",
@@ -239,7 +239,7 @@
     {
       "id": "quote:AVGO:time",
       "status": "pass",
-      "message": "AVGO 來源時間 2026-12-02T18:10:45.000Z／交易日檢查"
+      "message": "AVGO 來源時間 2026-12-02T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:AVGO:change",
@@ -249,7 +249,7 @@
     {
       "id": "quote:META:time",
       "status": "pass",
-      "message": "META 來源時間 2026-12-02T18:10:38.000Z／交易日檢查"
+      "message": "META 來源時間 2026-12-02T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:META:change",
@@ -259,7 +259,7 @@
     {
       "id": "quote:MU:time",
       "status": "pass",
-      "message": "MU 來源時間 2026-12-02T18:10:38.000Z／交易日檢查"
+      "message": "MU 來源時間 2026-12-02T21:00:00.000Z／交易日檢查"
     },
     {
       "id": "quote:MU:change",
@@ -269,7 +269,7 @@
     {
       "id": "quote:ANET:time",
       "status": "pass",
-      "message": "ANET 來源時間 2026-12-02T18:10:44.000Z／交易日檢查"
+      "message": "ANET 來源時間 2026-12-02T21:00:03.000Z／交易日檢查"
     },
     {
       "id": "quote:ANET:change",
@@ -279,7 +279,7 @@
     {
       "id": "quote:VRT:time",
       "status": "pass",
-      "message": "VRT 來源時間 2026-12-02T18:10:40.000Z／交易日檢查"
+      "message": "VRT 來源時間 2026-12-02T21:00:02.000Z／交易日檢查"
     },
     {
       "id": "quote:VRT:change",
@@ -289,7 +289,7 @@
     {
       "id": "quote:ASML:time",
       "status": "pass",
-      "message": "ASML 來源時間 2026-12-02T18:10:36.000Z／交易日檢查"
+      "message": "ASML 來源時間 2026-12-02T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:ASML:change",
@@ -299,7 +299,7 @@
     {
       "id": "quote:ORCL:time",
       "status": "pass",
-      "message": "ORCL 來源時間 2026-12-02T18:10:44.000Z／交易日檢查"
+      "message": "ORCL 來源時間 2026-12-02T21:03:58.000Z／交易日檢查"
     },
     {
       "id": "quote:ORCL:change",
@@ -309,7 +309,7 @@
     {
       "id": "quote:PLTR:time",
       "status": "pass",
-      "message": "PLTR 來源時間 2026-12-02T18:10:44.000Z／交易日檢查"
+      "message": "PLTR 來源時間 2026-12-02T21:00:00.000Z／交易日檢查"
     },
     {
       "id": "quote:PLTR:change",
@@ -339,7 +339,7 @@
     {
       "id": "quote:^GSPC:time",
       "status": "pass",
-      "message": "^GSPC 來源時間 2026-12-02T18:10:35.000Z／交易日檢查"
+      "message": "^GSPC 來源時間 2026-12-02T21:29:45.000Z／交易日檢查"
     },
     {
       "id": "quote:^GSPC:change",
@@ -349,7 +349,7 @@
     {
       "id": "quote:^IXIC:time",
       "status": "pass",
-      "message": "^IXIC 來源時間 2026-12-02T18:10:43.000Z／交易日檢查"
+      "message": "^IXIC 來源時間 2026-12-02T21:40:44.000Z／交易日檢查"
     },
     {
       "id": "quote:^IXIC:change",
@@ -359,7 +359,7 @@
     {
       "id": "quote:^SOX:time",
       "status": "pass",
-      "message": "^SOX 來源時間 2026-12-02T18:10:41.000Z／交易日檢查"
+      "message": "^SOX 來源時間 2026-12-02T21:40:43.000Z／交易日檢查"
     },
     {
       "id": "quote:^SOX:change",
@@ -382,9 +382,24 @@
       "message": "SPCX 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:SPCX:post",
+      "status": "pass",
+      "message": "SPCX 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:SPCX:baseline",
+      "status": "pass",
+      "message": "SPCX 盤後基準應為正常盤 139.87，實際 139.87"
+    },
+    {
       "id": "sessions:SPCX:compare",
-      "status": "skip",
-      "message": "SPCX 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "SPCX 同來源時間：自選股 139.87／正常盤 139.87"
+    },
+    {
+      "id": "sessions:SPCX:previous-close",
+      "status": "pass",
+      "message": "SPCX 盤前及正常盤漲跌基準應為前收 137.5"
     },
     {
       "id": "sessions:NVDA",
@@ -402,9 +417,24 @@
       "message": "NVDA 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:NVDA:post",
+      "status": "pass",
+      "message": "NVDA 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:NVDA:baseline",
+      "status": "pass",
+      "message": "NVDA 盤後基準應為正常盤 151.72，實際 151.72"
+    },
+    {
       "id": "sessions:NVDA:compare",
-      "status": "skip",
-      "message": "NVDA 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "NVDA 同來源時間：自選股 151.72／正常盤 151.72"
+    },
+    {
+      "id": "sessions:NVDA:previous-close",
+      "status": "pass",
+      "message": "NVDA 盤前及正常盤漲跌基準應為前收 156.42"
     },
     {
       "id": "sessions:TSM",
@@ -422,9 +452,24 @@
       "message": "TSM 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:TSM:post",
+      "status": "pass",
+      "message": "TSM 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:TSM:baseline",
+      "status": "pass",
+      "message": "TSM 盤後基準應為正常盤 370.61，實際 370.61"
+    },
+    {
       "id": "sessions:TSM:compare",
-      "status": "skip",
-      "message": "TSM 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "TSM 同來源時間：自選股 370.61／正常盤 370.61"
+    },
+    {
+      "id": "sessions:TSM:previous-close",
+      "status": "pass",
+      "message": "TSM 盤前及正常盤漲跌基準應為前收 378.32"
     },
     {
       "id": "sessions:TSLA",
@@ -442,9 +487,24 @@
       "message": "TSLA 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:TSLA:post",
+      "status": "pass",
+      "message": "TSLA 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:TSLA:baseline",
+      "status": "pass",
+      "message": "TSLA 盤後基準應為正常盤 424.59，實際 424.59"
+    },
+    {
       "id": "sessions:TSLA:compare",
-      "status": "skip",
-      "message": "TSLA 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "TSLA 同來源時間：自選股 424.59／正常盤 424.59"
+    },
+    {
+      "id": "sessions:TSLA:previous-close",
+      "status": "pass",
+      "message": "TSLA 盤前及正常盤漲跌基準應為前收 424.46"
     },
     {
       "id": "sessions:MSFT",
@@ -462,9 +522,24 @@
       "message": "MSFT 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:MSFT:post",
+      "status": "pass",
+      "message": "MSFT 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:MSFT:baseline",
+      "status": "pass",
+      "message": "MSFT 盤後基準應為正常盤 476.54，實際 476.54"
+    },
+    {
       "id": "sessions:MSFT:compare",
-      "status": "skip",
-      "message": "MSFT 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "MSFT 同來源時間：自選股 476.54／正常盤 476.54"
+    },
+    {
+      "id": "sessions:MSFT:previous-close",
+      "status": "pass",
+      "message": "MSFT 盤前及正常盤漲跌基準應為前收 475.46"
     },
     {
       "id": "sessions:GOOGL",
@@ -482,9 +557,24 @@
       "message": "GOOGL 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:GOOGL:post",
+      "status": "pass",
+      "message": "GOOGL 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:GOOGL:baseline",
+      "status": "pass",
+      "message": "GOOGL 盤後基準應為正常盤 291.63，實際 291.63"
+    },
+    {
       "id": "sessions:GOOGL:compare",
-      "status": "skip",
-      "message": "GOOGL 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "GOOGL 同來源時間：自選股 291.63／正常盤 291.63"
+    },
+    {
+      "id": "sessions:GOOGL:previous-close",
+      "status": "pass",
+      "message": "GOOGL 盤前及正常盤漲跌基準應為前收 299.975"
     },
     {
       "id": "sessions:AMZN",
@@ -502,9 +592,24 @@
       "message": "AMZN 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:AMZN:post",
+      "status": "pass",
+      "message": "AMZN 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:AMZN:baseline",
+      "status": "pass",
+      "message": "AMZN 盤後基準應為正常盤 262.47，實際 262.47"
+    },
+    {
       "id": "sessions:AMZN:compare",
-      "status": "skip",
-      "message": "AMZN 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "AMZN 同來源時間：自選股 262.47／正常盤 262.47"
+    },
+    {
+      "id": "sessions:AMZN:previous-close",
+      "status": "pass",
+      "message": "AMZN 盤前及正常盤漲跌基準應為前收 262.48"
     },
     {
       "id": "sessions:AAPL",
@@ -522,9 +627,24 @@
       "message": "AAPL 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:AAPL:post",
+      "status": "pass",
+      "message": "AAPL 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:AAPL:baseline",
+      "status": "pass",
+      "message": "AAPL 盤後基準應為正常盤 350.95，實際 350.95"
+    },
+    {
       "id": "sessions:AAPL:compare",
-      "status": "skip",
-      "message": "AAPL 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "AAPL 同來源時間：自選股 350.95／正常盤 350.95"
+    },
+    {
+      "id": "sessions:AAPL:previous-close",
+      "status": "pass",
+      "message": "AAPL 盤前及正常盤漲跌基準應為前收 351.19"
     },
     {
       "id": "sessions:AMD",
@@ -542,9 +662,24 @@
       "message": "AMD 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:AMD:post",
+      "status": "pass",
+      "message": "AMD 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:AMD:baseline",
+      "status": "pass",
+      "message": "AMD 盤後基準應為正常盤 457.75，實際 457.75"
+    },
+    {
       "id": "sessions:AMD:compare",
-      "status": "skip",
-      "message": "AMD 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "AMD 同來源時間：自選股 457.75／正常盤 457.75"
+    },
+    {
+      "id": "sessions:AMD:previous-close",
+      "status": "pass",
+      "message": "AMD 盤前及正常盤漲跌基準應為前收 463.7"
     },
     {
       "id": "sessions:AVGO",
@@ -562,9 +697,24 @@
       "message": "AVGO 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:AVGO:post",
+      "status": "pass",
+      "message": "AVGO 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:AVGO:baseline",
+      "status": "pass",
+      "message": "AVGO 盤後基準應為正常盤 340.36，實際 340.36"
+    },
+    {
       "id": "sessions:AVGO:compare",
-      "status": "skip",
-      "message": "AVGO 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "AVGO 同來源時間：自選股 340.36／正常盤 340.36"
+    },
+    {
+      "id": "sessions:AVGO:previous-close",
+      "status": "pass",
+      "message": "AVGO 盤前及正常盤漲跌基準應為前收 341.86"
     },
     {
       "id": "sessions:META",
@@ -582,9 +732,24 @@
       "message": "META 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:META:post",
+      "status": "pass",
+      "message": "META 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:META:baseline",
+      "status": "pass",
+      "message": "META 盤後基準應為正常盤 646.3，實際 646.3"
+    },
+    {
       "id": "sessions:META:compare",
-      "status": "skip",
-      "message": "META 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "META 同來源時間：自選股 646.3／正常盤 646.3"
+    },
+    {
+      "id": "sessions:META:previous-close",
+      "status": "pass",
+      "message": "META 盤前及正常盤漲跌基準應為前收 647.97"
     },
     {
       "id": "sessions:MU",
@@ -602,9 +767,24 @@
       "message": "MU 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:MU:post",
+      "status": "pass",
+      "message": "MU 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:MU:baseline",
+      "status": "pass",
+      "message": "MU 盤後基準應為正常盤 719.51，實際 719.51"
+    },
+    {
       "id": "sessions:MU:compare",
-      "status": "skip",
-      "message": "MU 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "MU 同來源時間：自選股 719.51／正常盤 719.51"
+    },
+    {
+      "id": "sessions:MU:previous-close",
+      "status": "pass",
+      "message": "MU 盤前及正常盤漲跌基準應為前收 731.58"
     },
     {
       "id": "sessions:ANET",
@@ -622,9 +802,24 @@
       "message": "ANET 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:ANET:post",
+      "status": "pass",
+      "message": "ANET 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:ANET:baseline",
+      "status": "pass",
+      "message": "ANET 盤後基準應為正常盤 198.88，實際 198.88"
+    },
+    {
       "id": "sessions:ANET:compare",
-      "status": "skip",
-      "message": "ANET 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "ANET 同來源時間：自選股 198.88／正常盤 198.88"
+    },
+    {
+      "id": "sessions:ANET:previous-close",
+      "status": "pass",
+      "message": "ANET 盤前及正常盤漲跌基準應為前收 195.71"
     },
     {
       "id": "sessions:VRT",
@@ -642,9 +837,24 @@
       "message": "VRT 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:VRT:post",
+      "status": "pass",
+      "message": "VRT 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:VRT:baseline",
+      "status": "pass",
+      "message": "VRT 盤後基準應為正常盤 202.97，實際 202.97"
+    },
+    {
       "id": "sessions:VRT:compare",
-      "status": "skip",
-      "message": "VRT 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "VRT 同來源時間：自選股 202.97／正常盤 202.97"
+    },
+    {
+      "id": "sessions:VRT:previous-close",
+      "status": "pass",
+      "message": "VRT 盤前及正常盤漲跌基準應為前收 202.65"
     },
     {
       "id": "sessions:ASML",
@@ -662,9 +872,24 @@
       "message": "ASML 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:ASML:post",
+      "status": "pass",
+      "message": "ASML 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:ASML:baseline",
+      "status": "pass",
+      "message": "ASML 盤後基準應為正常盤 1311.45，實際 1311.45"
+    },
+    {
       "id": "sessions:ASML:compare",
-      "status": "skip",
-      "message": "ASML 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "ASML 同來源時間：自選股 1311.45／正常盤 1311.45"
+    },
+    {
+      "id": "sessions:ASML:previous-close",
+      "status": "pass",
+      "message": "ASML 盤前及正常盤漲跌基準應為前收 1332.5"
     },
     {
       "id": "sessions:ORCL",
@@ -682,9 +907,24 @@
       "message": "ORCL 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:ORCL:post",
+      "status": "pass",
+      "message": "ORCL 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:ORCL:baseline",
+      "status": "pass",
+      "message": "ORCL 盤後基準應為正常盤 107.19，實際 107.19"
+    },
+    {
       "id": "sessions:ORCL:compare",
-      "status": "skip",
-      "message": "ORCL 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "ORCL 同來源時間：自選股 107.19／正常盤 107.19"
+    },
+    {
+      "id": "sessions:ORCL:previous-close",
+      "status": "pass",
+      "message": "ORCL 盤前及正常盤漲跌基準應為前收 109.23"
     },
     {
       "id": "sessions:PLTR",
@@ -702,9 +942,24 @@
       "message": "PLTR 盤中報價類型、時間與時段邊界"
     },
     {
+      "id": "sessions:PLTR:post",
+      "status": "pass",
+      "message": "PLTR 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:PLTR:baseline",
+      "status": "pass",
+      "message": "PLTR 盤後基準應為正常盤 183.84，實際 183.84"
+    },
+    {
       "id": "sessions:PLTR:compare",
-      "status": "skip",
-      "message": "PLTR 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "PLTR 同來源時間：自選股 183.84／正常盤 183.84"
+    },
+    {
+      "id": "sessions:PLTR:previous-close",
+      "status": "pass",
+      "message": "PLTR 盤前及正常盤漲跌基準應為前收 180.55"
     },
     {
       "id": "volume:0050.TW",
