@@ -19,7 +19,7 @@ jobs:
     if: >-
       github.event_name != 'workflow_run' ||
       (github.event.workflow_run.head_branch == 'main' &&
-       (github.event.workflow_run.name != 'pages-build-deployment' ||
+       (contains(fromJSON('["Auto Refresh Static Data","Official Calendar Backup"]'), github.event.workflow_run.name) ||
         (github.event.workflow_run.conclusion == 'success' &&
          !startsWith(github.event.workflow_run.head_commit.message, '🔎 data audit'))))
     runs-on: ubuntu-latest
@@ -33,7 +33,7 @@ jobs:
           node-version: '22'
       - name: Inspect production market data
         env:
-          RECOVERY_ONLY: ${{ github.event.schedule == '11,26,41,56 * * * *' || (github.event_name == 'workflow_run' && github.event.workflow_run.name != 'pages-build-deployment') }}
+          RECOVERY_ONLY: ${{ github.event.schedule == '11,26,41,56 * * * *' || (github.event_name == 'workflow_run' && contains(fromJSON('["Auto Refresh Static Data","Official Calendar Backup"]'), github.event.workflow_run.name)) }}
         run: |
           if [ "$RECOVERY_ONLY" = 'true' ]; then
             node scripts/run-data-audit.mjs --recover-if-stale
