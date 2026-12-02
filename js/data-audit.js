@@ -33,14 +33,17 @@ globalThis.DataAudit = (() => {
     line(`通過 ${report.counts.pass} 項 · 未比對 ${report.counts.skip} 項 · 待確認 ${report.counts.pending} 項 · 持續異常 ${report.counts.warning} 項。`);
     if(v.state==='stale') line('這是上次巡檢結果，已超過有效時間；目前狀態尚未確認。');
     if(failed) line('最新巡檢報告暫時無法讀取，保留上次結果及原始時間。');
+    for(const check of report.checks.filter(c=>c.id.startsWith('volume:')&&c.status==='pass')) {
+      line(`通過：${check.message}`);
+    }
     const attention=report.checks.filter(c=>c.status!=='pass').sort((a,b)=>states.indexOf(b.status)-states.indexOf(a.status));
     if(attention.length) {
       const list=document.createElement('ul');
       for(const c of attention) {const li=document.createElement('li');li.textContent=`${labels[c.status]}：${c.message}`;list.appendChild(li);}
       body.appendChild(list);
     }
-    line('約每 15 分鐘及發布後檢查；排程可能延遲，45 分鐘未更新即標示逾時。不同來源時間不直接比價，連續兩次異常才升級警示。');
-    line('檢查資料一致性與時效，並非獨立行情來源的正確性認證。');
+    line('約每 15 分鐘及發布後巡檢。達 30 分鐘未更新時，備援排程或站內資料更新會觸發補跑。45 分鐘未更新即標示逾時。連續兩次異常才升級警示。');
+    line('0050、2330 的成交量以證交所日報比對，台北時間 17:15 後才納入當日資料。其他行情依報價類型與時間檢查一致性。');
   }
   async function refresh() {
     if(loading) return;

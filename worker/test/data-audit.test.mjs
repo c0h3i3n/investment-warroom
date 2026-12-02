@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
-import {inspectData,makeReport} from '../../scripts/lib/data-consistency.mjs';
-import {readJson,collectData} from '../../scripts/run-data-audit.mjs';
+import {finalizedVolumeSession,inspectData,makeReport} from '../../scripts/lib/data-consistency.mjs';
+import {auditNeedsRecovery,readJson,collectData} from '../../scripts/run-data-audit.mjs';
 const S=globalThis.UsMarketSessions;
 const now=Date.parse('2026-11-13T02:00:00Z');
 const scope={quotes:[{symbol:'ORCL',region:'US'}],indexes:[]};
@@ -129,4 +129,63 @@ test('browser turns a stale report into unknown instead of showing an old pass, 
   assert.equal(vm.runInContext('DataAudit.view(report,now+46*60000).state',ctx),'stale');
   assert.equal(vm.runInContext('DataAudit.view({...report,counts:{pass:999}},now).state',ctx),'unavailable');
   assert.equal(vm.runInContext('DataAudit.view({...report,checkedAt:new Date(now+120000).toISOString()},now).state',ctx),'unavailable');
+});
+
+test('official volume targets the latest completed day after the block trade cutoff',()=>{
+  const before=Date.parse('2026-11-13T09:14:59Z'),after=before+1000;
+  assert.equal(finalizedVolumeSession(fixture(before).calendar,before),'2026-11-12');
+  const {calendar}=fixture(after);
+  assert.equal(finalizedVolumeSession(calendar,after),'2026-11-13');
+  calendar.calendar.closures.push({scope:'TW',date:'2026-11-13'});
+  assert.equal(finalizedVolumeSession(calendar,after),'2026-11-12');
+  calendar.calendar.checks.notices.ok=false;
+  assert.equal(finalizedVolumeSession(calendar,after),'2026-11-12');
+  calendar.calendar.checks.annual.ok=false;
+  assert.equal(finalizedVolumeSession(calendar,after),null);
+});
+
+test('volume collection compares official shares against the matching chart day and reports differences',async()=>{
+  const after=Date.parse('2026-11-13T09:20:00Z');
+  const f=fixture(after);
+  const symbol='2330.TW';
+  f.scope={quotes:[],indexes:[],volumes:[symbol]};
+  const volume=40000000;
+  const data=await collectData('https://example.test',f.scope,async url=>{
+    if(url.endsWith('/api/market-calendar')) return Response.json(f.calendar);
+    if(url.endsWith('/api/market')) return Response.json(f.market);
+    if(url.startsWith('https://www.twse.com.tw/')) {
+      assert.equal(new URL(url).searchParams.get('date'),'20261101');
+      assert.equal(new URL(url).searchParams.get('stockNo'),'2330');
+      return Response.json({stat:'OK',title:'115年11月 2330 台積電',
+        fields:['日期','成交股數','開盤價','最高價','最低價','收盤價','漲跌價差','註記'],
+        data:[['115/11/13','40,000,000','2200','2220','2190','2210','+10','']]});
+    }
+    if(url.startsWith('https://example.test/api/history?')) {
+      assert.equal(new URL(url).searchParams.get('range'),'6mo');
+      return Response.json({symbol,range:'6mo',interval:'1d',volumeSource:'TWSE 全市場成交股數',
+        volumeStatus:'verified',data:[{time:Date.parse('2026-11-13T01:00:00Z'),volume},
+          {time:Date.parse('2026-11-16T01:00:00Z'),volume:1}]});
+    }
+    assert.fail(url);
+  },()=>after);
+  const volumeCheck=()=>inspectData(data,after).find(check=>check.id===`volume:${symbol}`);
+  assert.equal(volumeCheck().status,'pass');
+  data.volumes[symbol].history.data[0].volume=39000000;
+  assert.equal(volumeCheck().status,'issue');
+  assert.match(volumeCheck().message,/39,000,000 股／證交所 40,000,000 股/);
+  data.volumes[symbol].history.volumeStatus='unavailable';
+  assert.match(volumeCheck().message,/網站日線缺少可比對/);
+  const previous=makeReport([{...volumeCheck(),session:'2026-11-12'}],f.scope,null,after-60000);
+  assert.equal(makeReport([volumeCheck()],f.scope,previous,after).counts.pending,1);
+});
+
+test('recovery skips a recent complete report and runs before the browser expiry cutoff',()=>{
+  const report=makeReport(['0050.TW','2330.TW'].map(symbol=>({
+    id:`volume:${symbol}`,status:'pass',message:'成交股數一致',
+  })),scope,null,now);
+  assert.equal(auditNeedsRecovery(report,now+29*60000),false);
+  assert.equal(auditNeedsRecovery(report,now+30*60000),true);
+  assert.equal(auditNeedsRecovery({...report,checks:[]},now),true);
+  assert.equal(auditNeedsRecovery({...report,expiresAt:report.checkedAt},now),true);
+  assert.equal(auditNeedsRecovery(null,now),true);
 });

@@ -1,10 +1,12 @@
 name: Data consistency audit
 on:
   schedule:
-    - cron: '7,22,37,52 * * * *'
+    - cron: '4,19,34,49 * * * *'
+    - cron: '11,26,41,56 * * * *' # Recovery only
   workflow_dispatch:
   workflow_run:
-    workflows: ['pages-build-deployment']
+    workflows: ['pages-build-deployment', 'Auto Refresh Static Data', 'Official Calendar Backup']
+    branches: [main]
     types: [completed]
 permissions:
   contents: write
@@ -16,9 +18,10 @@ jobs:
     # A report publication also deploys Pages. Do not recursively audit its own commit.
     if: >-
       github.event_name != 'workflow_run' ||
-      (github.event.workflow_run.conclusion == 'success' &&
-       github.event.workflow_run.head_branch == 'main' &&
-       !startsWith(github.event.workflow_run.head_commit.message, '🔎 data audit'))
+      (github.event.workflow_run.head_branch == 'main' &&
+       (github.event.workflow_run.name != 'pages-build-deployment' ||
+        (github.event.workflow_run.conclusion == 'success' &&
+         !startsWith(github.event.workflow_run.head_commit.message, '🔎 data audit'))))
     runs-on: ubuntu-latest
     timeout-minutes: 7
     steps:
@@ -29,8 +32,16 @@ jobs:
         with:
           node-version: '22'
       - name: Inspect production market data
-        run: node scripts/run-data-audit.mjs
+        env:
+          RECOVERY_ONLY: ${{ github.event.schedule == '11,26,41,56 * * * *' || (github.event_name == 'workflow_run' && github.event.workflow_run.name != 'pages-build-deployment') }}
+        run: |
+          if [ "$RECOVERY_ONLY" = 'true' ]; then
+            node scripts/run-data-audit.mjs --recover-if-stale
+          else
+            node scripts/run-data-audit.mjs
+          fi
       - name: Publish dated inspection report
+        id: publish
         run: |
           git config user.name "warroom-bot"
           git config user.email "bot@warroom.local"
@@ -38,8 +49,13 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "🔎 data audit [skip ci]"
             git pull --rebase origin main
-            git push origin main
+            if ! git push origin main; then
+              git pull --rebase origin main
+              git push origin main
+            fi
+            echo "published=true" >> "$GITHUB_OUTPUT"
           fi
       - name: Flag persistent anomalies
+        if: steps.publish.outputs.published == 'true'
         run: |
           node --input-type=module -e "import fs from 'node:fs'; const r=JSON.parse(fs.readFileSync('data/audit.json')); if(r.counts.warning>0) process.exitCode=1;"

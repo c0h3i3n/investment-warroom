@@ -1,5 +1,6 @@
 import '../../js/market-calendar.js';
 import '../../js/us-market-sessions.js';
+import {OFFICIAL_VOLUME_SOURCE} from '../../worker/src/history-repair.mjs';
 
 const S=globalThis.UsMarketSessions, M=60000, DAY=86400000;
 const time=value=>new Date(typeof value==='number'?value:Date.parse(value)).getTime();
@@ -8,11 +9,7 @@ const closeEnough=(a,b)=>Number.isFinite(a)&&Number.isFinite(b)&&Math.abs(a-b)<=
 const taipeiDay=now=>new Date(now+8*60*M).toISOString().slice(0,10);
 const annualSource='https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json';
 
-// Inspect delivered data independently of the UI's filtering. Never repair quotes.
-export function inspectData({market,calendar,sessions={},scope,errors={}},now=Date.now()) {
-  const checks=[];
-  const add=(id,status,message)=>checks.push({id,status,message});
-  const check=(id,ok,message)=>add(id,ok?'pass':'issue',message);
+function taiwanCalendar(calendar, now) {
   const state=calendar?.calendar,day=taipeiDay(now),year=Number(day.slice(0,4));
   const annual=state?.annuals?.[year]||state?.annual;
   const calendarFresh=state?.schemaVersion===1&&state.date===day&&Number.isFinite(state?.attemptedAt)
@@ -22,14 +19,37 @@ export function inspectData({market,calendar,sessions={},scope,errors={}},now=Da
       &&d.startsWith(`${year}-`)&&Number.isFinite(Date.parse(d))&&new Date(d).toISOString().slice(0,10)===d)
     &&Number.isFinite(annual.checkedAt)&&annual.checkedAt<=now+M&&now-annual.checkedAt<=DAY
     &&Array.isArray(state.closures)&&calendarFresh&&state.checks?.annual?.ok===true;
+  const twTrading=d=>![0,6].includes(new Date(d).getUTCDay())
+    &&!(state?.annuals?.[d.slice(0,4)]??annual)?.closed?.includes(d)
+    &&!state?.closures?.some(x=>x.scope==='TW'&&x.date===d);
+  return {state,day,year,calendarFresh,annualOk,twTrading};
+}
+
+export function finalizedVolumeSession(calendar, now) {
+  const {day,annualOk,twTrading}=taiwanCalendar(calendar,now);
+  if (!annualOk) return null;
+  // A dated TWSE volume row proves trading even if the notices feed fails.
+  // Allow time for TWSE to include block trades, which run until 17:00 Taipei.
+  let candidate=Date.parse(day)-(now<Date.parse(day+'T17:15:00+08:00')?DAY:0);
+  for (let i=0;i<30;i++,candidate-=DAY) {
+    const session=new Date(candidate).toISOString().slice(0,10);
+    if (twTrading(session)) return session;
+  }
+  return null;
+}
+
+// Inspect delivered data independently of the UI's filtering.
+export function inspectData({market,calendar,sessions={},scope,errors={},volumeSession,volumes={}},now=Date.now()) {
+  const checks=[];
+  const add=(id,status,message,session)=>checks.push(session?{id,status,message,session}:{id,status,message});
+  const check=(id,ok,message)=>add(id,ok?'pass':'issue',message);
+  const {state,day,year,calendarFresh,annualOk,twTrading}=taiwanCalendar(calendar,now);
   check('calendar:annual',annualOk,annualOk?`${year} 年官方日曆已確認`:`${year} 年官方日曆年份、格式或查核時間待確認`);
   for(const [key,label] of [['notices','證交所公告'],['futures','期交所公告']]) {
     const c=state?.checks?.[key];
     check(`calendar:${key}`,calendarFresh&&c?.ok===true&&Number.isFinite(c.checkedAt)
       &&c.checkedAt<=now+M&&now-c.checkedAt<=10*M,`${label}查核結果與時間`);
   }
-  const twTrading=d=>![0,6].includes(new Date(d).getUTCDay())&&!annual?.closed?.includes(d)
-    &&!state?.closures?.some(x=>x.scope==='TW'&&x.date===d);
   const usClock=S.context(now);
   function quoteFresh(q,region) {
     const stamp=time(q.asOf);
@@ -115,6 +135,27 @@ export function inspectData({market,calendar,sessions={},scope,errors={}},now=Da
     }
     else add(`${id}:compare`,'skip',`${symbol} 報價時間或類型不同，未直接比價`);
   }
+  for (const symbol of scope.volumes??[]) {
+    const id=`volume:${symbol}`, code=symbol.replace('.TW','');
+    if (!volumeSession) {
+      add(id,'skip',`${code} 官方行事曆尚未確認，暫不判定成交量交易日`);
+      continue;
+    }
+    const {history,official,error}=volumes[symbol]??{};
+    const rows=history?.symbol===symbol&&history.interval==='1d'&&history.range==='6mo'&&Array.isArray(history.data)
+      ? history.data.filter(row=>Number.isFinite(row?.time)&&taipeiDay(row.time)===volumeSession) : [];
+    const shares=rows[0]?.volume;
+    const prefix=`${volumeSession} ${code} 全市場成交股數`;
+    if (!Number.isSafeInteger(official)||official<=0) {
+      add(id,'issue',`${prefix}：${error||'證交所日報缺少有效資料'}`,volumeSession);
+    } else if (rows.length!==1 || history.volumeSource!==OFFICIAL_VOLUME_SOURCE || history.volumeStatus!=='verified'
+      || !Number.isSafeInteger(shares) || shares<=0) {
+      add(id,'issue',`${prefix}：${error||'網站日線缺少可比對的官方口徑成交量'}`,volumeSession);
+    } else {
+      add(id,shares===official?'pass':'issue',
+        `${prefix}：網站 ${shares.toLocaleString('en-US')} 股／證交所 ${official.toLocaleString('en-US')} 股`,volumeSession);
+    }
+  }
   return checks;
 }
 
@@ -122,7 +163,7 @@ export function makeReport(checks,scope,previous=null,now=Date.now()) {
   const age=now-time(previous?.checkedAt),recent=previous?.schemaVersion===1&&age>=0&&age<=45*M;
   const results=checks.map(c=>{
     if(c.status!=='issue') return c;
-    const prior=recent&&Array.isArray(previous.checks)&&previous.checks.find(p=>p.id===c.id&&['pending','warning'].includes(p.status)&&Number.isInteger(p.occurrences)&&p.occurrences>0);
+    const prior=recent&&Array.isArray(previous.checks)&&previous.checks.find(p=>p.id===c.id&&p.session===c.session&&['pending','warning'].includes(p.status)&&Number.isInteger(p.occurrences)&&p.occurrences>0);
     const count=prior?Math.min(99,prior.occurrences+(age>=M?1:0)):1;
     return {...c,status:count>=2?'warning':'pending',occurrences:count};
   });
