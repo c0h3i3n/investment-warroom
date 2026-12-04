@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-04T16:53:09.868600+00:00",
-  "generatedAt": "2026-12-04T16:53:09.868600+00:00",
+  "timestamp": "2026-12-04T23:49:02.610555+00:00",
+  "generatedAt": "2026-12-04T23:49:02.610555+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-05",
-    "attemptedAt": 1796403187581,
+    "attemptedAt": 1796428140612,
     "annual": {
       "year": 2026,
       "closed": [
@@ -33,7 +33,7 @@
         "2026-10-26",
         "2026-12-25"
       ],
-      "checkedAt": 1796335187964,
+      "checkedAt": 1796428140612,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     },
     "annuals": {
@@ -65,7 +65,7 @@
           "2026-10-26",
           "2026-12-25"
         ],
-        "checkedAt": 1796335187964,
+        "checkedAt": 1796428140612,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       },
       "2027": {
@@ -99,7 +99,7 @@
           "2027-12-25",
           "2027-12-31"
         ],
-        "checkedAt": 1796335187964,
+        "checkedAt": 1796428140612,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       }
     },
@@ -121,25 +121,25 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1796403187581,
+        "checkedAt": 1796428140612,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1796403187581,
+        "checkedAt": 1796428140612,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1796403187581,
+        "checkedAt": 1796428140612,
         "error": null
       }
     },
     "preload": {
       "year": 2027,
       "status": "ready",
-      "attemptedAt": 1796335187964,
-      "verifiedAt": 1796335187964,
+      "attemptedAt": 1796428140612,
+      "verifiedAt": 1796428140612,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     }
   },
@@ -176,10 +176,10 @@
       "name": "S&P 500",
       "region": "US",
       "currency": "$",
-      "price": 7326.23,
-      "change": -79.75,
-      "changePct": -1.08,
-      "asOf": "2026-12-04T16:53:09+00:00",
+      "price": 7297.07,
+      "change": -108.91,
+      "changePct": -1.47,
+      "asOf": "2026-12-04T21:45:25+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -189,10 +189,10 @@
       "name": "NASDAQ",
       "region": "US",
       "currency": "$",
-      "price": 24280.143,
-      "change": -492.88,
-      "changePct": -1.99,
-      "asOf": "2026-12-04T16:53:06+00:00",
+      "price": 24186.78,
+      "change": -586.24,
+      "changePct": -2.37,
+      "asOf": "2026-12-04T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -202,10 +202,10 @@
       "name": "費城半導體 SOX",
       "region": "US",
       "currency": "$",
-      "price": 9479.285,
-      "change": -523.01,
-      "changePct": -5.23,
-      "asOf": "2026-12-04T16:53:07+00:00",
+      "price": 9362.482,
+      "change": -639.81,
+      "changePct": -6.4,
+      "asOf": "2026-12-04T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }

@@ -1,8 +1,200 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T16:53:30.855Z",
-  "checkedAt": 1796403210855,
+  "generatedAt": "2026-12-04T23:49:14.835Z",
+  "checkedAt": 1796428154835,
   "data": [
+    {
+      "headline": "「AI交易」回暖但避險至上 全球股票基金單週吸金171億美元！歐洲包辦近七成資金流入",
+      "link": "https://news.cnyes.com/news/id/6681266",
+      "publishedAt": 1796426405000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "歐亞股"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+      "link": "https://news.cnyes.com/news/id/6681280",
+      "publishedAt": 1796424606000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
+      "link": "https://news.cnyes.com/news/id/6681260",
+      "publishedAt": 1796424604000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "黃仁勳再赴國會！12月10日將出席眾院情報委員會「機密聽證」",
+      "link": "https://news.cnyes.com/news/id/6681281",
+      "publishedAt": 1796423349000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至2650億美元",
+      "link": "https://news.cnyes.com/news/id/6681263",
+      "publishedAt": 1796422943000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+      "link": "https://news.cnyes.com/news/id/6681027",
+      "publishedAt": 1796422488000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "〈貴金屬盤後〉非農意外減少6000人！黃金逆轉收高 美元與殖利率回落助攻反彈",
+      "link": "https://news.cnyes.com/news/id/6680982",
+      "publishedAt": 1796422204000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "黃金"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "〈能源盤後〉油價連挫兩日！美庫存增加、產量創高 2027年恐爆每日300萬桶供應過剩",
+      "link": "https://news.cnyes.com/news/id/6680981",
+      "publishedAt": 1796421654000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "能源"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "特斯拉FSD正式登陸中國！馬斯克言出法隨 蔚小理準備好了嗎？",
+      "link": "https://news.cnyes.com/news/id/6680983",
+      "publishedAt": 1796421078000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "上市前先拚營收！《彭博》獨家取得OpenAI備忘錄：用戶數不再是首要指標",
+      "link": "https://news.cnyes.com/news/id/6681089",
+      "publishedAt": 1796417985000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
+      "link": "https://news.cnyes.com/news/id/6681103",
+      "publishedAt": 1796415831000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "黃仁勳缺席台積電美廠動土！魏哲家：他派輝達團隊來了",
+      "link": "https://news.cnyes.com/news/id/6681038",
+      "publishedAt": 1796415053000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "傳五角大廈將有條件豁免中國礦物採購限制 美稀土股盤中一度重挫",
+      "link": "https://news.cnyes.com/news/id/6680938",
+      "publishedAt": 1796414397000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "「要不是蠢蛋就是沒老實交代」美眾議員：黃仁勳應立即辭職 不然董事會就該開除他",
+      "link": "https://news.cnyes.com/news/id/6680963",
+      "publishedAt": 1796409033000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "全球經濟「緩衝變薄」！OECD示警：AI回報若落空 相關債務恐放大跌勢",
+      "link": "https://news.cnyes.com/news/id/6680914",
+      "publishedAt": 1796407950000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
+    {
+      "headline": "美方讓步也不買單！荷蘭要求撤回艾司摩爾輸中限制法案",
+      "link": "https://news.cnyes.com/news/id/6680968",
+      "publishedAt": 1796405407000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796428154835
+    },
     {
       "headline": "AI再添監管變數？裴洛西席次繼任者籲國會百日內祭重拳、限算力",
       "link": "https://news.cnyes.com/news/id/6680822",
@@ -13,7 +205,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796403210855
+      "fetchedAt": 1796428154835
     },
     {
       "headline": "美國12月消費信心創10個月高！通膨預期降溫 六成人仍料利率上升",
@@ -25,7 +217,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796403210855
+      "fetchedAt": 1796428154835
     },
     {
       "headline": "逢低買進信心逼近歷史高點 華爾街警告：恐為多頭行情見頂訊號",
@@ -37,7 +229,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796403210855
+      "fetchedAt": 1796428154835
     },
     {
       "headline": "盤中速報 - 恩智浦半導體(NXPI-US)大跌5%，報272.47美元",
@@ -61,7 +253,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796403210855
+      "fetchedAt": 1796428154835
     },
     {
       "headline": "盤中速報 - Applovin Corp - Class A(APP-US)大跌5.04%，報380.63美元",
@@ -145,7 +337,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796403210855
+      "fetchedAt": 1796428154835
     },
     {
       "headline": "盤中速報 - 超捷國際(MCHP-US)大跌5.05%，報63.46美元",
@@ -241,7 +433,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796403210855
+      "fetchedAt": 1796428154835
     },
     {
       "headline": "盤中速報 - 超微電腦(SMCI-US)大跌5.01%，報24.63美元",
@@ -289,201 +481,11 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 格羅方德(GFS-US)大跌5.16%，報39美元",
-      "link": "https://news.cnyes.com/news/id/6680900",
-      "publishedAt": 1796395621000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 防特網(FTNT-US)大漲5.16%，報173.07美元",
-      "link": "https://news.cnyes.com/news/id/6680899",
-      "publishedAt": 1796395553000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 博通(AVGO-US)大跌5.07%，報326.64美元",
-      "link": "https://news.cnyes.com/news/id/6680898",
-      "publishedAt": 1796395519000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 英特爾(INTC-US)大跌5.28%，報59.73美元",
-      "link": "https://news.cnyes.com/news/id/6680897",
-      "publishedAt": 1796395514000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 英特格(ENTG-US)大跌6.02%，報160.5美元",
-      "link": "https://news.cnyes.com/news/id/6680896",
-      "publishedAt": 1796395514000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 安森美半導體(ON-US)大跌5.2%，報67.83美元",
-      "link": "https://news.cnyes.com/news/id/6680895",
-      "publishedAt": 1796395513000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 科林研發(LRCX-US)大跌5.62%，報199.09美元",
-      "link": "https://news.cnyes.com/news/id/6680894",
-      "publishedAt": 1796395512000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 和康電訊(MTSI-US)大跌5.66%，報233.81美元",
-      "link": "https://news.cnyes.com/news/id/6680893",
-      "publishedAt": 1796395512000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 泰瑞達(TER-US)大跌6.46%，報238.47美元",
-      "link": "https://news.cnyes.com/news/id/6680892",
-      "publishedAt": 1796395512000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 邁威爾科技(MRVL-US)大跌5.66%，報152.32美元",
-      "link": "https://news.cnyes.com/news/id/6680891",
-      "publishedAt": 1796395511000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 安謀控股公司(ARM-US)大跌8.22%，報164.87美元",
-      "link": "https://news.cnyes.com/news/id/6680890",
-      "publishedAt": 1796395510000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 超微半導體(AMD-US)大跌5.41%，報463.89美元",
-      "link": "https://news.cnyes.com/news/id/6680889",
-      "publishedAt": 1796395510000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - Onto Innovation Inc.(ONTO-US)大跌5.96%，報191.02美元",
-      "link": "https://news.cnyes.com/news/id/6680887",
-      "publishedAt": 1796395509000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 科磊(KLAC-US)大跌5.14%，報146.36美元",
-      "link": "https://news.cnyes.com/news/id/6680888",
-      "publishedAt": 1796395509000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 安可(AMKR-US)大跌5.49%，報34.25美元",
-      "link": "https://news.cnyes.com/news/id/6680885",
-      "publishedAt": 1796395508000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
-    },
-    {
-      "headline": "盤中速報 - 芯源系統(MPWR-US)大跌5.36%，報1380美元",
-      "link": "https://news.cnyes.com/news/id/6680886",
-      "publishedAt": 1796395508000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1796403210855
+      "fetchedAt": 1796428154835
     }
   ],
-  "failedSources": [],
+  "failedSources": [
+    "鉅亨美股"
+  ],
   "delivery": "live"
 }

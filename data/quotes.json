@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-04T16:53:09.868600+00:00",
-  "generatedAt": "2026-12-04T16:53:09.868600+00:00",
+  "timestamp": "2026-12-04T23:49:02.610555+00:00",
+  "generatedAt": "2026-12-04T23:49:02.610555+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-05",
-    "attemptedAt": 1796403187581,
+    "attemptedAt": 1796428140612,
     "annual": {
       "year": 2026,
       "closed": [
@@ -33,7 +33,7 @@
         "2026-10-26",
         "2026-12-25"
       ],
-      "checkedAt": 1796335187964,
+      "checkedAt": 1796428140612,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     },
     "annuals": {
@@ -65,7 +65,7 @@
           "2026-10-26",
           "2026-12-25"
         ],
-        "checkedAt": 1796335187964,
+        "checkedAt": 1796428140612,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       },
       "2027": {
@@ -99,7 +99,7 @@
           "2027-12-25",
           "2027-12-31"
         ],
-        "checkedAt": 1796335187964,
+        "checkedAt": 1796428140612,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       }
     },
@@ -121,25 +121,25 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1796403187581,
+        "checkedAt": 1796428140612,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1796403187581,
+        "checkedAt": 1796428140612,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1796403187581,
+        "checkedAt": 1796428140612,
         "error": null
       }
     },
     "preload": {
       "year": 2027,
       "status": "ready",
-      "attemptedAt": 1796335187964,
-      "verifiedAt": 1796335187964,
+      "attemptedAt": 1796428140612,
+      "verifiedAt": 1796428140612,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     }
   },
@@ -227,170 +227,170 @@
     {
       "symbol": "SPCX",
       "name": "",
-      "price": 131.98,
-      "change": -6.76,
-      "changePct": -4.87,
-      "asOf": "2026-12-04T16:53:29+00:00",
+      "price": 132.01,
+      "change": -6.73,
+      "changePct": -4.85,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "NVDA",
       "name": "",
-      "price": 139.19,
-      "change": -11.38,
-      "changePct": -7.56,
-      "asOf": "2026-12-04T16:53:28+00:00",
+      "price": 138.81,
+      "change": -11.76,
+      "changePct": -7.81,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "TSM",
       "name": "",
-      "price": 360.655,
-      "change": -15.39,
-      "changePct": -4.09,
-      "asOf": "2026-12-04T16:53:24+00:00",
+      "price": 358.41,
+      "change": -17.64,
+      "changePct": -4.69,
+      "asOf": "2026-12-04T21:00:02+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "TSLA",
       "name": "",
-      "price": 414.795,
-      "change": -9.96,
-      "changePct": -2.35,
-      "asOf": "2026-12-04T16:53:29+00:00",
+      "price": 410.65,
+      "change": -14.11,
+      "changePct": -3.32,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "MSFT",
       "name": "",
-      "price": 452.815,
-      "change": -14.29,
-      "changePct": -3.06,
-      "asOf": "2026-12-04T16:53:28+00:00",
+      "price": 450.0,
+      "change": -17.11,
+      "changePct": -3.66,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "GOOGL",
       "name": "",
-      "price": 287.79,
-      "change": -3.92,
-      "changePct": -1.34,
-      "asOf": "2026-12-04T16:53:29+00:00",
+      "price": 285.39,
+      "change": -6.32,
+      "changePct": -2.17,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "AMZN",
       "name": "",
-      "price": 253.99,
-      "change": -4.79,
-      "changePct": -1.85,
-      "asOf": "2026-12-04T16:53:28+00:00",
+      "price": 254.52,
+      "change": -4.26,
+      "changePct": -1.65,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "AAPL",
       "name": "",
-      "price": 347.6261,
-      "change": 0.78,
-      "changePct": 0.22,
-      "asOf": "2026-12-04T16:53:28+00:00",
+      "price": 345.87,
+      "change": -0.98,
+      "changePct": -0.28,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "AMD",
       "name": "",
-      "price": 451.9,
-      "change": -38.59,
-      "changePct": -7.87,
-      "asOf": "2026-12-04T16:53:28+00:00",
+      "price": 451.14,
+      "change": -39.35,
+      "changePct": -8.02,
+      "asOf": "2026-12-04T21:00:00+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "AVGO",
       "name": "",
-      "price": 318.0765,
-      "change": -26.0,
-      "changePct": -7.56,
-      "asOf": "2026-12-04T16:53:28+00:00",
+      "price": 317.18,
+      "change": -26.9,
+      "changePct": -7.82,
+      "asOf": "2026-12-04T21:00:00+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "META",
       "name": "",
-      "price": 634.48,
-      "change": 6.97,
-      "changePct": 1.11,
-      "asOf": "2026-12-04T16:53:26+00:00",
+      "price": 625.7,
+      "change": -1.81,
+      "changePct": -0.29,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "MU",
       "name": "",
-      "price": 729.725,
-      "change": -31.38,
-      "changePct": -4.12,
-      "asOf": "2026-12-04T16:53:28+00:00",
+      "price": 727.08,
+      "change": -34.02,
+      "changePct": -4.47,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "ANET",
       "name": "",
-      "price": 194.6371,
-      "change": -6.51,
-      "changePct": -3.24,
-      "asOf": "2026-12-04T16:53:23+00:00",
+      "price": 196.05,
+      "change": -5.1,
+      "changePct": -2.54,
+      "asOf": "2026-12-04T21:00:03+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "VRT",
       "name": "",
-      "price": 192.315,
-      "change": -13.22,
-      "changePct": -6.43,
-      "asOf": "2026-12-04T16:53:24+00:00",
+      "price": 191.54,
+      "change": -14.0,
+      "changePct": -6.81,
+      "asOf": "2026-12-04T21:00:03+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "ASML",
       "name": "",
-      "price": 1339.7504,
-      "change": -28.47,
-      "changePct": -2.08,
-      "asOf": "2026-12-04T16:53:27+00:00",
+      "price": 1323.35,
+      "change": -44.87,
+      "changePct": -3.28,
+      "asOf": "2026-12-04T21:00:01+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "ORCL",
       "name": "",
-      "price": 98.46,
-      "change": -9.23,
-      "changePct": -8.57,
-      "asOf": "2026-12-04T16:53:29+00:00",
+      "price": 97.52,
+      "change": -10.17,
+      "changePct": -9.44,
+      "asOf": "2026-12-04T21:03:14+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
       "symbol": "PLTR",
       "name": "",
-      "price": 179.35,
-      "change": -2.42,
-      "changePct": -1.33,
-      "asOf": "2026-12-04T16:53:23+00:00",
+      "price": 177.92,
+      "change": -3.85,
+      "changePct": -2.12,
+      "asOf": "2026-12-04T21:00:00+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }
