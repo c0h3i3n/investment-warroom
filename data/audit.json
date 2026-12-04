@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T09:02:39.179Z",
-  "expiresAt": "2026-12-04T09:47:39.179Z",
-  "status": "pending",
+  "checkedAt": "2026-12-04T09:08:20.198Z",
+  "expiresAt": "2026-12-04T09:53:20.198Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 99,
     "skip": 17,
-    "pending": 1,
-    "warning": 0
+    "pending": 0,
+    "warning": 1
   },
   "checks": [
     {
@@ -623,10 +623,10 @@
     },
     {
       "id": "volume:0050.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "2026-12-03 0050 全市場成交股數：網站日線缺少可比對的官方口徑成交量",
       "session": "2026-12-03",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "volume:2330.TW",
