@@ -1,487 +1,487 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T11:20:20.797Z",
-  "checkedAt": 1796296820797,
+  "generatedAt": "2026-12-04T01:14:18.483Z",
+  "checkedAt": 1796346858483,
   "data": [
     {
-      "headline": "〈凱基金法說〉現增尚未定價續動態觀察 股利綜合考量獲利+處分股票利益",
-      "link": "https://news.cnyes.com/news/id/6679470",
-      "publishedAt": 1796296686000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "今晚11點見真章！黃仁勳首場國會公開聽證 三大爭議一次攤開",
-      "link": "https://news.cnyes.com/news/id/6679545",
-      "publishedAt": 1796296659000,
+      "headline": "《大賣空》傳奇投資人：明年市場回調 輝達融資比資料中心禁令更令人擔憂",
+      "link": "https://news.cnyes.com/news/id/6679979",
+      "publishedAt": 1796346453000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "〈醫療科技展〉醫療科技展登場 蕭美琴：打造智慧醫療與生醫產業護體神山",
-      "link": "https://news.cnyes.com/news/id/6679531",
-      "publishedAt": 1796295848000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台灣政經"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "美銀：半導體需求尚無放緩跡象 2027年展望依然強勁",
-      "link": "https://news.cnyes.com/news/id/6679471",
-      "publishedAt": 1796295613000,
+      "headline": "承認偷情！黃仁勳出席參院公開聽證會挨轟雙標 否認川普「交易復職」",
+      "link": "https://news.cnyes.com/news/id/6680027",
+      "publishedAt": 1796345861000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "八大科技巨頭罕見聯手籲加速採用抗量子紀錄！資安與量子族群盤前齊飆 Cloudflare噴逾10%",
-      "link": "https://news.cnyes.com/news/id/6679465",
-      "publishedAt": 1796295612000,
+      "headline": "AI與量子運算成金融科技下一步，凱衛資訊（5201）憑什麼卡位？",
+      "link": "https://news.cnyes.com/news/id/6680039",
+      "publishedAt": 1796345727000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "加速談判！傳特斯拉+SpaceX打算耶誕節前宣布合併",
+      "link": "https://news.cnyes.com/news/id/6679980",
+      "publishedAt": 1796344804000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "營收速報 - 南電(8046)11月營收66.88億元年增率高達89.22％",
-      "link": "https://news.cnyes.com/news/id/6679528",
-      "publishedAt": 1796295029000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "營收速報 - 騰輝電子-KY(6672)11月營收12.89億元年增率高達260.23％",
-      "link": "https://news.cnyes.com/news/id/6679527",
-      "publishedAt": 1796295027000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "營收速報 - 精測(6510)11月營收8.01億元年增率高達101.01％",
-      "link": "https://news.cnyes.com/news/id/6679526",
-      "publishedAt": 1796295026000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "營收速報 - 慧洋-KY(2637)11月營收21.70億元年增率高達30.16％",
-      "link": "https://news.cnyes.com/news/id/6679525",
-      "publishedAt": 1796295020000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "營收速報 - 百容(2483)11月營收1.83億元年增率高達31.79％",
-      "link": "https://news.cnyes.com/news/id/6679524",
-      "publishedAt": 1796295019000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "營收速報 - 全新(2455)11月營收4.68億元年增率高達64.05％",
-      "link": "https://news.cnyes.com/news/id/6679523",
-      "publishedAt": 1796295018000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "營收速報 - 南亞科(2408)11月營收473.28億元年增率高達365.43％",
-      "link": "https://news.cnyes.com/news/id/6679522",
-      "publishedAt": 1796295017000,
+      "headline": "美國辦G20不按慣例 川普不邀IMF、世銀和聯合國 白宮：僅主權國家領袖受邀",
+      "link": "https://news.cnyes.com/news/id/6679971",
+      "publishedAt": 1796344203000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "國際政經"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "營收速報 - 華友聯(1436)11月營收3.93億元年增率高達1275.63％",
-      "link": "https://news.cnyes.com/news/id/6679521",
-      "publishedAt": 1796295015000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "AI晶片管制再升級！惠譽示警：重塑亞洲AIDC融資格局「新雲」業者首當其衝",
-      "link": "https://news.cnyes.com/news/id/6677919",
-      "publishedAt": 1796294023000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "NSA量子警告與聯準會升息疑慮夾擊 比特幣重挫逾10% 跌破5.3萬美元關卡",
-      "link": "https://news.cnyes.com/news/id/6679441",
-      "publishedAt": 1796293390000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "幣圈"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "首例！新壽電子保單專區遭異常存取 金管會：逾500人受影響 疑為撞庫測試",
-      "link": "https://news.cnyes.com/news/id/6679402",
-      "publishedAt": 1796292466000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "鴻海研究院攜手美伊利諾大學香檳分校 合作前瞻技術研究與人才佈局",
-      "link": "https://news.cnyes.com/news/id/6679440",
-      "publishedAt": 1796292417000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "宏達電備貨AI眼鏡Q3存貨大增55% 全力搶攻歐美澳市場",
-      "link": "https://news.cnyes.com/news/id/6679424",
-      "publishedAt": 1796291404000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "〈醫療科技展〉緯創醫學深化精準醫療與智慧輔具布局 拓展智慧醫療版圖",
-      "link": "https://news.cnyes.com/news/id/6679403",
-      "publishedAt": 1796291230000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "〈醫療科技展〉鴻海姜志雄：台灣智慧醫療不只卡位更要做莊 2-3年完成多模態醫學模型取證",
-      "link": "https://news.cnyes.com/news/id/6679397",
-      "publishedAt": 1796290646000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "〈台幣〉續守33元關卡內 收32.946元 升值4.5分",
-      "link": "https://news.cnyes.com/news/id/6679386",
-      "publishedAt": 1796290387000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "宏碁遊戲受惠遊戲大作《俠盜獵車手6》題材狂飆 公布10月自結虧損500萬元 EPS -0.13元",
-      "link": "https://news.cnyes.com/news/id/6679384",
-      "publishedAt": 1796290202000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "〈金寶法說〉多項新品明年陸續放量 明年下半年貢獻度高於上半年",
-      "link": "https://news.cnyes.com/news/id/6677495",
-      "publishedAt": 1796290032000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "最低2.6萬就能買！期交所首批主動式ETF期貨 00981A、00991A下周掛牌交易",
-      "link": "https://news.cnyes.com/news/id/6679382",
-      "publishedAt": 1796289985000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "南亞科11月473.28億元續創單月高 屏東3D晶圓封裝廠動土",
-      "link": "https://news.cnyes.com/news/id/6679374",
-      "publishedAt": 1796289522000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "比特幣ETF今年兩次大失血 均恰逢重要科技巨頭IPO",
-      "link": "https://news.cnyes.com/news/id/6679188",
-      "publishedAt": 1796289006000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "幣圈"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "陸反壟斷調查未結！美議員：輝達為換取北京放行邁絡思收購 承諾關鍵技術不回流美",
-      "link": "https://news.cnyes.com/news/id/6679268",
-      "publishedAt": 1796288415000,
+      "headline": "特斯拉、SpaceX傳聖誕節前宣布合併 董事長證實評估中仍卡兩大關",
+      "link": "https://news.cnyes.com/news/id/6679961",
+      "publishedAt": 1796344202000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "遠傳5G SA服務從特定場域切入採單次申請預約 總經理井琪形容為「VIP體驗」",
-      "link": "https://news.cnyes.com/news/id/6679335",
-      "publishedAt": 1796287666000,
+      "headline": "「量子破密」恐慌加劇！720萬枚比特幣面臨風險 跌破5.1萬美元創兩年新低",
+      "link": "https://news.cnyes.com/news/id/6679988",
+      "publishedAt": 1796343777000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "〈醫療科技展〉佳世達醫療事業明年估雙位數成長 藥局將透過併購增百家門市",
-      "link": "https://news.cnyes.com/news/id/6679333",
-      "publishedAt": 1796287658000,
+      "headline": "鉅亨速報 - Factset 最新調查：智原(3035-TW)EPS預估上修至3.39元，預估目標價為205.25元",
+      "link": "https://news.cnyes.com/news/id/6680000",
+      "publishedAt": 1796343056000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：國泰金(2882-TW)EPS預估下修至8.55元，預估目標價為122元",
+      "link": "https://news.cnyes.com/news/id/6679999",
+      "publishedAt": 1796343054000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：創意(3443-TW)EPS預估下修至62.05元，預估目標價為9000元",
+      "link": "https://news.cnyes.com/news/id/6679998",
+      "publishedAt": 1796343053000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：環球晶(6488-TW)EPS預估上修至18.23元，預估目標價為810元",
+      "link": "https://news.cnyes.com/news/id/6679997",
+      "publishedAt": 1796343051000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：環球晶(6488-TW)目標價調降至810元，幅度約6.36%",
+      "link": "https://news.cnyes.com/news/id/6679996",
+      "publishedAt": 1796343039000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "AI揭加密漏洞引爆資安股狂飆！Anthropic六日大漲逾47%創掛牌新高",
+      "link": "https://news.cnyes.com/news/id/6679948",
+      "publishedAt": 1796343003000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "〈港股盤後〉大型科網股承壓 恒指跌0.56% 醫藥與AI軟體股逆市爆發",
-      "link": "https://news.cnyes.com/news/id/6679336",
-      "publishedAt": 1796287497000,
+      "headline": "川普曝華許來電盛讚美經濟「百年未見」話鋒一轉抱怨升息",
+      "link": "https://news.cnyes.com/news/id/6679911",
+      "publishedAt": 1796342824000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "港股"
+        "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "12月台股ETF除息潮來了！16檔接力登場 人氣王00919年化配息率17%",
-      "link": "https://news.cnyes.com/news/id/6679330",
-      "publishedAt": 1796287219000,
+      "headline": "美股重點新聞摘要2026年12月04日",
+      "link": "https://news.cnyes.com/news/id/6679687",
+      "publishedAt": 1796342409000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "ETF"
+        "美股雷達"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "〈陸股盤後〉午後兩市重返跌勢 三大指數走低",
-      "link": "https://news.cnyes.com/news/id/6678831",
-      "publishedAt": 1796286607000,
+      "headline": "營收速報 - 2026年12月4日台股中小型公司11月營收一覽（新增96家）",
+      "link": "https://news.cnyes.com/news/id/6679973",
+      "publishedAt": 1796342110000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股營收"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "營收速報 - 2026年12月4日台股大型公司11月營收一覽（新增6家）",
+      "link": "https://news.cnyes.com/news/id/6679972",
+      "publishedAt": 1796342109000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "A股"
+        "台股營收"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "分析師：AI記憶體荒將持續至2030年 輝達與Google合占七成以上需求",
-      "link": "https://news.cnyes.com/news/id/6679234",
-      "publishedAt": 1796285404000,
+      "headline": "蘋果20週年iPhone傳重返「鈦金屬」！鈦粉訂單大增、3D列印中框受矚目",
+      "link": "https://news.cnyes.com/news/id/6679913",
+      "publishedAt": 1796341347000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "重修舊好？金正恩罕見多日訪中 北京高規格接待藏訊號 路透社析三大重點",
+      "link": "https://news.cnyes.com/news/id/6679956",
+      "publishedAt": 1796340605000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "「沒愛過她！」黃仁勳承認跟黃樂是砲友 一切都跟太太說了",
+      "link": "https://news.cnyes.com/news/id/6679964",
+      "publishedAt": 1796340394000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "股神巴菲特辭世 留給散戶的最佳建議竟是「別學我」",
+      "link": "https://news.cnyes.com/news/id/6679727",
+      "publishedAt": 1796340004000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "〈貴金屬盤後〉美國就業數據疲弱、加密貨幣重挫 金價勁揚逾2%創兩周新高",
+      "link": "https://news.cnyes.com/news/id/6679685",
+      "publishedAt": 1796338804000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "黃金"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "〈紐約匯市〉Fed升息預期支撐美元連六升 比特幣重挫逾12%",
+      "link": "https://news.cnyes.com/news/id/6679686",
+      "publishedAt": 1796338389000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "「不信你任何一句話！」黃仁勳遭兩黨圍攻 聽證會五大重點一次看",
+      "link": "https://news.cnyes.com/news/id/6679933",
+      "publishedAt": 1796337886000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "Anthropic前進印度設前沿AI實驗室 明年初啟用 瞄準政府入口網站與科研應用",
+      "link": "https://news.cnyes.com/news/id/6679925",
+      "publishedAt": 1796337603000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "貝佐斯左右手互捧 力拼低軌軍備賽！亞馬遜下訂120次發射 藍色起源奪史上最大火箭合約",
+      "link": "https://news.cnyes.com/news/id/6679924",
+      "publishedAt": 1796337010000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」",
+      "link": "https://news.cnyes.com/news/id/6679903",
+      "publishedAt": 1796336215000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "川普挺黃仁勳態度鬆動！稱聽證可能改變政府判斷",
+      "link": "https://news.cnyes.com/news/id/6679932",
+      "publishedAt": 1796335456000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "〈美股盤後〉比特幣暴跌 資安股狂飆 費半大漲3.9%重返萬點 道瓊終結七連紅",
+      "link": "https://news.cnyes.com/news/id/6679902",
+      "publishedAt": 1796334731000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2%",
+      "link": "https://news.cnyes.com/news/id/6679892",
+      "publishedAt": 1796334004000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "能源"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "比特幣暴跌15% 失守5.2萬美元！加密安全警訊引爆逾20億美元清算潮",
+      "link": "https://news.cnyes.com/news/id/6679910",
+      "publishedAt": 1796333510000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "特斯拉恐面臨數百萬美元賠償！加州法官初步認定歧視黑人員工 種族騷擾近乎天天發生",
+      "link": "https://news.cnyes.com/news/id/6679901",
+      "publishedAt": 1796333406000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Victoria's Secret & CompanyVSXY-US的目標價調降至100元，幅度約5.21%",
+      "link": "https://news.cnyes.com/news/id/6679909",
+      "publishedAt": 1796328927000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：布魯克菲爾德BN-US的目標價調降至52元，幅度約6.31%",
+      "link": "https://news.cnyes.com/news/id/6679908",
+      "publishedAt": 1796328921000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "盤中速報 - 思佳訊半導體(SWKS-US)大漲5.04%，報81.2美元",
+      "link": "https://news.cnyes.com/news/id/6679881",
+      "publishedAt": 1796324833000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "「我們沒有不誠實」黃仁勳否認停列星國營收是為掩蓋Megaspeed交易",
+      "link": "https://news.cnyes.com/news/id/6679850",
+      "publishedAt": 1796324141000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796346858483
+    },
+    {
+      "headline": "美國收緊晶片限制後拚突圍！MiniMax推M4 瞄準華為算力",
+      "link": "https://news.cnyes.com/news/id/6679815",
+      "publishedAt": 1796322892000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "科技"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "現貨價三週挫20%！記憶體行情告別普漲 模組廠低價庫存見底迎分化",
-      "link": "https://news.cnyes.com/news/id/6679248",
-      "publishedAt": 1796284205000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
+      "headline": "鉅亨速報 - Factset 最新調查：特許通訊(CHTR-US)EPS預估下修至10.93元，預估目標價為135.00元",
+      "link": "https://news.cnyes.com/news/id/6679871",
+      "publishedAt": 1796321736000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
       "categories": [
-        "台股新聞"
+        "美股預估"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "外送專法上路百天 Uber Eats：訂單量減少1成",
-      "link": "https://news.cnyes.com/news/id/6679270",
-      "publishedAt": 1796284127000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
+      "headline": "鉅亨速報 - Factset 最新調查：莫德納MRNA-US的目標價調升至165元，幅度約13.79%",
+      "link": "https://news.cnyes.com/news/id/6679870",
+      "publishedAt": 1796321726000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
       "categories": [
-        "台股新聞"
+        "美股預估"
       ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     },
     {
-      "headline": "八大科技巨頭聯手響應美國政府 呼籲加速移轉後量子加密標準",
-      "link": "https://news.cnyes.com/news/id/6679187",
-      "publishedAt": 1796283605000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
+      "headline": "鉅亨速報 - Factset 最新調查：蒂斯-萊特CW-US的目標價調降至570元，幅度約4.6%",
+      "link": "https://news.cnyes.com/news/id/6679869",
+      "publishedAt": 1796321720000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
       "categories": [
-        "幣圈"
+        "美股預估"
       ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "離岸風電併網遞延？龔明鑫曝台電拚明年Q1達標 今年裝置量達5GW",
-      "link": "https://news.cnyes.com/news/id/6678087",
-      "publishedAt": 1796282439000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台灣政經"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "升息預期與強勁數據推動 美元指數創20個月新高 日元面臨干預警戒",
-      "link": "https://news.cnyes.com/news/id/6679244",
-      "publishedAt": 1796281743000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "外匯"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "黃仁勳參議院聽證會後，台股要買？要賣？",
-      "link": "https://news.cnyes.com/news/id/6679245",
-      "publishedAt": 1796280850000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "專家觀點"
-      ],
-      "fetchedAt": 1796296820797
-    },
-    {
-      "headline": "華碩攜手北榮打造臨床代理式AI平台 智慧醫療落地逾百家院所、進軍東南亞",
-      "link": "https://news.cnyes.com/news/id/6674122",
-      "publishedAt": 1796280603000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796296820797
+      "fetchedAt": 1796346858483
     }
   ],
   "failedSources": [],
