@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-04T23:49:02.610555+00:00",
-  "generatedAt": "2026-12-04T23:49:02.610555+00:00",
+  "timestamp": "2026-12-05T07:28:59.113028+00:00",
+  "generatedAt": "2026-12-05T07:28:59.113028+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-05",
-    "attemptedAt": 1796428140612,
+    "attemptedAt": 1796455737507,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,17 +121,17 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1796428140612,
+        "checkedAt": 1796455737507,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1796428140612,
+        "checkedAt": 1796455737507,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1796428140612,
+        "checkedAt": 1796455737507,
         "error": null
       }
     },
@@ -151,10 +151,10 @@
       "region": "TW",
       "currency": "NT$",
       "price": 40963.46,
-      "change": -1079.63,
+      "change": -1079.64,
       "changePct": -2.57,
-      "asOf": "2026-12-04T05:33:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-04T05:33:15+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -163,12 +163,12 @@
       "name": "OTC 櫃買指數",
       "region": "TW",
       "currency": "NT$",
-      "price": 317.9,
-      "change": -7.02,
-      "changePct": -2.16,
-      "asOf": "2026-12-04T05:33:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "id": "spx",
@@ -190,7 +190,7 @@
       "region": "US",
       "currency": "$",
       "price": 24186.78,
-      "change": -586.24,
+      "change": -586.22,
       "changePct": -2.37,
       "asOf": "2026-12-04T22:15:59+00:00",
       "source": "Yahoo Finance",
@@ -203,7 +203,7 @@
       "region": "US",
       "currency": "$",
       "price": 9362.482,
-      "change": -639.81,
+      "change": -639.82,
       "changePct": -6.4,
       "asOf": "2026-12-04T22:15:59+00:00",
       "source": "Yahoo Finance",
