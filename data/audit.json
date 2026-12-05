@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T00:25:51.447Z",
-  "expiresAt": "2026-12-05T01:10:51.447Z",
+  "checkedAt": "2026-12-05T01:01:53.521Z",
+  "expiresAt": "2026-12-05T01:46:53.521Z",
   "status": "ok",
   "scope": {
     "quotes": [
@@ -679,7 +679,7 @@
     {
       "id": "sessions:AMD:previous-close",
       "status": "pass",
-      "message": "AMD 盤前及正常盤漲跌基準應為前收 490.4884"
+      "message": "AMD 盤前及正常盤漲跌基準應為前收 490.488"
     },
     {
       "id": "sessions:AVGO",
