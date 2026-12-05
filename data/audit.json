@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-05T17:04:13.320Z",
-  "expiresAt": "2026-12-05T17:49:13.320Z",
-  "status": "partial",
+  "checkedAt": "2026-12-05T17:54:03.021Z",
+  "expiresAt": "2026-12-05T18:39:03.021Z",
+  "status": "ok",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,8 +40,8 @@
     ]
   },
   "counts": {
-    "pass": 183,
-    "skip": 1,
+    "pass": 185,
+    "skip": 0,
     "pending": 0,
     "warning": 0
   },
@@ -229,7 +229,7 @@
     {
       "id": "quote:AMD:time",
       "status": "pass",
-      "message": "AMD 來源時間 2026-12-04T21:00:00.000Z／交易日檢查"
+      "message": "AMD 來源時間 2026-12-04T21:00:01.000Z／交易日檢查"
     },
     {
       "id": "quote:AMD:change",
@@ -673,8 +673,13 @@
     },
     {
       "id": "sessions:AMD:compare",
-      "status": "skip",
-      "message": "AMD 報價時間或類型不同，未直接比價"
+      "status": "pass",
+      "message": "AMD 同來源時間：自選股 451.14／正常盤 451.14"
+    },
+    {
+      "id": "sessions:AMD:previous-close",
+      "status": "pass",
+      "message": "AMD 盤前及正常盤漲跌基準應為前收 490.488"
     },
     {
       "id": "sessions:AVGO",
