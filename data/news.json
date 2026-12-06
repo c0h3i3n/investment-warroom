@@ -1,487 +1,487 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:16:29.785Z",
-  "checkedAt": 1796541389785,
+  "generatedAt": "2026-12-06T16:59:18.524Z",
+  "checkedAt": 1796576358524,
   "data": [
     {
-      "headline": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
-      "link": "https://news.cnyes.com/news/id/6681925",
-      "publishedAt": 1796539194000,
+      "headline": "盤中速報 - 大零幣大漲9.35%，報837.7美元",
+      "link": "https://news.cnyes.com/news/id/6682169",
+      "publishedAt": 1796574019000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "失蹤12年！馬航MH370今日重啟搜尋",
-      "link": "https://news.cnyes.com/news/id/6681920",
-      "publishedAt": 1796538430000,
+      "headline": "盤中速報 - 比特幣現金大漲17.62%，報178.2美元",
+      "link": "https://news.cnyes.com/news/id/6682167",
+      "publishedAt": 1796573143000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - Aptos大漲25.13%，報0.38美元",
+      "link": "https://news.cnyes.com/news/id/6682166",
+      "publishedAt": 1796573143000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - Worldcoin大漲15.14%，報0.21美元",
+      "link": "https://news.cnyes.com/news/id/6682165",
+      "publishedAt": 1796573142000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - Arbitrum大漲21.6%，報0.11美元",
+      "link": "https://news.cnyes.com/news/id/6682164",
+      "publishedAt": 1796573141000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - AAVE大漲15.73%，報84美元",
+      "link": "https://news.cnyes.com/news/id/6682163",
+      "publishedAt": 1796573140000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - INJ大漲21.9%，報5.517美元",
+      "link": "https://news.cnyes.com/news/id/6682162",
+      "publishedAt": 1796573138000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 雪崩代幣大漲10.78%，報5.71美元",
+      "link": "https://news.cnyes.com/news/id/6682161",
+      "publishedAt": 1796573137000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 恆星幣大漲13.6%，報0.1203美元",
+      "link": "https://news.cnyes.com/news/id/6682160",
+      "publishedAt": 1796573135000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - Ethena大漲12.19%，報0.09美元",
+      "link": "https://news.cnyes.com/news/id/6682159",
+      "publishedAt": 1796573134000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - LINK大漲9.46%，報7.625美元",
+      "link": "https://news.cnyes.com/news/id/6682158",
+      "publishedAt": 1796573133000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 艾達幣大漲10.64%，報0.129美元",
+      "link": "https://news.cnyes.com/news/id/6682157",
+      "publishedAt": 1796573132000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 哈希圖大漲16.42%，報0.0518美元",
+      "link": "https://news.cnyes.com/news/id/6682156",
+      "publishedAt": 1796573131000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - UNI大漲13.51%，報4.05美元",
+      "link": "https://news.cnyes.com/news/id/6682155",
+      "publishedAt": 1796573131000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - Sui大漲12.79%，報0.6美元",
+      "link": "https://news.cnyes.com/news/id/6682154",
+      "publishedAt": 1796573130000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 阿拉貢大漲12.19%，報0.1344美元",
+      "link": "https://news.cnyes.com/news/id/6682153",
+      "publishedAt": 1796573129000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 狗狗幣大漲16.05%，報0.04903美元",
+      "link": "https://news.cnyes.com/news/id/6682152",
+      "publishedAt": 1796573127000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - NEAR大漲15.08%，報2.968美元",
+      "link": "https://news.cnyes.com/news/id/6682151",
+      "publishedAt": 1796573125000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 幣安幣大漲10.87%，報457.2美元",
+      "link": "https://news.cnyes.com/news/id/6682150",
+      "publishedAt": 1796573125000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 瑞波幣大漲9.89%，報0.7781美元",
+      "link": "https://news.cnyes.com/news/id/6682149",
+      "publishedAt": 1796573125000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - SOL大漲14.44%，報61.8美元",
+      "link": "https://news.cnyes.com/news/id/6682148",
+      "publishedAt": 1796573124000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 以太幣大漲12.02%，報1,439.23美元",
+      "link": "https://news.cnyes.com/news/id/6682147",
+      "publishedAt": 1796573122000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "盤中速報 - 比特幣大漲10.01%，報46,446.38美元",
+      "link": "https://news.cnyes.com/news/id/6682146",
+      "publishedAt": 1796573120000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "「美國面臨的是通縮」 川普要求大幅降息：高利率致房市「死寂」 Fed難辭其咎",
+      "link": "https://news.cnyes.com/news/id/6682124",
+      "publishedAt": 1796572805000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "輝達AI伺服器暫停出貨風波延燒 仁寶澄清：並非事實、伺服器業務一切正常",
-      "link": "https://news.cnyes.com/news/id/6681922",
-      "publishedAt": 1796538358000,
+      "headline": "盤中速報 - LINK大漲8.29%，報7.667美元",
+      "link": "https://news.cnyes.com/news/id/6682123",
+      "publishedAt": 1796571323000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796576358524
+    },
+    {
+      "headline": "輝達急喊卡台廠出貨？嚴防AI伺服器違規轉運中國 經部證實三點",
+      "link": "https://news.cnyes.com/news/id/6682116",
+      "publishedAt": 1796569739000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "AI威脅比特幣安全？Anthropic研究引爆加密貨幣恐慌、比特幣5天暴跌逾25%",
-      "link": "https://news.cnyes.com/news/id/6681737",
-      "publishedAt": 1796537443000,
+      "headline": "盤中速報 - Aptos大漲17.32%，報0.36美元",
+      "link": "https://news.cnyes.com/news/id/6682113",
+      "publishedAt": 1796567717000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "幣圈"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數",
-      "link": "https://news.cnyes.com/news/id/6680915",
-      "publishedAt": 1796534574000,
+      "headline": "恒生科技指數大擴容！新增20檔成分股、總數增至50檔 AI半導體成投資焦點",
+      "link": "https://news.cnyes.com/news/id/6681958",
+      "publishedAt": 1796565611000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "港股"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "中國高爾夫球場 關了一家又一家",
-      "link": "https://news.cnyes.com/news/id/6681862",
-      "publishedAt": 1796532288000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "大陸政經"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "輝達CUDA護城河遭挑戰！中國5大AI模型適配華為昇騰950DT晶片",
-      "link": "https://news.cnyes.com/news/id/6681413",
-      "publishedAt": 1796530203000,
+      "headline": "本週操盤筆記：Fed升息在即、澳紐瑞加利率決議、中國出口與CPI",
+      "link": "https://news.cnyes.com/news/id/6681400",
+      "publishedAt": 1796565005000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "手機漲價催出「修機潮」！維修店5年營收暴增6成衝破千億「這縣市」最愛修手機",
-      "link": "https://news.cnyes.com/news/id/6681738",
-      "publishedAt": 1796519404000,
+      "headline": "盤中速報 - 大零幣大漲8.05%，報812.4美元",
+      "link": "https://news.cnyes.com/news/id/6682076",
+      "publishedAt": 1796563221000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台灣政經"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "慧友明年本業力拚損平 攜手亞元搶攻機器人與智慧工廠商機",
-      "link": "https://news.cnyes.com/news/id/6680922",
-      "publishedAt": 1796517003000,
+      "headline": "盤中速報 - 艾達幣大漲10.65%，報0.1278美元",
+      "link": "https://news.cnyes.com/news/id/6682073",
+      "publishedAt": 1796562325000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "19名質詢黃仁勳的美參議員收受Anthropic政治獻金！逾120萬美元引發利益衝突疑慮",
-      "link": "https://news.cnyes.com/news/id/6681699",
-      "publishedAt": 1796515206000,
+      "headline": "盤中速報 - Ethena大漲15.18%，報0.09美元",
+      "link": "https://news.cnyes.com/news/id/6682072",
+      "publishedAt": 1796562324000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股雷達"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "比爾蓋茲砲轟馬斯克：DOGE削減援助造成「數十萬」死亡！馬斯克反擊",
-      "link": "https://news.cnyes.com/news/id/6681700",
-      "publishedAt": 1796511604000,
+      "headline": "盤中速報 - UNI大漲13.04%，報4.03美元",
+      "link": "https://news.cnyes.com/news/id/6682071",
+      "publishedAt": 1796562324000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股雷達"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "買比特幣想分散風險？彭博專欄：你可能只是繞路押注AI",
-      "link": "https://news.cnyes.com/news/id/6681151",
-      "publishedAt": 1796481006000,
+      "headline": "盤中速報 - Sui大漲12.78%，報0.59美元",
+      "link": "https://news.cnyes.com/news/id/6682070",
+      "publishedAt": 1796562323000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "幣圈"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "比爾蓋茲示警AI已跨越危險門檻！未來重大網攻恐每周發生、人類工作恐剩不到10%",
-      "link": "https://news.cnyes.com/news/id/6681517",
-      "publishedAt": 1796479203000,
+      "headline": "盤中速報 - 狗狗幣大漲14.49%，報0.04882美元",
+      "link": "https://news.cnyes.com/news/id/6682069",
+      "publishedAt": 1796562323000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股雷達"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "旺季反常延長！東南亞貨櫃海運熱度延續數月",
-      "link": "https://news.cnyes.com/news/id/6681668",
-      "publishedAt": 1796478757000,
+      "headline": "盤中速報 - 幣安幣大漲10.8%，報457.4美元",
+      "link": "https://news.cnyes.com/news/id/6682068",
+      "publishedAt": 1796562322000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "國際政經"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
-      "link": "https://news.cnyes.com/news/id/6681133",
-      "publishedAt": 1796473804000,
+      "headline": "盤中速報 - 以太幣大漲12.88%，報1,436美元",
+      "link": "https://news.cnyes.com/news/id/6682067",
+      "publishedAt": 1796562321000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股雷達"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "長鑫科技傳量產32Gb DDR5晶片！搶攻AI伺服器市場、挑戰三星與SK海力士",
-      "link": "https://news.cnyes.com/news/id/6681412",
-      "publishedAt": 1796472605000,
+      "headline": "盤中速報 - 比特幣大漲12.46%，報46,685.1美元",
+      "link": "https://news.cnyes.com/news/id/6682066",
+      "publishedAt": 1796562321000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "A股"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "福建隧道起火事故 遇難者家屬：大巴司機自行脫身 未通知乘客",
-      "link": "https://news.cnyes.com/news/id/6681630",
-      "publishedAt": 1796470016000,
+      "headline": "盤中速報 - Worldcoin大漲11.61%，報0.21美元",
+      "link": "https://news.cnyes.com/news/id/6682063",
+      "publishedAt": 1796561422000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "大陸政經"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     },
     {
-      "headline": "特斯拉合併SpaceX恐稀釋股權50%！馬斯克持股33%卻掌握76%投票權",
-      "link": "https://news.cnyes.com/news/id/6681409",
-      "publishedAt": 1796469004000,
+      "headline": "盤中速報 - 比特幣現金大漲11.24%，報176.2美元",
+      "link": "https://news.cnyes.com/news/id/6682062",
+      "publishedAt": 1796561422000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股雷達"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
-      "link": "https://news.cnyes.com/news/id/6681535",
-      "publishedAt": 1796457373000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "囤幣大戶Metaplanet 考慮出售15%比特幣持倉",
-      "link": "https://news.cnyes.com/news/id/6681524",
-      "publishedAt": 1796454178000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "幣圈"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "美股下周邁入23小時交易時代 亞洲投資者將迎來哪些變化？",
-      "link": "https://news.cnyes.com/news/id/6681426",
-      "publishedAt": 1796452522000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "《紐時》調查顯示近400台輝達伺服器落在內蒙古、上海、安徽！美國晶片管制從算力轉向位置",
-      "link": "https://news.cnyes.com/news/id/6681411",
-      "publishedAt": 1796445603000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "〈熱門股〉安碁資訊周漲逾4成 股價追平歷史前高",
-      "link": "https://news.cnyes.com/news/id/6681351",
-      "publishedAt": 1796445002000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "MiniMax推出2.74兆參數M4！每次僅動用660億參數 中國AI晶片跑出3倍效能",
-      "link": "https://news.cnyes.com/news/id/6681416",
-      "publishedAt": 1796444403000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
-      "link": "https://news.cnyes.com/news/id/6680248",
-      "publishedAt": 1796443803000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
-      "link": "https://news.cnyes.com/news/id/6681421",
-      "publishedAt": 1796442637000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "黃仁勳二度下台時間近了？預測市場押明年3月前離職機率升至三成",
-      "link": "https://news.cnyes.com/news/id/6681236",
-      "publishedAt": 1796442604000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "馬斯克揭特斯拉長期營收藍圖！Optimus占比上看80%、汽車業務僅剩5%",
-      "link": "https://news.cnyes.com/news/id/6681418",
-      "publishedAt": 1796442004000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "紐時：中國駭客疑用AI工具Artex入侵CIA、FBI及農業部系統",
-      "link": "https://news.cnyes.com/news/id/6681429",
-      "publishedAt": 1796441404000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "比特幣跌破4.3萬美元！單日暴跌逾16% 創近22個月新低 量子運算威脅引爆拋售潮",
-      "link": "https://news.cnyes.com/news/id/6681410",
-      "publishedAt": 1796439654000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "幣圈"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "OpenAI營收踩煞車 輝達內控爆雷 AI概念股掀拋售潮",
-      "link": "https://news.cnyes.com/news/id/6681029",
-      "publishedAt": 1796436840000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
-      "link": "https://news.cnyes.com/news/id/6679589",
-      "publishedAt": 1796436006000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "散戶也能學巴菲特選股！研究破解「股神」投資公式：低P/B、低Beta搭配高股利",
-      "link": "https://news.cnyes.com/news/id/6679944",
-      "publishedAt": 1796434239000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "〈熱門股〉外資連11買！大銀微系統單周飆漲逾35% 法人看旺Q4表現",
-      "link": "https://news.cnyes.com/news/id/6680160",
-      "publishedAt": 1796433603000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "〈熱門股〉金寶明年新品齊發力看好毛利率表現 周漲逾2成",
-      "link": "https://news.cnyes.com/news/id/6679777",
-      "publishedAt": 1796433004000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "歐盟重啟3%數位稅！里貝拉嗆科技巨頭「零錢而已」籲領袖別向美國低頭",
-      "link": "https://news.cnyes.com/news/id/6681295",
-      "publishedAt": 1796431803000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "川普喊台積在美投資增至3650億美元！台積電急澄清：仍是2650億",
-      "link": "https://news.cnyes.com/news/id/6681257",
-      "publishedAt": 1796431370000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "〈熱門股〉撼訊高階顯卡需求回補及工控專案 本周股價強漲逾二成",
-      "link": "https://news.cnyes.com/news/id/6680931",
-      "publishedAt": 1796430603000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "台積電美廠動土變「搶產能」現場！蘇姿丰、陳福陽齊喊「要更多晶圓」",
-      "link": "https://news.cnyes.com/news/id/6681251",
-      "publishedAt": 1796429448000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
-    },
-    {
-      "headline": "美股重點新聞摘要2026年12月05日",
-      "link": "https://news.cnyes.com/news/id/6680011",
-      "publishedAt": 1796429406000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796541389785
+      "fetchedAt": 1796576358524
     }
   ],
   "failedSources": [],
