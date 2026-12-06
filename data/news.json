@@ -1,8 +1,128 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T23:07:36.961Z",
-  "checkedAt": 1796512056961,
+  "generatedAt": "2026-12-06T07:16:29.785Z",
+  "checkedAt": 1796541389785,
   "data": [
+    {
+      "headline": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
+      "link": "https://news.cnyes.com/news/id/6681925",
+      "publishedAt": 1796539194000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "失蹤12年！馬航MH370今日重啟搜尋",
+      "link": "https://news.cnyes.com/news/id/6681920",
+      "publishedAt": 1796538430000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "輝達AI伺服器暫停出貨風波延燒 仁寶澄清：並非事實、伺服器業務一切正常",
+      "link": "https://news.cnyes.com/news/id/6681922",
+      "publishedAt": 1796538358000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "AI威脅比特幣安全？Anthropic研究引爆加密貨幣恐慌、比特幣5天暴跌逾25%",
+      "link": "https://news.cnyes.com/news/id/6681737",
+      "publishedAt": 1796537443000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "幣圈"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數",
+      "link": "https://news.cnyes.com/news/id/6680915",
+      "publishedAt": 1796534574000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "中國高爾夫球場 關了一家又一家",
+      "link": "https://news.cnyes.com/news/id/6681862",
+      "publishedAt": 1796532288000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "大陸政經"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "輝達CUDA護城河遭挑戰！中國5大AI模型適配華為昇騰950DT晶片",
+      "link": "https://news.cnyes.com/news/id/6681413",
+      "publishedAt": 1796530203000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "手機漲價催出「修機潮」！維修店5年營收暴增6成衝破千億「這縣市」最愛修手機",
+      "link": "https://news.cnyes.com/news/id/6681738",
+      "publishedAt": 1796519404000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台灣政經"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "慧友明年本業力拚損平 攜手亞元搶攻機器人與智慧工廠商機",
+      "link": "https://news.cnyes.com/news/id/6680922",
+      "publishedAt": 1796517003000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796541389785
+    },
+    {
+      "headline": "19名質詢黃仁勳的美參議員收受Anthropic政治獻金！逾120萬美元引發利益衝突疑慮",
+      "link": "https://news.cnyes.com/news/id/6681699",
+      "publishedAt": 1796515206000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796541389785
+    },
     {
       "headline": "比爾蓋茲砲轟馬斯克：DOGE削減援助造成「數十萬」死亡！馬斯克反擊",
       "link": "https://news.cnyes.com/news/id/6681700",
@@ -13,7 +133,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "買比特幣想分散風險？彭博專欄：你可能只是繞路押注AI",
@@ -25,7 +145,7 @@
       "categories": [
         "幣圈"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "比爾蓋茲示警AI已跨越危險門檻！未來重大網攻恐每周發生、人類工作恐剩不到10%",
@@ -37,7 +157,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "旺季反常延長！東南亞貨櫃海運熱度延續數月",
@@ -49,7 +169,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "「我一個字也不信」！共和黨重砲質詢黃仁勳 川普力挺遇考驗",
@@ -61,7 +181,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "長鑫科技傳量產32Gb DDR5晶片！搶攻AI伺服器市場、挑戰三星與SK海力士",
@@ -73,7 +193,7 @@
       "categories": [
         "A股"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "福建隧道起火事故 遇難者家屬：大巴司機自行脫身 未通知乘客",
@@ -85,7 +205,7 @@
       "categories": [
         "大陸政經"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "特斯拉合併SpaceX恐稀釋股權50%！馬斯克持股33%卻掌握76%投票權",
@@ -97,7 +217,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
@@ -109,7 +229,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "囤幣大戶Metaplanet 考慮出售15%比特幣持倉",
@@ -121,7 +241,7 @@
       "categories": [
         "幣圈"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "美股下周邁入23小時交易時代 亞洲投資者將迎來哪些變化？",
@@ -133,7 +253,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "《紐時》調查顯示近400台輝達伺服器落在內蒙古、上海、安徽！美國晶片管制從算力轉向位置",
@@ -145,7 +265,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "〈熱門股〉安碁資訊周漲逾4成 股價追平歷史前高",
@@ -157,7 +277,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "MiniMax推出2.74兆參數M4！每次僅動用660億參數 中國AI晶片跑出3倍效能",
@@ -169,7 +289,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
@@ -181,7 +301,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
@@ -193,7 +313,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "黃仁勳二度下台時間近了？預測市場押明年3月前離職機率升至三成",
@@ -205,7 +325,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "馬斯克揭特斯拉長期營收藍圖！Optimus占比上看80%、汽車業務僅剩5%",
@@ -217,7 +337,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "紐時：中國駭客疑用AI工具Artex入侵CIA、FBI及農業部系統",
@@ -229,7 +349,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "比特幣跌破4.3萬美元！單日暴跌逾16% 創近22個月新低 量子運算威脅引爆拋售潮",
@@ -241,7 +361,7 @@
       "categories": [
         "幣圈"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "OpenAI營收踩煞車 輝達內控爆雷 AI概念股掀拋售潮",
@@ -253,7 +373,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "雙雄「土洋對決」！第一金獲00878納入強漲逾6% 兆豐金前10月賺贏去年配息看俏",
@@ -265,7 +385,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "散戶也能學巴菲特選股！研究破解「股神」投資公式：低P/B、低Beta搭配高股利",
@@ -277,7 +397,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "〈熱門股〉外資連11買！大銀微系統單周飆漲逾35% 法人看旺Q4表現",
@@ -289,7 +409,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "〈熱門股〉金寶明年新品齊發力看好毛利率表現 周漲逾2成",
@@ -301,7 +421,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "歐盟重啟3%數位稅！里貝拉嗆科技巨頭「零錢而已」籲領袖別向美國低頭",
@@ -313,7 +433,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "川普喊台積在美投資增至3650億美元！台積電急澄清：仍是2650億",
@@ -325,7 +445,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "〈熱門股〉撼訊高階顯卡需求回補及工控專案 本周股價強漲逾二成",
@@ -337,7 +457,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "台積電美廠動土變「搶產能」現場！蘇姿丰、陳福陽齊喊「要更多晶圓」",
@@ -349,7 +469,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     },
     {
       "headline": "美股重點新聞摘要2026年12月05日",
@@ -361,127 +481,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "SEC控Freedom詐欺 IPO直通車是假 欠客戶40億美元",
-      "link": "https://news.cnyes.com/news/id/6681287",
-      "publishedAt": 1796428858000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "營收速報 - 2026年12月5日台股中小型公司11月營收一覽（新增210家）",
-      "link": "https://news.cnyes.com/news/id/6681310",
-      "publishedAt": 1796428518000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "營收速報 - 2026年12月5日台股大型公司11月營收一覽（新增12家）",
-      "link": "https://news.cnyes.com/news/id/6681309",
-      "publishedAt": 1796428515000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "OpenAI營收踩煞車引爆科技股賣壓！美銀示警：現在還不是閉眼抄底時刻",
-      "link": "https://news.cnyes.com/news/id/6681273",
-      "publishedAt": 1796428207000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "「AI交易」回暖但避險至上 全球股票基金單週吸金171億美元！歐洲包辦近七成資金流入",
-      "link": "https://news.cnyes.com/news/id/6681266",
-      "publishedAt": 1796426405000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "歐亞股"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
-      "link": "https://news.cnyes.com/news/id/6681280",
-      "publishedAt": 1796424606000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
-      "link": "https://news.cnyes.com/news/id/6681260",
-      "publishedAt": 1796424604000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "黃仁勳再赴國會！12月10日將出席眾院情報委員會「機密聽證」",
-      "link": "https://news.cnyes.com/news/id/6681281",
-      "publishedAt": 1796423349000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "台積電再加碼千億美元！魏哲家：亞利桑那總投資擴至2650億美元",
-      "link": "https://news.cnyes.com/news/id/6681263",
-      "publishedAt": 1796422943000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796512056961
-    },
-    {
-      "headline": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
-      "link": "https://news.cnyes.com/news/id/6681027",
-      "publishedAt": 1796422488000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796512056961
+      "fetchedAt": 1796541389785
     }
   ],
   "failedSources": [],
