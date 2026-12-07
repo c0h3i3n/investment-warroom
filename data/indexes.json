@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-07T08:35:11.427883+00:00",
-  "generatedAt": "2026-12-07T08:35:11.427883+00:00",
+  "timestamp": "2026-12-07T21:44:10.865643+00:00",
+  "generatedAt": "2026-12-07T21:44:10.865643+00:00",
   "calendar": {
     "schemaVersion": 1,
-    "date": "2026-12-07",
-    "attemptedAt": 1796632509363,
+    "date": "2026-12-08",
+    "attemptedAt": 1796679849194,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,17 +121,17 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1796632509363,
+        "checkedAt": 1796679849194,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1796632509363,
+        "checkedAt": 1796679849194,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1796632509363,
+        "checkedAt": 1796679849194,
         "error": null
       }
     },
@@ -176,10 +176,10 @@
       "name": "S&P 500",
       "region": "US",
       "currency": "$",
-      "price": 7297.07,
-      "change": -108.91,
-      "changePct": -1.47,
-      "asOf": "2026-12-04T21:45:25+00:00",
+      "price": 7222.54,
+      "change": -74.53,
+      "changePct": -1.02,
+      "asOf": "2026-12-07T21:37:39+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -189,10 +189,10 @@
       "name": "NASDAQ",
       "region": "US",
       "currency": "$",
-      "price": 24186.78,
-      "change": -586.22,
-      "changePct": -2.37,
-      "asOf": "2026-12-04T22:15:59+00:00",
+      "price": 23826.035,
+      "change": -360.74,
+      "changePct": -1.49,
+      "asOf": "2026-12-07T21:44:10+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -202,10 +202,10 @@
       "name": "費城半導體 SOX",
       "region": "US",
       "currency": "$",
-      "price": 9362.482,
-      "change": -639.82,
-      "changePct": -6.4,
-      "asOf": "2026-12-04T22:15:59+00:00",
+      "price": 8991.846,
+      "change": -370.64,
+      "changePct": -3.96,
+      "asOf": "2026-12-07T21:44:09+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }
