@@ -1,8 +1,80 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:50:47.952Z",
-  "checkedAt": 1796629847952,
+  "generatedAt": "2026-12-07T08:35:29.927Z",
+  "checkedAt": 1796632529927,
   "data": [
+    {
+      "headline": "〈陸股盤後〉中國要實施更加積極有效財政政策 市場不領情",
+      "link": "https://news.cnyes.com/news/id/6681839",
+      "publishedAt": 1796632206000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "A股"
+      ],
+      "fetchedAt": 1796632529927
+    },
+    {
+      "headline": "川普再提300%關稅威脅 三星與SK海力士面臨投資兩難",
+      "link": "https://news.cnyes.com/news/id/6682723",
+      "publishedAt": 1796631606000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "歐亞股"
+      ],
+      "fetchedAt": 1796632529927
+    },
+    {
+      "headline": "1300→760！伯恩斯坦降評美光、狂砍目標價42%：超額現金紅利耗盡 HBM佔比偏低成最大拖累",
+      "link": "https://news.cnyes.com/news/id/6682738",
+      "publishedAt": 1796631122000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796632529927
+    },
+    {
+      "headline": "望隼受惠日本客戶訂單增加 11月營收4.41億元創歷史單月高",
+      "link": "https://news.cnyes.com/news/id/6682845",
+      "publishedAt": 1796630709000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796632529927
+    },
+    {
+      "headline": "AI行情還沒結束 國泰世華林啟超：台股明年獲利拚10兆元 大盤挑戰54000點",
+      "link": "https://news.cnyes.com/news/id/6682804",
+      "publishedAt": 1796630657000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796632529927
+    },
+    {
+      "headline": "美出口管制影響 巨有科技11月營收月減近4成 中長期需求仍正向",
+      "link": "https://news.cnyes.com/news/id/6682805",
+      "publishedAt": 1796630338000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1796632529927
+    },
     {
       "headline": "加班消化訂單！上銀11月營收29.02億元、大銀4.29億元 雙寫單月新高",
       "link": "https://news.cnyes.com/news/id/6682787",
@@ -13,7 +85,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "再破160！美日財長會談後日元續貶 市場為何仍堅定做空日元？升息也救不了？",
@@ -25,7 +97,7 @@
       "categories": [
         "外匯"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "大同攜手Amppera攻中東AIDC商機 明年訂單挑戰200萬美元",
@@ -37,7 +109,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "台股重摔2077點市場聚焦海外布局 貝萊德調升美股至「加碼」看好大型龍頭股",
@@ -49,7 +121,7 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "AI威脅密碼學 Coinbase執行長：傳統銀行受威脅遠高於比特幣",
@@ -61,7 +133,7 @@
       "categories": [
         "科技"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "中國公民梁傑財 在紐約地鐵被圍毆身亡 捐款名單現艾克曼、蘇姿丰",
@@ -73,7 +145,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "研華11月營收116.94億元續創單月高 累計營收破千億大關",
@@ -85,7 +157,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "2027股債投資迎新局 AI下半場開打 野村投信：股票加碼、債券重拾價值 掌握AI變現與高息債券契機",
@@ -97,7 +169,7 @@
       "categories": [
         "基金"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "00983T股債輪流當家！復華台美策略精準高息ETF，景氣低迷時為何反而提高股票比重？",
@@ -109,7 +181,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "AI投資只看晶片夠嗎？00409A主動復華全球50，如何尋找下一波全球贏家？",
@@ -121,7 +193,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "受累證券單月轉虧 國票金11月純益269萬元、前11月仍賺37.75億元",
@@ -133,7 +205,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：富邦金(2881-TW)EPS預估下修至9.74元，預估目標價為152.85元",
@@ -145,7 +217,7 @@
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "全球銀行恐砸250億美元補漏洞！戴蒙怒斥大型科技公司：用AI防網攻等於「向縱火犯買滅火器」",
@@ -157,7 +229,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "加密恐慌引發暴跌後 比特幣周一反彈9% 至4.7萬美元上方",
@@ -169,7 +241,7 @@
       "categories": [
         "幣圈"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 中菲行(5609)11月營收38.38億元年增率高達46.55％",
@@ -181,7 +253,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "台股操盤人筆記--無差別下跌後，反彈將由獲利分出高下",
@@ -193,7 +265,7 @@
       "categories": [
         "基金"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "路透：美國NSA擬收緊AI密碼學研究管控 Google與OpenAI等巨頭已暫停探索",
@@ -205,7 +277,7 @@
       "categories": [
         "科技"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "超美趕中！日本AI機器人指數波段強彈近17% 2027年行情蓄勢待發",
@@ -217,7 +289,7 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "摩爾定律撞牆後錢往哪走？高盛點名五大環節：台積電、定製ASIC、先進封裝成2028主戰場",
@@ -229,7 +301,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "集保eNotice服務用戶再創高 突破200萬人大關",
@@ -241,7 +313,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "南亞再攜手韓國LS Electric簽MOU 拓展全球高端電力系統整合",
@@ -253,7 +325,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "烏克蘭戰爭爆發以來 俄羅斯60萬人陣亡 一代人性命被斷送",
@@ -265,7 +337,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 振樺電(8114)11月營收16.52億元年增率高達90.71％",
@@ -277,7 +349,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 研揚(6579)11月營收10.34億元年增率高達49.64％",
@@ -289,7 +361,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 愛普(6531)11月營收11.54億元年增率高達112.82％",
@@ -301,7 +373,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 藥華藥(6446)11月營收31.37億元年增率高達101.96％",
@@ -313,7 +385,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 安克(4188)11月營收266萬元年增率高達103.29％",
@@ -325,7 +397,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 懷特(4108)11月營收1,649萬元年增率高達41.53％",
@@ -337,7 +409,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 瑞昱(2379)11月營收137.81億元年增率高達55.15％",
@@ -349,7 +421,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "營收速報 - 鴻華先進-創(2258)11月營收13.76億元年增率高達414.48％",
@@ -361,7 +433,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "信邦苗栗銅科廠動土 斥資45億元2029年投產深化半導體布局",
@@ -373,7 +445,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "〈焦點股〉台股狂瀉千點資金轉向防禦族群 電信三雄紅通通",
@@ -385,7 +457,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "美股23小時交易起跑！輝達特斯拉蘋果夜盤先反應 亞股告別隔夜緩衝 港股首當其衝、A股科技族群波動放大",
@@ -397,7 +469,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     },
     {
       "headline": "〈焦點股〉金價重返3800美元 避險資金湧入黃金、白銀ETF逆勢強漲",
@@ -409,79 +481,7 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1796629847952
-    },
-    {
-      "headline": "安邦生技新藥ABT-301「有效突破血腦屏障」重大發現受國際矚目",
-      "link": "https://news.cnyes.com/news/id/6682544",
-      "publishedAt": 1796612539000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796629847952
-    },
-    {
-      "headline": "銀彈加碼至1兆或2兆？國安基金修法爆程序戰 藍白喊先開公聽會再說",
-      "link": "https://news.cnyes.com/news/id/6682536",
-      "publishedAt": 1796612059000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台灣政經"
-      ],
-      "fetchedAt": 1796629847952
-    },
-    {
-      "headline": "外媒點名暫停出貨AI伺服器 法人指美系CSP拉貨正常對台系大廠衝擊有限",
-      "link": "https://news.cnyes.com/news/id/6682535",
-      "publishedAt": 1796611718000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796629847952
-    },
-    {
-      "headline": "黃仁勳本週再閉門、換盧特尼克上火線 出口管制權責恐轉交給財務部或國務卿？",
-      "link": "https://news.cnyes.com/news/id/6682478",
-      "publishedAt": 1796610667000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1796629847952
-    },
-    {
-      "headline": "〈焦點股〉藥華藥11月營收31億元連5個月創高 力守紅盤",
-      "link": "https://news.cnyes.com/news/id/6682522",
-      "publishedAt": 1796610546000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796629847952
-    },
-    {
-      "headline": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關",
-      "link": "https://news.cnyes.com/news/id/6682459",
-      "publishedAt": 1796610453000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1796629847952
+      "fetchedAt": 1796632529927
     }
   ],
   "failedSources": [],
