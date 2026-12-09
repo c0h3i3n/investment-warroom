@@ -1,487 +1,487 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:42:03.555Z",
-  "checkedAt": 1796816523555,
+  "generatedAt": "2026-12-09T20:37:35.895Z",
+  "checkedAt": 1796848655895,
   "data": [
     {
-      "headline": "李長榮集團赴日發表半導體材料變革 向日廠提出三項合作策略",
-      "link": "https://news.cnyes.com/news/id/6686436",
-      "publishedAt": 1796815616000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
+      "headline": "盤中速報 - 賽富時(CRM-US)大跌5.08%，報174.07美元",
+      "link": "https://news.cnyes.com/news/id/6687533",
+      "publishedAt": 1796848520000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
       "categories": [
-        "台股新聞"
+        "美股盤中"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 康全電訊(8089)11月營收6,845萬元年增率高達104.82％",
-      "link": "https://news.cnyes.com/news/id/6686502",
-      "publishedAt": 1796815301000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 品安(8088)11月營收6.67億元年增率高達248.24％",
-      "link": "https://news.cnyes.com/news/id/6686501",
-      "publishedAt": 1796815300000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 聖暉(5536)11月營收87.25億元年增率高達134.12％",
-      "link": "https://news.cnyes.com/news/id/6686500",
-      "publishedAt": 1796815292000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 眾達-KY(4977)11月營收2.21億元年增率高達118.78％",
-      "link": "https://news.cnyes.com/news/id/6686498",
-      "publishedAt": 1796815291000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 凱衛(5201)11月營收4,245萬元年增率高達101.45％",
-      "link": "https://news.cnyes.com/news/id/6686499",
-      "publishedAt": 1796815291000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 正文(4906)11月營收17.26億元年增率高達52.7％",
-      "link": "https://news.cnyes.com/news/id/6686497",
-      "publishedAt": 1796815290000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 日月光投控(3711)11月營收950.30億元年增率高達61.56％",
-      "link": "https://news.cnyes.com/news/id/6686496",
-      "publishedAt": 1796815288000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 維熹(3501)11月營收5.81億元年增率高達33.12％",
-      "link": "https://news.cnyes.com/news/id/6686495",
-      "publishedAt": 1796815287000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 幸康(3332)11月營收2.24億元年增率高達116.88％",
-      "link": "https://news.cnyes.com/news/id/6686494",
-      "publishedAt": 1796815286000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 三顧(3224)11月營收2.33億元年增率高達130.41％",
-      "link": "https://news.cnyes.com/news/id/6686493",
-      "publishedAt": 1796815284000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 富榮綱(3115)11月營收117萬元年增率高達105.63％",
-      "link": "https://news.cnyes.com/news/id/6686491",
-      "publishedAt": 1796815283000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 文曄(3036)11月營收2,348.02億元年增率高達101.4％",
-      "link": "https://news.cnyes.com/news/id/6686490",
-      "publishedAt": 1796815281000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 夏都(2722)11月營收4,785萬元年增率高達36.12％",
-      "link": "https://news.cnyes.com/news/id/6686489",
-      "publishedAt": 1796815280000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 陽明(2609)11月營收211.70億元年增率高達66.51％",
-      "link": "https://news.cnyes.com/news/id/6686488",
-      "publishedAt": 1796815278000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 日勝生(2547)11月營收9.37億元年增率高達79.69％",
-      "link": "https://news.cnyes.com/news/id/6686487",
-      "publishedAt": 1796815277000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 云辰(2390)11月營收6,804萬元年增率高達30.75％",
-      "link": "https://news.cnyes.com/news/id/6686486",
-      "publishedAt": 1796815276000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 光寶科(2301)11月營收220.05億元年增率高達54.46％",
-      "link": "https://news.cnyes.com/news/id/6686485",
-      "publishedAt": 1796815275000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 新光鋼(2031)11月營收22.08億元年增率高達123.56％",
-      "link": "https://news.cnyes.com/news/id/6686484",
-      "publishedAt": 1796815274000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 台玻(1802)11月營收56.83億元年增率高達57.58％",
-      "link": "https://news.cnyes.com/news/id/6686483",
-      "publishedAt": 1796815273000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 和桐(1714)11月營收31.30億元年增率高達39.64％",
-      "link": "https://news.cnyes.com/news/id/6686482",
-      "publishedAt": 1796815272000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 名軒(1442)11月營收3.47億元年增率高達72.77％",
-      "link": "https://news.cnyes.com/news/id/6686481",
-      "publishedAt": 1796815270000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 廣豐(1416)11月營收4,997萬元年增率高達35.31％",
-      "link": "https://news.cnyes.com/news/id/6686480",
-      "publishedAt": 1796815268000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 新纖(1409)11月營收41.16億元年增率高達34.68％",
-      "link": "https://news.cnyes.com/news/id/6686479",
-      "publishedAt": 1796815266000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "營收速報 - 國喬(1312)11月營收29.72億元年增率高達42.23％",
-      "link": "https://news.cnyes.com/news/id/6686478",
-      "publishedAt": 1796815265000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1796816523555
-    },
-    {
-      "headline": "黃仁勳復職後爭議未歇！資管業女掌門點出人資與接班兩大考驗",
-      "link": "https://news.cnyes.com/news/id/6686452",
-      "publishedAt": 1796815019000,
+      "headline": "一文掌握華許記者會六大重點：通膨仍高、暗示明年升2碼、點狀圖與溝通方式釀改革",
+      "link": "https://news.cnyes.com/news/id/6686572",
+      "publishedAt": 1796847930000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "汎瑋受惠AI伺服器與機器人新單放量 前11月營收創近4年新高",
-      "link": "https://news.cnyes.com/news/id/6686453",
-      "publishedAt": 1796814716000,
+      "headline": "AI用量暴增89% 支出卻持平 Citadel Securities：模型商定價能力承壓",
+      "link": "https://news.cnyes.com/news/id/6687481",
+      "publishedAt": 1796847755000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "美股雷達"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "亞洲多家航空登機系統癱瘓 廠商：已全面復原 非資安事件",
-      "link": "https://news.cnyes.com/news/id/6686431",
-      "publishedAt": 1796814505000,
+      "headline": "鉅亨速報 - Factset 最新調查：Suzano S.A. - ADR(SUZ-US)EPS預估上修至1.02元，預估目標價為11.57元",
+      "link": "https://news.cnyes.com/news/id/6687529",
+      "publishedAt": 1796847335000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "國際政經"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "彰銀前11月獲利破200億元創歷史新高 每股賺1.7元",
-      "link": "https://news.cnyes.com/news/id/6685937",
-      "publishedAt": 1796813660000,
+      "headline": "黃仁勳10天內三赴國會！這次全程機密 連逐字稿都不公布",
+      "link": "https://news.cnyes.com/news/id/6687320",
+      "publishedAt": 1796846103000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "美股雷達"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "比特幣自2023年以來首度跌破持有者平均成本價 市場壓力加劇",
-      "link": "https://news.cnyes.com/news/id/6686293",
-      "publishedAt": 1796812804000,
+      "headline": "盤中速報 - Ethena大跌10.26%，報0.1美元",
+      "link": "https://news.cnyes.com/news/id/6687504",
+      "publishedAt": 1796845821000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "「痛苦將來自Fed！」8名官員估明年升息3次 華爾街緊盯鷹派訊號",
+      "link": "https://news.cnyes.com/news/id/6687492",
+      "publishedAt": 1796845804000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "聯準會傳聲筒：Fed更鷹派 備戰長期抗通膨",
+      "link": "https://news.cnyes.com/news/id/6687487",
+      "publishedAt": 1796845425000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "焦點速報 - 美元指數(DXY) 大漲0.41%，報105.172點",
+      "link": "https://news.cnyes.com/news/id/6687501",
+      "publishedAt": 1796844620000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "外匯盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "Fed 10月、12月聲明比一比：刪除觀望措辭！12票一致升息1碼",
+      "link": "https://news.cnyes.com/news/id/6687451",
+      "publishedAt": 1796844612000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "盤中速報 - 道瓊指數大跌1%，報50229.49點",
+      "link": "https://news.cnyes.com/news/id/6687498",
+      "publishedAt": 1796844469000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "盤中速報 - 奧多比系統(ADBE-US)大跌5%，報209.55美元",
+      "link": "https://news.cnyes.com/news/id/6687497",
+      "publishedAt": 1796844176000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "盤中速報 - NEAR大跌8.24%，報2.751美元",
+      "link": "https://news.cnyes.com/news/id/6687496",
+      "publishedAt": 1796844084000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "外匯速報 - 美元/泰銖(USDTHB) 大漲0.47%，報33.98元",
+      "link": "https://news.cnyes.com/news/id/6687495",
+      "publishedAt": 1796844083000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "外匯盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "Fed 12月聲明全文+最新經濟預測",
+      "link": "https://news.cnyes.com/news/id/6687450",
+      "publishedAt": 1796843575000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "Fed無懼川普施壓升息1碼 暗示2027年再升2次",
+      "link": "https://news.cnyes.com/news/id/6686594",
+      "publishedAt": 1796843087000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "外匯速報 - 美元/加幣(USDCAD) 大漲0.51%，報1.432元",
+      "link": "https://news.cnyes.com/news/id/6687489",
+      "publishedAt": 1796842821000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "外匯盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "澳洲退休金巨頭多次赴中考察 仍對中按兵不動、續押美國",
+      "link": "https://news.cnyes.com/news/id/6686608",
+      "publishedAt": 1796841274000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "盤中速報 - FET大跌8.21%，報0.0839美元",
+      "link": "https://news.cnyes.com/news/id/6687478",
+      "publishedAt": 1796840420000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：UDR不動產信託(UDR-US)EPS預估上修至1.44元，預估目標價為40.00元",
+      "link": "https://news.cnyes.com/news/id/6687477",
+      "publishedAt": 1796840143000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Tempus AI, Inc. Class A(TEM-US)EPS預估上修至-0.02元，預估目標價為89.00元",
+      "link": "https://news.cnyes.com/news/id/6687476",
+      "publishedAt": 1796840137000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：TFI International IncTFII-US的目標價調降至120元，幅度約3.04%",
+      "link": "https://news.cnyes.com/news/id/6687475",
+      "publishedAt": 1796840135000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "盤中速報 - 阿拉貢大跌9.05%，報0.0935美元",
+      "link": "https://news.cnyes.com/news/id/6687463",
+      "publishedAt": 1796838619000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "美控中國商人替Megaspeed走私輝達晶片 公司切割：從未授權、也未僱用",
+      "link": "https://news.cnyes.com/news/id/6687362",
+      "publishedAt": 1796838091000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "Google報告讓市場鬆口氣！比特幣重返5萬美元 加密貨幣股全面反攻",
+      "link": "https://news.cnyes.com/news/id/6687454",
+      "publishedAt": 1796838004000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "幣圈"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "喬山前11月營收513億元年增逾1成 旺季加成全年營收戰新高",
-      "link": "https://news.cnyes.com/news/id/6676788",
-      "publishedAt": 1796812564000,
+      "headline": "加拿大央行連兩次升息至2.75% 措辭轉溫和",
+      "link": "https://news.cnyes.com/news/id/6687361",
+      "publishedAt": 1796836759000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股新聞"
+        "美股雷達"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 錸寶(8104)11月營收2.87億元年增率高達51.37％",
-      "link": "https://news.cnyes.com/news/id/6686406",
-      "publishedAt": 1796811796000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "AI駭客恐懼掀搶買潮！資安ETF一個月飆34% 專家：別當避風港",
+      "link": "https://news.cnyes.com/news/id/6687382",
+      "publishedAt": 1796836621000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股雷達"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 佑華(8024)11月營收2,597萬元年增率高達160.38％",
-      "link": "https://news.cnyes.com/news/id/6686405",
-      "publishedAt": 1796811795000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "AI股回檔是機會？淡馬錫擬加碼 2031年配置目標最高15%",
+      "link": "https://news.cnyes.com/news/id/6687073",
+      "publishedAt": 1796834749000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股雷達"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 神數(7821)11月營收11.00億元年增率高達52.67％",
-      "link": "https://news.cnyes.com/news/id/6686404",
-      "publishedAt": 1796811791000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "鉅亨速報 - Factset 最新調查：Snap公司(SNAP-US)EPS預估上修至-0.01元，預估目標價為6.50元",
+      "link": "https://news.cnyes.com/news/id/6687445",
+      "publishedAt": 1796833172000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 艾瑪斯-KY(6933)11月營收14.91億元年增率高達179.89％",
-      "link": "https://news.cnyes.com/news/id/6686403",
-      "publishedAt": 1796811789000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "鉅亨速報 - Factset 最新調查：本田汽車(HMC-US)EPS預估下修至3.15元，預估目標價為35.70元",
+      "link": "https://news.cnyes.com/news/id/6687444",
+      "publishedAt": 1796833151000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 朋億(6613)11月營收24.11億元年增率高達170.71％",
-      "link": "https://news.cnyes.com/news/id/6686402",
-      "publishedAt": 1796811786000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "鉅亨速報 - Factset 最新調查：SailPoint, Inc.(SAIL-US)EPS預估上修至0.33元，預估目標價為30.00元",
+      "link": "https://news.cnyes.com/news/id/6687443",
+      "publishedAt": 1796833127000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 保瑞(6472)11月營收20.72億元年增率高達38.05％",
-      "link": "https://news.cnyes.com/news/id/6686401",
-      "publishedAt": 1796811786000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "鉅亨速報 - Factset 最新調查：UDR不動產信託(UDR-US)EPS預估上修至1.44元，預估目標價為40.00元",
+      "link": "https://news.cnyes.com/news/id/6687442",
+      "publishedAt": 1796833107000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 高僑(6234)11月營收1.23億元年增率高達135.14％",
-      "link": "https://news.cnyes.com/news/id/6686400",
-      "publishedAt": 1796811785000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "鉅亨速報 - Factset 最新調查：BBB Foods, Inc. Class A(TBBB-US)EPS預估上修至-0.39元，預估目標價為66.18元",
+      "link": "https://news.cnyes.com/news/id/6687441",
+      "publishedAt": 1796833098000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 昱泉(6169)11月營收252萬元年增率高達769.31％",
-      "link": "https://news.cnyes.com/news/id/6686399",
-      "publishedAt": 1796811783000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "鉅亨速報 - Factset 最新調查：邀請回家(INVH-US)EPS預估上修至1.11元，預估目標價為33.00元",
+      "link": "https://news.cnyes.com/news/id/6687440",
+      "publishedAt": 1796833093000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
     },
     {
-      "headline": "營收速報 - 遠雄港(5607)11月營收5.26億元年增率高達41.74％",
-      "link": "https://news.cnyes.com/news/id/6686398",
-      "publishedAt": 1796811782000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "headline": "鉅亨速報 - Factset 最新調查：菲利浦66(PSX-US)EPS預估下修至34.37元，預估目標價為300.00元",
+      "link": "https://news.cnyes.com/news/id/6687439",
+      "publishedAt": 1796833086000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
-        "台股營收"
+        "美股預估"
       ],
-      "fetchedAt": 1796816523555
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：富達全國資訊服務FIS-US的目標價調降至32元，幅度約3.03%",
+      "link": "https://news.cnyes.com/news/id/6687438",
+      "publishedAt": 1796833080000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Cia Paranaense De Energia Copel - ADR (Representing Ordinary Shares)(ELPC-US)EPS預估下修至0.63元，預估目標價為13.40元",
+      "link": "https://news.cnyes.com/news/id/6687437",
+      "publishedAt": 1796833080000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：SailPoint, Inc.SAIL-US的目標價調升至30元，幅度約36.36%",
+      "link": "https://news.cnyes.com/news/id/6687436",
+      "publishedAt": 1796833079000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：沃達丰電信公司(VOD-US)EPS預估上修至1.15元，預估目標價為16.00元",
+      "link": "https://news.cnyes.com/news/id/6687435",
+      "publishedAt": 1796833078000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：SpaceXSPCX-US的目標價調降至237.5元，幅度約3.06%",
+      "link": "https://news.cnyes.com/news/id/6687434",
+      "publishedAt": 1796833077000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1796848655895
     }
   ],
   "failedSources": [],
