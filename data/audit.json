@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T09:25:00.584Z",
-  "expiresAt": "2026-12-10T10:10:00.584Z",
+  "checkedAt": "2026-12-10T11:07:47.932Z",
+  "expiresAt": "2026-12-10T11:52:47.932Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -40,9 +40,9 @@
     ]
   },
   "counts": {
-    "pass": 97,
-    "skip": 19,
-    "pending": 1,
+    "pass": 98,
+    "skip": 17,
+    "pending": 2,
     "warning": 0
   },
   "checks": [
@@ -553,8 +553,9 @@
     },
     {
       "id": "sessions:ANET:pre",
-      "status": "skip",
-      "message": "ANET 盤前來源未提供資料，未驗證此時段"
+      "status": "pending",
+      "message": "ANET 盤前報價類型、時間與時段邊界",
+      "occurrences": 1
     },
     {
       "id": "sessions:ANET:compare",
@@ -568,8 +569,8 @@
     },
     {
       "id": "sessions:VRT:pre",
-      "status": "skip",
-      "message": "VRT 盤前來源未提供資料，未驗證此時段"
+      "status": "pass",
+      "message": "VRT 盤前報價類型、時間與時段邊界"
     },
     {
       "id": "sessions:VRT:compare",
