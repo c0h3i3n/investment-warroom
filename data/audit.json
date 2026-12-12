@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T12:11:55.487Z",
-  "expiresAt": "2026-12-12T12:56:55.487Z",
+  "checkedAt": "2026-12-12T12:54:50.416Z",
+  "expiresAt": "2026-12-12T13:39:50.416Z",
   "status": "ok",
   "scope": {
     "quotes": [
@@ -40,7 +40,7 @@
     ]
   },
   "counts": {
-    "pass": 185,
+    "pass": 189,
     "skip": 0,
     "pending": 0,
     "warning": 0
@@ -971,6 +971,29 @@
       "id": "volume:2330.TW",
       "status": "pass",
       "message": "2026-12-11 2330 全市場成交股數：網站 39,832,879 股／證交所 39,832,879 股",
+      "session": "2026-12-11"
+    },
+    {
+      "id": "night:tx",
+      "status": "pass",
+      "message": "夜盤交易日、報價時間與漲跌驗算相符",
+      "session": "2026-12-14"
+    },
+    {
+      "id": "news:feeds",
+      "status": "pass",
+      "message": "新聞來源更新正常，發布時間有效"
+    },
+    {
+      "id": "technical:0050.TW",
+      "status": "pass",
+      "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 驗算相符",
+      "session": "2026-12-11"
+    },
+    {
+      "id": "technical:2330.TW",
+      "status": "pass",
+      "message": "2330.TW 日線 MA20／60、RSI、MACD、KD 驗算相符",
       "session": "2026-12-11"
     }
   ]
