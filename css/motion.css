@@ -1,4 +1,4 @@
-/* The radar rests between requests. The price itself is always immediately readable. */
+/* Keep the price immediately readable while charts and request feedback animate. */
 .reactor-core { color:var(--arc); }
 .radar-sweep { transform-origin:24px 24px; }
 .reactor-core svg { background:radial-gradient(circle, #ff895b1a, transparent 72%); }
@@ -92,3 +92,160 @@
   0% { background-color:color-mix(in srgb, var(--quote-tint) 18%, transparent); }
   100% { background-color:transparent; }
 }
+
+/* The moving layers are decorative. None represent a quote or a trend. */
+.signal-bus {
+  display:none; min-width:0; flex:1 1 0; height:42px; color:var(--arc);
+  mask-image:linear-gradient(90deg,transparent,#000 17% 85%,transparent);
+}
+@media(min-width:1101px) { .signal-bus { display:block; } }
+@media(min-width:540px) and (max-width:1100px) {
+  .hud-header { display:grid; grid-template-columns:auto minmax(0,1fr) auto; }
+  .signal-bus:not(.return-bus) { display:block; height:34px; width:100%; }
+  .status-panel { grid-column:1/-1; }
+}
+.return-bus { transform:scaleX(-1); }
+.bus-sparks { stroke-dasharray:14 204; }
+.motion-toggle:not([hidden]) {
+  display:inline-flex; align-items:center; align-self:flex-start; gap:7px; margin-left:auto;
+  border:none; cursor:pointer; background:none; min-height:32px; color:var(--text-mid);
+  font:inherit; padding-inline:5px;
+}
+.motion-toggle[aria-pressed=true] svg { color:var(--arc); }
+.motion-toggle:disabled { color:var(--text-dim); cursor:default; }
+.motion-toggle svg path { transform-origin:center; }
+@media(max-width:640px) {
+  .motion-toggle:not([hidden]) { min-width:44px; min-height:44px; justify-content:center; }
+  .motion-toggle span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+}
+html[data-motion="off"] *,html[data-motion="off"] *::before,html[data-motion="off"] *::after {
+  animation:none !important; transition:none !important; scroll-behavior:auto !important;
+}
+html[data-motion="off"] .ticker-scroll { overflow-x:auto; }
+@media(prefers-reduced-motion:reduce) { .ticker-scroll { overflow-x:auto; } }
+
+/* Taipei skyline, contained in the night session heading. */
+.night-panel { background:radial-gradient(ellipse 85% 185px at 0 0,#19283f,transparent),var(--panel); }
+.night-panel > .sec-label { position:relative; min-height:62px; isolation:isolate; }
+.night-panel .sec-label-text { color:#e4edff; letter-spacing:1px; }
+.night-panel .sec-label-line { display:none; }
+.night-sky {
+  position:absolute; z-index:-1; pointer-events:none; right:-20px; top:-20px;
+  width:min(68%,560px); height:104px; overflow:hidden;
+  mask-image:linear-gradient(90deg,transparent,#000 38%);
+}
+.night-sky svg { display:block; width:560px; height:auto; position:absolute; right:0; top:0;
+  mask-image:linear-gradient(#000 82%,transparent); }
+.night-traffic { stroke-dasharray:6 4 2 86; }
+.meteor { opacity:0; }
+.night-panel .night-headline { position:relative; }
+@media(max-width:950px) {
+  .night-sky { width:min(60%,450px); }
+  .night-sky svg { width:475px; max-width:none; right:-25px; }
+}
+@media(max-width:640px) {
+  .night-sky { width:min(68%,300px); right:-14px; top:-14px; height:84px; }
+  .night-sky svg { width:354px; right:-47px; top:5px; }
+  .night-panel .sec-label-text { width:42%; line-height:1.55; font-size:12px; text-wrap:balance; }
+  .night-panel > .sec-label { min-height:58px; }
+}
+@media(max-width:365px) {
+  .night-sky svg { width:300px; right:-42px; top:9px; }
+  .night-panel .sec-label-text { width:48%; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .bus-sparks { animation:bus-flow 4.8s linear infinite; }
+  .return-bus .bus-sparks { animation-direction:reverse; animation-delay:-1.3s; }
+  .radar-sweep { animation:radar-refresh 5s linear infinite; filter:drop-shadow(0 0 2px #ff895b99); }
+  .reactor-core::after {
+    content:''; pointer-events:none; position:absolute; inset:-4px; border:1px dashed #ff895b96;
+    border-radius:50%; animation:radar-refresh 28s linear infinite reverse;
+  }
+  .motion-toggle[aria-pressed=true] path { animation:sound-wave 1s ease-in-out infinite alternate; }
+  .motion-toggle[aria-pressed=true] path:nth-child(2n) { animation-delay:-.5s; }
+  .motion-toggle[aria-pressed=true] path:nth-child(3n) { animation-delay:-.8s; }
+  .sky-blink { animation:twinkle 2.7s ease-in-out infinite alternate; }
+  .sky-blink.late { animation-delay:-2.1s; }
+  .beacon { animation:twinkle 1.6s ease-in-out infinite alternate; }
+  .meteor { animation:shooting-star 8s ease-out infinite; }
+  .haze { animation:moon-cloud 16s ease-in-out infinite alternate; }
+  .night-traffic { animation:light-traffic 3s linear infinite; }
+  .night-details[open] .night-layout > *, .night-details[open] .night-drivers,
+  .indicator-details[open] .indicator-detail-body { animation:unfold-card 420ms cubic-bezier(.2,.8,.2,1) both; }
+  .night-details[open] .night-metrics { animation-delay:65ms; }
+  .night-details[open] .night-risk { animation-delay:115ms; }
+  .night-details[open] .night-drivers { animation-delay:150ms; }
+}
+@keyframes bus-flow { to { stroke-dashoffset:-436; } }
+@keyframes sound-wave { from { transform:scaleY(.36); } to { transform:scaleY(1); } }
+@keyframes twinkle { from { opacity:.16; } to { opacity:1; } }
+@keyframes shooting-star {
+  0%,32% { opacity:0; transform:translate(121px,-53px); }
+  36% { opacity:.96; }
+  46%,100% { opacity:0; transform:translate(-65px,28px); }
+}
+@keyframes moon-cloud { from { transform:translateX(-28px); } to { transform:translateX(43px); } }
+@keyframes light-traffic { to { stroke-dashoffset:-196; } }
+@keyframes unfold-card { from { transform:translateY(10px); opacity:.52; } }
+
+.us-session-card h3 { display:flex; align-items:center; gap:8px; }
+.phase-art { color:var(--gold); flex:none; }
+.phase-art.pre { color:var(--arc2); }
+.phase-art.post { color:#a3c1ff; }
+@media(max-width:640px) {
+  .us-session-card h3 { gap:4px; }
+  .phase-art { width:16px; height:16px; }
+}
+.us-session-card,.watch-item { position:relative; }
+.featured-card:has(.featured-price.up) { --trend:var(--pos); }
+.featured-card:has(.featured-price.dn) { --trend:var(--neg); }
+@media(prefers-reduced-motion:no-preference) {
+  .dawn { animation:sunrise 3.6s ease-in-out infinite alternate; }
+  .sun-rays { transform-origin:center; animation:radar-refresh 18s linear infinite; }
+  .evening-star { animation:twinkle 1.9s ease-in-out infinite alternate; }
+  :is(.idx-card,.featured-card,.us-session-card,.ind-cell,.watch-item)::after {
+    content:""; display:block; position:absolute; pointer-events:none; inset:0;
+    border-radius:inherit; clip-path:none; width:auto; height:auto; opacity:0;
+    background:radial-gradient(165px circle at var(--light-x) var(--light-y),
+      color-mix(in srgb,var(--trend,var(--arc)) 17%,transparent),transparent);
+    transition:opacity .22s;
+  }
+  :is(.idx-card,.featured-card,.us-session-card,.ind-cell,.watch-item).spotlit::after { opacity:1; }
+  .motion-arrive :is(.idx-card,.featured-card,.us-session-card,.ind-cell,.watch-item:nth-child(-n+6),.night-sky) {
+    animation:land-card .55s cubic-bezier(.18,.78,.18,1) both;
+  }
+  .motion-arrive :is(.idx-card,.featured-card,.us-session-card,.ind-cell,.watch-item):nth-child(2) { animation-delay:65ms; }
+  .motion-arrive :is(.idx-card,.featured-card,.us-session-card,.ind-cell,.watch-item):nth-child(3) { animation-delay:130ms; }
+  .motion-arrive :is(.idx-card,.ind-cell,.watch-item):nth-child(4) { animation-delay:195ms; }
+  .motion-arrive :is(.idx-card,.ind-cell,.watch-item):nth-child(5) { animation-delay:260ms; }
+  .motion-arrive :is(.ind-cell,.watch-item):nth-child(6) { animation-delay:325ms; }
+  .idx-card::before,.featured-card::before {
+    content:""; position:absolute; inset:0 0 auto; height:2px;
+    background:linear-gradient(90deg,transparent 25%,var(--trend,var(--gold)) 50%,transparent 75%);
+    background-size:220% 100%; animation:sweep-edge 7s ease-in-out infinite;
+    opacity:.75; pointer-events:none;
+  }
+  :is(.idx-card,.featured-card):nth-child(2)::before { animation-delay:.26s; }
+  :is(.idx-card,.featured-card):nth-child(3)::before { animation-delay:.52s; }
+  .idx-card:nth-child(4)::before { animation-delay:.78s; }
+  .idx-card:nth-child(5)::before { animation-delay:1.04s; }
+  .us-session-card.current::before {
+    content:""; position:absolute; inset:0 5px auto; height:2px;
+    background:linear-gradient(90deg,transparent 36%,#ffebbd,transparent 64%) 100% 0/220% 100%;
+    animation:sweep-edge 5s ease-in-out infinite;
+  }
+  .watch-item.selected:focus-within { animation:focus-row .5s ease-out; }
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover) and (pointer:fine) {
+  :is(.idx-card,.featured-card,.us-session-card,.ind-cell) {
+    transition:translate .24s ease, box-shadow .24s ease,border-color .24s ease;
+  }
+  :is(.idx-card,.featured-card,.us-session-card,.ind-cell):hover {
+    translate:0 -3px;
+    box-shadow:0 7px 18px #0003; border-color:color-mix(in srgb,var(--trend,var(--arc)) 45%,var(--border));
+  }
+}
+@keyframes sunrise { from { transform:translateY(1.5px); } to { transform:translateY(-2px); } }
+@keyframes land-card { from { transform:translateY(12px) scale(.985); opacity:.65; } }
+@keyframes focus-row { from { box-shadow:inset 4px 0 36px #e8bb6138; } }
+@keyframes sweep-edge { 0% { background-position:125% 0; } 36%,100% { background-position:-25% 0; } }

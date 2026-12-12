@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="css/readability.css?v=3.26.0">
 <link rel="stylesheet" href="css/us-sessions.css?v=3.26.0">
 <link rel="stylesheet" href="css/data-audit.css?v=3.26.0">
-<link rel="stylesheet" href="css/motion.css?v=3.27.0">
+<link rel="stylesheet" href="css/motion.css?v=3.28.0">
 </head>
 <body>
 
@@ -54,15 +54,29 @@
       </div>
       <div class="reactor-text">
         <h1>WARROOM</h1>
-        <div class="sub">INVESTMENT INTELLIGENCE · v3.27.0</div>
+        <div class="sub">INVESTMENT INTELLIGENCE · v3.28.0</div>
       </div>
     </div>
 
+    <svg class="signal-bus" aria-hidden="true" viewBox="0 0 240 44" preserveAspectRatio="none">
+      <defs>
+        <g id="bus-lines" fill="none" stroke-width="1">
+          <path d="M0 5H44L61 22H240 M0 13H38L56 31H180L192 19H240 M0 39H83L92 30H151L173 8H240"/>
+          <path d="M0 25H21L37 41H63 M106 14H149L161 2H201 M218 33H240"/>
+        </g>
+      </defs>
+      <use href="#bus-lines" stroke="currentColor" opacity=".23"/>
+      <use href="#bus-lines" stroke="currentColor" class="bus-sparks"/>
+    </svg>
     <div class="hud-center">
       <div class="hud-time" id="clock">--:--:--</div>
       <div class="hud-date" id="dateStr">---- -- --</div>
     </div>
 
+    <svg class="signal-bus return-bus" aria-hidden="true" viewBox="0 0 240 44" preserveAspectRatio="none">
+      <use href="#bus-lines" stroke="currentColor" opacity=".23"/>
+      <use href="#bus-lines" stroke="currentColor" class="bus-sparks"/>
+    </svg>
     <div class="status-panel">
       <div class="status-item">
         <div class="status-orb off" id="twOrb"></div>
@@ -105,6 +119,11 @@
       <summary><span>資料巡檢</span><strong id="data-audit-status">正在讀取…</strong><span class="data-audit-time" id="data-audit-time"></span></summary>
       <div class="data-audit-detail" id="data-audit-detail"></div>
     </details>
+    <button type="button" class="motion-toggle" id="motion-toggle" aria-label="畫面動效" aria-pressed="true" hidden>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M2 8v4"/><path d="M6 4v12"/><path d="M10 2v16"/><path d="M14 6v8"/><path d="M18 8v4"/>
+      </svg><span>動效開啟</span>
+    </button>
   </div>
 
   <nav class="quick-nav" aria-label="區塊快捷導覽">
@@ -148,6 +167,55 @@
     <div class="bracket bracket-tl"></div><div class="bracket bracket-tr"></div>
     <div class="bracket bracket-bl"></div><div class="bracket bracket-br"></div>
     <div class="sec-label" style="margin-bottom:12px">
+      <div class="night-sky" aria-hidden="true">
+        <svg viewBox="0 0 560 104" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="moon-light">
+              <stop stop-color="#ffe0a1" stop-opacity=".6"/><stop offset=".35" stop-color="#ffb888" stop-opacity=".2"/>
+              <stop offset="1" stop-color="#ffb888" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="twilight" x2="0" y2="1">
+              <stop stop-color="#111c32"/><stop offset=".53" stop-color="#374975"/><stop offset=".86" stop-color="#ce826c"/><stop offset="1" stop-color="#3a3455"/>
+            </linearGradient>
+            <linearGradient id="trail"><stop stop-color="#f9fcff"/><stop offset="1" stop-color="#f9fcff" stop-opacity="0"/></linearGradient>
+            <pattern id="windows" width="17" height="13" patternUnits="userSpaceOnUse">
+              <rect width="17" height="13" fill="#17253e"/>
+              <path stroke="#ffce97" d="M1 1h2m4 0h2m4 4h2M4 8h2m1 3h2"/>
+              <path stroke="#86b6da" d="M1 5h2m7 0h2m-2 4h2m1-8h2"/>
+            </pattern>
+            <path id="pagoda" d="M-8 0H8L6 8H-6Z" fill="#1a2f43" stroke="#69dbd6" stroke-width=".8"/>
+            <path id="glint" d="M0-3L.6-.6 3 0 .6.6 0 3-.6.6-3 0-.6-.6Z" fill="#fff3d4"/>
+          </defs>
+          <path fill="url(#twilight)" d="M0 0h560v104H0z"/>
+          <g fill="#d8e4f7">
+            <circle cx="94" cy="31" r="1"/><circle cx="160" cy="22" r=".8"/><circle cx="200" cy="46" r="1.1"/>
+            <circle cx="282" cy="13" r=".8"/><circle cx="325" cy="25" r=".9"/><circle cx="375" cy="37" r=".8"/>
+            <circle cx="437" cy="14" r=".9"/><circle cx="472" cy="32" r="1"/><circle cx="521" cy="22" r=".9"/>
+          </g>
+          <g class="sky-blink"><use href="#glint" x="147" y="42"/><use href="#glint" x="352" y="13"/><use href="#glint" x="499" y="35"/></g>
+          <g class="sky-blink late"><use href="#glint" x="237" y="18"/><use href="#glint" x="457" y="44"/><use href="#glint" x="541" y="14"/></g>
+          <path class="meteor" stroke="url(#trail)" stroke-width="1.5" d="M190 55l98-42"/>
+          <circle cx="294" cy="42" r="64" fill="url(#moon-light)"/>
+          <circle cx="294" cy="42" r="18" fill="#ffe6bb"/>
+          <g class="haze" fill="#fdd3c8" opacity=".4">
+            <path d="M210 38q29-4 42-2 17-5 28 0l36 2ZM299 46q27-5 33-3 16-6 25 0l43 3ZM430 28l34-3 26 3Z"/>
+          </g>
+          <path fill="#374568" d="M0 70L86 44 136 69 180 56 192 59 236 42 252 51 286 64 322 57 355 43 385 56 421 42 462 64 494 53 540 43 560 49V104H0Z"/>
+          <path fill="#233351" d="M0 80L161 55 231 78 260 72 297 63 320 70 369 52 393 54 426 70 475 50 488 55 524 48 560 64V104H0Z"/>
+          <g transform="translate(414 21)">
+            <path stroke="#aee9de" d="M0-15V2M-3-6H3V0H-3Z"/>
+            <circle class="beacon" cy="-15" r="1.6" fill="#ff8168"/>
+            <use href="#pagoda"/><use href="#pagoda" y="7"/><use href="#pagoda" y="14"/><use href="#pagoda" y="21"/>
+            <use href="#pagoda" y="28"/><use href="#pagoda" y="35"/><use href="#pagoda" y="42"/><use href="#pagoda" y="49"/>
+            <path d="M-7 57H7L11 80H-11Z" fill="#17273b" stroke="#6dc9bf"/>
+            <path d="M-4 2V55M4 2V55" stroke="#fff7d5" stroke-width=".7" opacity=".6"/>
+          </g>
+          <path fill="url(#windows)" d="M0 82h136V69h20v12h22V61h13v4h6v14h18V54h8v-6h4v6h6v21h16V65h9v4h7v12h21V74h10v8h21V65h16V51h5v-4h7v4h4v25h8V59h17v13h8V63h17v23h28V59h7v-4h6v4h5v17h14V66h7V48h18v36h8V70h14v-8h12v12h14V55h8v-8h9v32h13V104H0Z"/>
+          <path fill="#101d30" d="M0 96h108v-9h70v6h44V82h17v7h28v-9h12v11h41V79h15v9h16V74h11v11h36v-6h15v12h20V76h18v7h26v-9h15v13h24V76h31v6h14v22H0Z"/>
+          <path stroke="#f2ab7b" opacity=".55" d="M103 103Q232 83 372 95T560 85"/>
+          <path class="night-traffic" stroke="#ffde9f" stroke-width="2" stroke-linecap="round" d="M103 103Q232 83 372 95T560 85"/>
+        </svg>
+      </div>
       <div class="sec-label-dot night-dot"></div>
       <div class="sec-label-text">NIGHT RISK RADAR · 台指期夜盤</div>
       <div class="sec-label-line"></div>
@@ -251,7 +319,7 @@
   </div>
 
   <footer>
-    <span>WARROOM · INVESTMENT INTELLIGENCE · v3.27.0</span>
+    <span>WARROOM · INVESTMENT INTELLIGENCE · v3.28.0</span>
     <span id="fdate"></span>
     <span class="latency-badge"><span class="dot live"></span> 台股 MIS 即時</span>
     <span class="latency-badge"><span class="dot delay"></span> 夜盤狀態見頁首</span>
@@ -306,8 +374,8 @@
 <script src="js/ui.js?v=3.27.0"></script>
 <script src="js/watchlist-tools.js?v=3.24.0"></script>
 <script src="js/main.js?v=3.27.0"></script>
-<script src="js/us-sessions-ui.js?v=3.27.0"></script>
-<script src="js/interactions.js?v=3.27.0"></script>
+<script src="js/us-sessions-ui.js?v=3.28.0"></script>
+<script src="js/interactions.js?v=3.28.0"></script>
 <script src="js/data-audit.js?v=3.27.0"></script>
 
 

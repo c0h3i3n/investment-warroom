@@ -23,6 +23,11 @@ const UsSessionsUI = (() => {
     if(previous!==selected) {snapshot=null;generation++;}
     return previous!==selected;
   }
+  const phaseArt={
+    pre:'<g class="dawn"><path d="M6 15a6 6 0 0 1 12 0M12 3v3M3 7l2 2m16-2-2 2"/></g><path d="M2 16h20M6 20h12"/>',
+    regular:'<circle cx="12" cy="12" r="5"/><path class="sun-rays" d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>',
+    post:'<path d="M10 3a9 9 0 1 0 11 11A8 8 0 0 1 10 3Z"/><path class="evening-star" d="M18 2v6m-3-3h6"/>',
+  };
   function render() {
     const container=document.getElementById('us-session-cards');
     if(!container) return;
@@ -43,7 +48,7 @@ const UsSessionsUI = (() => {
       const expanded = expandedSessions.has(key);
       return `<article class="us-session-card${data.phase===key?' current':''}" data-expanded="${expanded}">
         <div class="us-session-main">
-          <div class="us-session-card-head"><h3>${S.names[key]}</h3><span>${labels[slot.state]}</span></div>
+          <div class="us-session-card-head"><h3><svg aria-hidden="true" class="phase-art ${key}" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">${phaseArt[key]}</svg>${S.names[key]}</h3><span>${labels[slot.state]}</span></div>
           <div class="us-session-price">${quote?'$'+quote.price.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'--'}</div>
           <div class="us-session-change ${cls}${pct===null?' no-baseline':''}">
             ${quote?change:'—'}${pct===null?'':`<small class="us-session-brief-reference">${key==='post'?'較當日收盤':'較前收'}</small>`}
