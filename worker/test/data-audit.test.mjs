@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import {runAudit} from '../src/scheduled-audit.mjs';
+import {handleRequest} from '../src/index.mjs';
 import {finalizedVolumeSession,inspectData,makeReport} from '../../scripts/lib/data-consistency.mjs';
 import {auditNeedsRecovery,readJson,collectData} from '../../scripts/run-data-audit.mjs';
 const S=globalThis.UsMarketSessions;
@@ -188,4 +190,41 @@ test('recovery skips a recent complete report and runs before the browser expiry
   assert.equal(auditNeedsRecovery({...report,checks:[]},now),true);
   assert.equal(auditNeedsRecovery({...report,expiresAt:report.checkedAt},now),true);
   assert.equal(auditNeedsRecovery(null,now),true);
+});
+
+test('independent schedule records missing data honestly and publishes through a read-only endpoint',async()=>{
+  const cache=new Map();
+  const env={MARKET_CACHE:{get:async key=>cache.get(key),put:async(key,value)=>cache.set(key,JSON.parse(value))},
+    MARKET:{fetch:async()=>Response.json({})}};
+  const request=()=>handleRequest(new Request('https://worker.example/api/audit'),env,{});
+  assert.equal((await request()).status,503);
+  const result=await runAudit(env);
+  assert.ok(result.counts.pending>0);
+  assert.deepEqual(await (await request()).json(),result);
+});
+
+test('dashboard displays the newest valid report across sources and survives partial outages',async()=>{
+  const nodes={};
+  const element=()=>({dataset:{},children:[],replaceChildren(){this.children=[];},appendChild(n){this.children.push(n);}});
+  const document={addEventListener(){},getElementById:id=>nodes[id]??=element(),createElement:element};
+  const report=age=>makeReport(inspectData(fixture(),now),scope,null,Date.now()-age*60000);
+  let cloud=report(3),github=report(50);
+  const ctx=vm.createContext({Date,Intl,document,CONFIG:{MARKET_API:'https://worker.example'},
+    requestTimeoutSignal:()=>undefined,fetch:async url=>{
+      const value=url.startsWith('https:')?cloud:github;
+      return value?Response.json(value):new Response('',{status:503});
+    }});
+  vm.runInContext(fs.readFileSync(new URL('../../js/data-audit.js',import.meta.url),'utf8'),ctx);
+  const source=async()=>{
+    await ctx.DataAudit.refresh();
+    return nodes['data-audit-detail'].children.map(c=>c.textContent).join(' ');
+  };
+  assert.match(await source(),/Cloudflare/);
+  assert.equal(nodes['data-audit'].dataset.state,'ok');
+  cloud=null;
+  assert.match(await source(),/Cloudflare/);
+  github=report(1);
+  assert.match(await source(),/GitHub Actions/);
+  cloud={...report(0),checks:[null]};github=null;
+  assert.match(await source(),/暫時無法讀取/);
 });

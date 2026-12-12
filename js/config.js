@@ -91,6 +91,9 @@ const CONFIG = {
   REFRESH_INDICATORS: 300000,
 };
 
+// The scheduled audit reads the same default scope as the dashboard.
+globalThis.WarroomConfig = CONFIG;
+
 // Safari versions without AbortSignal.timeout still need bounded requests.
 function requestTimeoutSignal(timeoutMs) {
   if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function') {

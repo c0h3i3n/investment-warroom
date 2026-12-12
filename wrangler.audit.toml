@@ -1,0 +1,16 @@
+name = "investment-warroom-audit"
+main = "worker/src/scheduled-audit.mjs"
+compatibility_date = "2026-07-31"
+workers_dev = false
+preview_urls = false
+
+[triggers]
+crons = ["3,18,33,48 * * * *"]
+
+[[services]]
+binding = "MARKET"
+service = "investment-warroom-market"
+
+[[kv_namespaces]]
+binding = "MARKET_CACHE"
+id = "5407d71e4d734b5fa8e1a3ae2384441b"

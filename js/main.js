@@ -353,7 +353,12 @@ const App = (() => {
 
         // Technical indicators refresh in the background every 15 minutes.
         // They never delay quotes or the data-status badge.
-        if (!indicatorAutoAttempted || Date.now() - indicatorLastAttempt >= 15 * 60 * 1000) {
+        const now = Date.now();
+        const todayTW = new Date(now + 8 * 3600000).toISOString().slice(0,10);
+        const cutoff = HistoryValidation.volumeCutoff(todayTW);
+        const volumeDue = ['0050.TW','2330.TW'].includes(activeIndicatorSymbol)
+          && indicatorLastAttempt < cutoff && now >= cutoff;
+        if (!indicatorAutoAttempted || volumeDue || now - indicatorLastAttempt >= 15 * 60 * 1000) {
           indicatorAutoAttempted = true;
           queueMicrotask(() => updateIndicators(activeIndicatorSymbol, { automatic: true }));
         }

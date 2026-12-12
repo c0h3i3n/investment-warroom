@@ -6,15 +6,42 @@ const dayTime=date=>Date.parse(`${date}T09:00:00+08:00`);
 const closeEnough=(a,b)=>Math.abs(a-b)<=Math.max(.011,Math.abs(b)*.00001);
 export const OFFICIAL_VOLUME_SOURCE='TWSE 全市場成交股數';
 
+// TWSE block trading ends at 17:00. Price candles are usable earlier.
+const {volumeCutoff}=HistoryValidation;
+
 export function applyOfficialVolumes(history, official, now=Date.now(), warning=null) {
   const expected=completedTwSession(now);
   const map=new Map(official.map(row=>[dayOf(row.time),row]));
   const completed=history.data.filter(row=>dayOf(row.time)<=expected);
   const baseline=completed.slice(-21);
-  const verified=baseline.length===21 && baseline.every(row=>Number.isFinite(map.get(dayOf(row.time))?.volume));
-  return {...history,volumeSource:OFFICIAL_VOLUME_SOURCE,volumeStatus:verified?'verified':'unavailable',
-    volumeWarning:warning || (verified?null:'官方成交量尚未齊全，量能指標暫停；價格指標仍可查看。'),
-    data:history.data.map(row=>({...row,volume:verified ? map.get(dayOf(row.time))?.volume ?? null : null}))};
+  const complete=baseline.length===21 && baseline.every(row=>Number.isFinite(map.get(dayOf(row.time))?.volume));
+  const provisional=complete && dayOf(baseline.at(-1).time)===expected && now<volumeCutoff(expected);
+  const volumeStatus=!complete?'unavailable':provisional?'provisional':'verified';
+  const volumeWarning=provisional ? '盤後成交量待確認，17:15 後重新核對證交所日報。'
+    : warning || (complete?null:'官方成交量尚未齊全，量能指標暫停；價格指標仍可查看。');
+  return {...history,volumeSource:OFFICIAL_VOLUME_SOURCE,volumeSession:expected,volumeStatus,volumeWarning,
+    data:history.data.map(row=>{
+      const day=dayOf(row.time);
+      const volume=complete && day<=expected && now>=volumeCutoff(day) ? map.get(day)?.volume ?? null : null;
+      return {...row,volume};
+    })};
+}
+
+// Old deployments marked afternoon snapshots verified. Apply the cutoff even to
+// legacy records and outage fallbacks, without changing the price acquisition time.
+export function checkCachedVolume(history, now=Date.now()) {
+  if (!Array.isArray(history?.data) || !history.data.length || history.volumeStatus==='unavailable') return history;
+  const expected=completedTwSession(now);
+  const cutoff=volumeCutoff(expected);
+  const checkedAt=Date.parse(history.generatedAt);
+  if (checkedAt>=cutoff && history.volumeStatus==='verified') return history;
+  const start=Date.parse(expected+'T00:00:00+08:00');
+  const sameSession=row=>row?.time>=start && row.time<start+DAY;
+  if (!history.data.some(sameSession)) return history;
+  const pending=now<cutoff;
+  return {...history,volumeStatus:pending?'provisional':'unavailable',volumeSession:expected,
+    volumeWarning:pending?'盤後成交量待確認，17:15 後重新核對證交所日報。':'盤後成交量尚未重新確認，量能指標暫停。',
+    data:history.data.map(row=>sameSession(row)?{...row,volume:null}:row)};
 }
 
 export function completedTwSession(now = Date.now()) {
@@ -25,7 +52,7 @@ export function completedTwSession(now = Date.now()) {
   return new Date(day).toISOString().slice(0,10);
 }
 
-export function parseTwseMonth(payload,code,month,now=Date.now()) {
+export function parseTwseMonth(payload,code,month,now=Date.now(),onlyDate=null) {
   if (payload?.stat!=='OK' || !String(payload.title).includes(` ${code} `)
     || !Array.isArray(payload.fields) || !Array.isArray(payload.data)) throw new Error('Invalid TWSE daily response');
   const fields=['日期','成交股數','開盤價','最高價','最低價','收盤價','漲跌價差','註記'];
@@ -37,6 +64,7 @@ export function parseTwseMonth(payload,code,month,now=Date.now()) {
     const match=String(row[indexes['日期']]).match(/^(\d{3})\/(\d{2})\/(\d{2})$/);
     if (!match) return [];
     const date=`${Number(match[1])+1911}-${match[2]}-${match[3]}`;
+    if (onlyDate && date!==onlyDate) return [];
     if (!date.startsWith(month) || date>expected || new Date(Date.parse(date)).toISOString().slice(0,10)!==date) return [];
     const data={time:dayTime(date),open:number(row[indexes['開盤價']]),high:number(row[indexes['最高價']]),
       low:number(row[indexes['最低價']]),close:number(row[indexes['收盤價']]),volume:number(row[indexes['成交股數']])};
@@ -99,9 +127,12 @@ export async function repairTwseHistory(history, env, now=Date.now()) {
   const results=await Promise.allSettled(months.map(async month=>{
     const key=`market:twse-month:v1:${code}:${month}`;
     const cached=await env?.MARKET_CACHE?.get(key,{type:'json'}).catch(()=>null);
-    if (cached?.code===code && cached.month===month && now-cached.fetchedAt<300000 && now>=cached.fetchedAt) {
-      return parseTwseMonth(cached.payload,code,month,now);
-    }
+    // The daily cache and the monthly source cache must cross the cutoff together.
+    const usable=cached?.code===code && cached.month===month && now>=cached.fetchedAt
+      && (!expected.startsWith(month) || now<volumeCutoff(expected) || cached.fetchedAt>=volumeCutoff(expected));
+    const cachedRows=()=>parseTwseMonth(cached.payload,code,month,now)
+      .filter(row=>cached.fetchedAt>=volumeCutoff(dayOf(row.time)) || now<volumeCutoff(dayOf(row.time)));
+    if (usable && now-cached.fetchedAt<300000) return cachedRows();
     try {
     const response=await fetch(`https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=${month.replace('-','')}01&stockNo=${code}`,
       {signal:AbortSignal.timeout(5000),cache:'no-store',headers:{Accept:'application/json'}});
@@ -113,8 +144,7 @@ export async function repairTwseHistory(history, env, now=Date.now()) {
     } catch (error) {
       // Historical rows keep their exchange dates. Reusing them does not
       // advance a candle or substitute another provider's volume definition.
-      if (cached?.code===code && cached.month===month && now>=cached.fetchedAt
-        && now-cached.fetchedAt<=30*DAY) return parseTwseMonth(cached.payload,code,month,now);
+      if (usable && now-cached.fetchedAt<=30*DAY) return cachedRows();
       throw error;
     }
   }));

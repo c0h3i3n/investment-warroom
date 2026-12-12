@@ -397,14 +397,17 @@ const IndicatorsService = (() => {
     const stoch = calcStochastic(highs, lows, closes);
     const ma20 = calcSMA(closes, 20);
     const ma60 = calcSMA(closes, 60);
-    const volumeIndicator = analyzeVolume(rows, symbol);
     const officialVolume = data.meta?.volumeSource === 'TWSE 全市場成交股數';
+    // An offline browser may still have a pre-cutoff 'verified' snapshot.
+    const volumePending = officialVolume && (data.meta.volumeStatus !== 'verified'
+      || !(Date.parse(data.meta.generatedAt) >= HistoryValidation.volumeCutoff(marketDateParts(rows.at(-1).time,zone).date)));
+    const volumeIndicator = volumePending ? null : analyzeVolume(rows, symbol);
     const interpreted = interpret(rsi, macd, stoch, ma20, ma60, rows.at(-1).close, volumeIndicator);
     if (officialVolume) interpreted.filter(ind => ind.name.startsWith('日線成交量')).forEach(ind => {
       ind.name='日線成交量 · TWSE（股）';
     });
-    if (officialVolume && data.meta?.volumeStatus==='unavailable') {
-      interpreted.push({name:'日線成交量 · TWSE（股）',value:'--',signal:'官方成交量待更新',color:'arc'});
+    if (volumePending) {
+      interpreted.push({name:'日線成交量 · TWSE（股）',value:'--',signal:data.meta.volumeStatus==='provisional'?'盤後待確認 · 17:15 後核對':'官方成交量待更新',color:'arc'});
     }
 
     const result = {

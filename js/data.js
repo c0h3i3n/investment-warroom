@@ -630,7 +630,8 @@ const DataService = (() => {
       : interval === '1d' ? 60 * 1000
       : 15 * 60 * 1000;
     const cached = getCached(key, historyTtl);
-    if (cached) return cached;
+    const waitingForClose = cached?.meta?.volumeStatus === 'provisional';
+    if (cached && !waitingForClose) return cached;
     const requestEpoch = cacheEpoch;
 
     if (CONFIG.MARKET_API) {

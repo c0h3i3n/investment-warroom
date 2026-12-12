@@ -6,7 +6,7 @@ globalThis.DataAudit = (() => {
   function view(value,now=Date.now()) {
     const checked=Date.parse(value?.checkedAt),expires=Date.parse(value?.expiresAt);
     const valid=value?.schemaVersion===1&&Array.isArray(value.checks)&&value.checks.length>0
-      &&value.checks.every(c=>states.includes(c.status)&&typeof c.message==='string'&&typeof c.id==='string')
+      &&value.checks.every(c=>states.includes(c?.status)&&typeof c.message==='string'&&typeof c.id==='string')
       &&states.every(s=>value.counts?.[s]===value.checks.filter(c=>c.status===s).length)
       &&Array.isArray(value.scope?.quotes)&&Array.isArray(value.scope?.indexes)
       &&Number.isFinite(checked)&&checked<=now+60000&&Number.isFinite(expires)
@@ -29,7 +29,7 @@ globalThis.DataAudit = (() => {
     function line(text) {const p=document.createElement('p');p.textContent=text;body.appendChild(p);}
     if(!v.checked) {line('尚未取得可驗證的巡檢結果；不代表資料已通過檢查。');return;}
     line(`範圍：預設 ${report.scope.quotes.length} 檔自選股、${report.scope.indexes.length} 項指數、美股三時段與官方行事曆。瀏覽器自行新增的股票未包含在排程巡檢內。`);
-    line('巡檢時間為台北時間。');
+    line(`巡檢來源 · ${report.provider || 'GitHub Actions'} · 台北時間`);
     line(`通過 ${report.counts.pass} 項 · 未比對 ${report.counts.skip} 項 · 待確認 ${report.counts.pending} 項 · 持續異常 ${report.counts.warning} 項。`);
     if(v.state==='stale') line('這是上次巡檢結果，已超過有效時間；目前狀態尚未確認。');
     if(failed) line('最新巡檢報告暫時無法讀取，保留上次結果及原始時間。');
@@ -42,22 +42,30 @@ globalThis.DataAudit = (() => {
       for(const c of attention) {const li=document.createElement('li');li.textContent=`${labels[c.status]}：${c.message}`;list.appendChild(li);}
       body.appendChild(list);
     }
-    line('約每 15 分鐘及發布後巡檢。達 30 分鐘未更新時，備援排程或站內資料更新會觸發補跑。45 分鐘未更新即標示逾時。連續兩次異常才升級警示。');
+    line('Cloudflare 與 GitHub 各自排程巡檢，顯示最新有效報告。45 分鐘未更新即標示逾時。同一來源連續兩次異常才升級警示。');
     line('0050、2330 的成交量以證交所日報比對，台北時間 17:15 後才納入當日資料。其他行情依報價類型與時間檢查一致性。');
+  }
+  async function loadReport(url, provider) {
+    const response=await fetch(url,{cache:'no-store',signal:requestTimeoutSignal(10000)});
+    if(!response.ok) throw new Error('Audit unavailable');
+    const next=await response.json();
+    if(view(next).state==='unavailable') throw new Error('Invalid audit');
+    if(!report || Date.parse(next.checkedAt)>=Date.parse(report.checkedAt)) {
+      report={...next,provider};
+      failed=false;
+      render();
+    }
   }
   async function refresh() {
     if(loading) return;
     loading=true;
     try {
-      const response=await fetch('data/audit.json',{cache:'no-store',signal:requestTimeoutSignal(10000)});
-      if(!response.ok) throw new Error('Audit unavailable');
-      const next=await response.json();
-      if(view(next).state==='unavailable') throw new Error('Invalid audit');
-      // A slower CDN response must not roll back a newer report.
-      if(!report||Date.parse(next.checkedAt)>=Date.parse(report.checkedAt)) report=next;
-      failed=false;
-    } catch {failed=true;}
-    finally {loading=false;render();}
+      const results=await Promise.allSettled([
+        loadReport(CONFIG.MARKET_API+'/api/audit','Cloudflare'),
+        loadReport('data/audit.json','GitHub Actions'),
+      ]);
+      failed=results.every(result=>result.status==='rejected');
+    } finally {loading=false;render();}
   }
   document.addEventListener('DOMContentLoaded',()=>{
     if(!document.getElementById('data-audit')) return;
@@ -66,5 +74,5 @@ globalThis.DataAudit = (() => {
     setInterval(()=>{if(!document.hidden) render();},60000);
     document.addEventListener('visibilitychange',()=>{if(!document.hidden) refresh();});
   });
-  return {view};
+  return {view,refresh};
 })();

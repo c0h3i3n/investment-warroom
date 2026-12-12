@@ -125,12 +125,12 @@ test('background warming alternates key Taiwan histories and reuses verified dat
   assert.deepEqual(new Set(reads),new Set(['market:history:v3:0050.TW:6mo:1d','market:history:v3:2330.TW:6mo:1d']));
 });
 
-test('background warming writes a completed daily series only once official volume is verified',async t=>{
+test('warming preserves prices, rejects pre-cutoff caches during an outage and refetches final TWSE volume',async t=>{
   const afterClose=Date.parse('2026-10-29T06:00:00Z');
   t.mock.timers.enable({apis:['Date'],now:afterClose});
   const completed=[...rows,{...rows.at(-1),time:Date.parse('2026-10-29T01:00:00Z')}];
   const fields=['日期','成交股數','開盤價','最高價','最低價','收盤價','漲跌價差','註記'];
-  let volumeAvailable=false;
+  let volumeAvailable=false,officialShares='1000';
   t.mock.method(globalThis,'fetch',async input=>{
     const url=new URL(input);
     if(url.hostname.endsWith('yahoo.com')) {
@@ -146,7 +146,7 @@ test('background warming writes a completed daily series only once official volu
     const code=url.searchParams.get('stockNo');
     const data=completed.map(row=>new Date(row.time).toISOString().slice(0,10))
       .filter(d=>d.replaceAll('-','').startsWith(month))
-      .map(d=>[`115/${d.slice(5,7)}/${d.slice(8)}`,'1000','100','101','99','100','0','']);
+      .map(d=>[`115/${d.slice(5,7)}/${d.slice(8)}`,officialShares,'100','101','99','100','0','']);
     return Response.json({stat:'OK',title:`115年 ${code} 各日成交資訊`,fields,data});
   });
   const saved=new Map();
@@ -157,8 +157,25 @@ test('background warming writes a completed daily series only once official volu
   assert.equal(saved.has(historyKey),false);
   volumeAvailable=true;
   await prewarm();
-  assert.equal(historyHealth(saved.get(historyKey),'0050.TW',afterClose).status,'ok');
-  assert.equal(saved.get(historyKey).data.at(-1).time,completed.at(-1).time);
+  const early=saved.get(historyKey);
+  assert.equal(historyHealth(early,'0050.TW',afterClose).status,'provisional');
+  assert.equal(early.data.at(-1).volume,null);
+  assert.equal(early.data.at(-2).volume,1000);
+  assert.equal(early.data.at(-1).time,completed.at(-1).time);
+  t.mock.timers.setTime(Date.parse('2026-10-29T09:15:00Z'));
+  const legacy={...early,volumeStatus:'verified',data:completed};
+  assert.equal(historyHealth(legacy,'0050.TW').status,'degraded');
+  saved.set(historyKey,legacy);
+  saved.get('market:twse-month:v1:0050:2026-10').fetchedAt=Date.now()-60000;
+  volumeAvailable=false;
+  const failed=await (await prewarm()).json();
+  assert.equal(failed.volumeStatus,'unavailable');
+  assert.equal(failed.data.at(-1).volume,null);
+  volumeAvailable=true;
+  officialShares='1234';
+  await prewarm();
+  assert.equal(historyHealth(saved.get(historyKey),'0050.TW').status,'ok');
+  assert.equal(saved.get(historyKey).data.at(-1).volume,1234);
 });
 
 test('health cannot report ok for 16/16 quotes with failed official checks or absent history',async t=>{
@@ -190,4 +207,13 @@ test('health cannot report ok for 16/16 quotes with failed official checks or ab
   includeHistory=true; futuresOk=false;
   const failedAgain=await check();
   assert.equal(failedAgain.httpStatus,503);assert.equal(failedAgain.status,'degraded');
+});
+
+test('indicators ignore provisional or legacy early volumes while keeping price signals',async()=>{
+  for (const meta of [{volumeStatus:'provisional'},{generatedAt:'2026-10-28T06:05:00Z'}]) {
+    const result=await browser(async()=>Response.json({...history,...meta})).run(indicatorCall);
+    assert.equal(result.indicators.find(i=>i.name.startsWith('日線成交量')).value,'--');
+    assert.doesNotMatch(result.summary.volume,/%/);
+    assert.ok(result.summary.headline);
+  }
 });

@@ -66,7 +66,9 @@ export async function getNewsSnapshot(env, force = false, now = Date.now()) {
   if (!data.length) return {schemaVersion:1,generatedAt:null,checkedAt:now,data:[],failedSources,delivery:'unavailable'};
   const payload={schemaVersion:1,generatedAt:current.length?new Date(now).toISOString():cached.generatedAt,
     checkedAt:now,data,failedSources,delivery:current.length?'live':'stale-kv'};
-  if (env?.MARKET_CACHE && current.length) {
+  // Keep the five-minute live fetch. Bound backup writes so scheduled reports
+  // and closing-volume repairs have room in the shared daily KV budget.
+  if (env?.MARKET_CACHE && current.length && (!saved.length || !(age>=0 && age<15*60000))) {
     await env.MARKET_CACHE.put(NEWS_KEY,JSON.stringify(payload),{expirationTtl:604800}).catch(()=>{});
   }
   return payload;

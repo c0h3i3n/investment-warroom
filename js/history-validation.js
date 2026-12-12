@@ -1,5 +1,7 @@
 // Shared by Worker and browser fallback. All OHLC fields use one price basis.
 globalThis.HistoryValidation = {
+  // Daily prices are usable earlier than the final TWSE volume check.
+  volumeCutoff(session) { return Date.parse(session+'T17:15:00+08:00'); },
   // Do not compress missing sessions into a seemingly continuous MA/RSI series.
   missingSessions(rows, symbol) {
     const region = /\.TW(O)?$/.test(symbol) || /^\^TW/.test(symbol) ? 'TW' : 'US';

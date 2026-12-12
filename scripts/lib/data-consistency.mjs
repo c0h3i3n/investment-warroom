@@ -30,7 +30,7 @@ export function finalizedVolumeSession(calendar, now) {
   if (!annualOk) return null;
   // A dated TWSE volume row proves trading even if the notices feed fails.
   // Allow time for TWSE to include block trades, which run until 17:00 Taipei.
-  let candidate=Date.parse(day)-(now<Date.parse(day+'T17:15:00+08:00')?DAY:0);
+  let candidate=Date.parse(day)-(now<HistoryValidation.volumeCutoff(day)?DAY:0);
   for (let i=0;i<30;i++,candidate-=DAY) {
     const session=new Date(candidate).toISOString().slice(0,10);
     if (twTrading(session)) return session;
@@ -145,10 +145,12 @@ export function inspectData({market,calendar,sessions={},scope,errors={},volumeS
     const rows=history?.symbol===symbol&&history.interval==='1d'&&history.range==='6mo'&&Array.isArray(history.data)
       ? history.data.filter(row=>Number.isFinite(row?.time)&&taipeiDay(row.time)===volumeSession) : [];
     const shares=rows[0]?.volume;
+    const usable=history?.volumeStatus==='verified' ||
+      (history?.volumeStatus==='provisional' && volumeSession<history.volumeSession);
     const prefix=`${volumeSession} ${code} 全市場成交股數`;
     if (!Number.isSafeInteger(official)||official<=0) {
       add(id,'issue',`${prefix}：${error||'證交所日報缺少有效資料'}`,volumeSession);
-    } else if (rows.length!==1 || history.volumeSource!==OFFICIAL_VOLUME_SOURCE || history.volumeStatus!=='verified'
+    } else if (rows.length!==1 || history.volumeSource!==OFFICIAL_VOLUME_SOURCE || !usable
       || !Number.isSafeInteger(shares) || shares<=0) {
       add(id,'issue',`${prefix}：${error||'網站日線缺少可比對的官方口徑成交量'}`,volumeSession);
     } else {

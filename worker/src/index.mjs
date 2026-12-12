@@ -4,7 +4,7 @@ import { CALENDAR_KEY, refreshOfficialCalendar } from './official-calendar.mjs';
 import { getNewsSnapshot } from './news.mjs';
 import { createUsSessionService } from './us-sessions.mjs';
 const getUsSessions = createUsSessionService();
-import { repairTwseHistory, applyOfficialVolumes, OFFICIAL_VOLUME_SOURCE, completedTwSession } from './history-repair.mjs';
+import { repairTwseHistory, checkCachedVolume, applyOfficialVolumes, OFFICIAL_VOLUME_SOURCE, completedTwSession } from './history-repair.mjs';
 const SNAPSHOT_KEY = 'market:snapshot:v1';
 const NIGHT_MARKET_KEY = 'market:night:v2';
 const SNAPSHOT_MAX_AGE_MS = 7 * 60 * 1000;
@@ -739,18 +739,21 @@ async function handleHistoryRequest(request, env, url, { verifiedOnly = false } 
   }
 
   const key = `market:history:v3:${symbol}:${range}:${interval}`;
-  const cached = env?.MARKET_CACHE
+  const stored = env?.MARKET_CACHE
     ? await env.MARKET_CACHE.get(key, { type: 'json' }).catch(() => null)
     : null;
+  const needsOfficialVolume=interval==='1d'&&HISTORY_HEALTH_SYMBOLS.includes(symbol);
+  const cached=needsOfficialVolume ? checkCachedVolume(stored) : stored;
   const cachedAt = Date.parse(cached?.generatedAt || '');
   const cacheAgeMs = Number.isFinite(cachedAt) ? Math.max(0, Date.now() - cachedAt) : Infinity;
-  const needsOfficialVolume=interval==='1d'&&HISTORY_HEALTH_SYMBOLS.includes(symbol);
-  if (verifiedOnly && historyHealth(cached, symbol).status === 'ok') {
+  const needsVolumeRefresh=needsOfficialVolume && cached?.volumeStatus==='unavailable';
+  if (verifiedOnly && ['ok','provisional'].includes(historyHealth(cached, symbol).status)) {
     return jsonResponse({ ...cached, delivery: 'kv' }, 200, request);
   }
   if (!verifiedOnly && cached && (interval !== '1d' || Number(cached.sourceAsOf) > 0)
     && (!needsOfficialVolume || cached.volumeSource===OFFICIAL_VOLUME_SOURCE)
-    && cacheAgeMs <= (historyNeedsRepair(cached,symbol,interval) || cached.volumeWarning ? 60000 : historyCacheMaxAge(symbol, range, interval))
+    && !(needsVolumeRefresh && stored.volumeStatus!=='unavailable')
+    && cacheAgeMs <= (historyNeedsRepair(cached,symbol,interval) || needsVolumeRefresh ? 60000 : historyCacheMaxAge(symbol, range, interval))
     && !dailyHistoryNeedsCloseRefresh(symbol, interval, cachedAt)) {
     return jsonResponse({ ...cached, delivery: 'kv' }, 200, request);
   }
@@ -764,11 +767,11 @@ async function handleHistoryRequest(request, env, url, { verifiedOnly = false } 
         if (needsOfficialVolume) fresh=applyOfficialVolumes(fresh,[]);
       }
     }
-    const verified = needsOfficialVolume && historyHealth(fresh, symbol).status === 'ok';
-    if (needsOfficialVolume && !verified && historyHealth(cached, symbol).status === 'ok') {
+    const usable = needsOfficialVolume && ['ok','provisional'].includes(historyHealth(fresh, symbol).status);
+    if (needsOfficialVolume && !usable && ['ok','provisional'].includes(historyHealth(cached, symbol).status)) {
       return jsonResponse({ ...cached, delivery: 'kv' }, 200, request);
     }
-    if (env?.MARKET_CACHE && (!verifiedOnly || verified)) {
+    if (env?.MARKET_CACHE && (!verifiedOnly || usable)) {
       await safeCachePut(env, key, JSON.stringify(fresh), { expirationTtl: 86400 });
     }
     return jsonResponse({ ...fresh, delivery: 'live' }, 200, request);
@@ -945,10 +948,11 @@ async function handleMarketRequest(request, env) {
 export function summarizeHealth(quotesOk,calendarOk,indicators) {
   const states = Object.values(indicators);
   const unknown = states.filter(item => item.status === 'unknown').length;
-  const failures = states.filter(item => !['ok','unknown'].includes(item.status)).length;
+  const failures = states.filter(item => !['ok','unknown','provisional'].includes(item.status)).length;
+  const pending = states.some(item => item.status === 'provisional');
   const available = quotesOk && calendarOk && !failures;
-  return {ok:available && !unknown,available,
-    status:!quotesOk?'unhealthy':!calendarOk||failures?'degraded':unknown?'unverified':'ok',
+  return {ok:available && !unknown && !pending,available,
+    status:!quotesOk?'unhealthy':!calendarOk||failures?'degraded':unknown?'unverified':pending?'provisional':'ok',
     coverage:{checked:states.length-unknown,total:states.length,unknown,failed:failures}};
 }
 
@@ -956,6 +960,7 @@ export function historyHealth(history, symbol, now = Date.now()) {
   if (!history) return {status:'unknown', reason:'尚無快取日線，未驗證'};
   if (history.schemaVersion !== 1 || history.symbol !== symbol || history.interval !== '1d'
     || !Array.isArray(history.data)) return {status:'unavailable', reason:'日線格式無效'};
+  history = checkCachedVolume(history,now);
   const expectedSession = completedTwSession(now);
   const rows = HistoryValidation.normalize(history.data, symbol, '1d', now)
     .filter(row => new Date(row.time + 8 * 3600000).toISOString().slice(0,10) <= expectedSession);
@@ -966,14 +971,22 @@ export function historyHealth(history, symbol, now = Date.now()) {
     && !dailyHistoryNeedsCloseRefresh(symbol, '1d', generatedAt, now);
   const volumeOk = history.volumeSource === OFFICIAL_VOLUME_SOURCE && history.volumeStatus === 'verified'
     && rows.length >= 21 && rows.slice(-21).every(row => Number.isFinite(row.volume) && row.volume >= 0);
-  return {status:valid && volumeOk ? 'ok' : 'degraded', expectedSession,
+  const pending=history.volumeSource===OFFICIAL_VOLUME_SOURCE && history.volumeStatus==='provisional'
+    && history.volumeSession===expectedSession && rows.length>=21
+    && rows.slice(-21,-1).every(row=>Number.isFinite(row.volume) && row.volume>=0);
+  const volume=volumeOk?'verified':pending?'provisional':'unavailable';
+  return {status:!valid?'degraded':volumeOk?'ok':pending?'provisional':'degraded', expectedSession,
     asOf:rows.at(-1)?.time || null, generatedAt:history.generatedAt || null,
-    priceHistory:valid?'ok':'incomplete-or-stale', volume:volumeOk?'verified':'unavailable'};
+    priceHistory:valid?'ok':'incomplete-or-stale', volume};
 }
 
 export async function handleRequest(request, env, ctx) {
   const url = new URL(request.url);
   const path = url.pathname;
+  if (path === '/api/audit' && request.method === 'GET') {
+    const report=await env?.MARKET_CACHE?.get('market:audit:v1',{type:'json'}).catch(()=>null);
+    return jsonResponse(report || {error:'Audit unavailable'},report?200:503,request);
+  }
   if (path === '/api/us-sessions' && request.method === 'GET') {
     const symbol=String(url.searchParams.get('symbol')||'').toUpperCase();
     if (!UsMarketSessions.validSymbol(symbol)) return jsonResponse({error:'Unsupported US symbol'},400,request);
