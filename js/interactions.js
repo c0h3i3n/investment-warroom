@@ -20,6 +20,16 @@
       try { localStorage.setItem('warroom_ticker_collapsed', String(collapsed)); } catch {}
     });
   }
+  if ('IntersectionObserver' in window) {
+    const sections = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add('in-view');
+        sections.unobserve(entry.target);
+      }
+    });
+    document.querySelectorAll('.hud-panel > .sec-label').forEach(label => sections.observe(label));
+  }
   const chart = document.getElementById('ind-chart');
   const output = document.getElementById('chart-detail');
   if (!chart || !output) return;
@@ -30,6 +40,18 @@
       el.classList.toggle('selected', el === point);
       el.setAttribute('tabindex', el === point ? '0' : '-1');
     });
+    const cursor = chart.querySelector('.chart-cursor');
+    if (cursor) {
+      const {x, y} = point.dataset;
+      const [vertical, horizontal] = cursor.querySelectorAll('line');
+      vertical.setAttribute('transform', `translate(${x} 0)`);
+      horizontal.setAttribute('transform', `translate(0 ${y})`);
+      cursor.querySelectorAll('circle').forEach(dot => {
+        dot.setAttribute('cx', x);
+        dot.setAttribute('cy', y);
+      });
+      cursor.setAttribute('visibility', 'visible');
+    }
     output.textContent = point.dataset.chartDetail;
   };
   ['pointerover','focusin','click'].forEach(name => chart.addEventListener(name, select));

@@ -1,0 +1,94 @@
+/* The radar rests between requests. The price itself is always immediately readable. */
+.reactor-core { color:var(--arc); }
+.radar-sweep { transform-origin:24px 24px; }
+.reactor-core svg { background:radial-gradient(circle, #ff895b1a, transparent 72%); }
+.idx-card:has(.idx-pct.up) { --trend:var(--pos); }
+.idx-card:has(.idx-pct.dn) { --trend:var(--neg); }
+.idx-card::before {
+  display:block;
+  background:linear-gradient(90deg, transparent, var(--trend, var(--border-hi)), transparent);
+  opacity:.38;
+}
+.mini-spark { overflow:visible; }
+.market-plot polyline { stroke-linejoin:round; stroke-linecap:round; }
+.chart-cursor line { stroke:var(--gold); stroke-opacity:.7; stroke-dasharray:3 4; }
+.cursor-halo { fill:var(--gold); fill-opacity:.24; }
+.chart-hit:is(:hover,:focus,.selected) { fill:transparent; stroke:none; }
+.chart-hit:focus-visible { stroke:var(--gold); stroke-width:1; }
+.us-session-card.current {
+  background:linear-gradient(115deg, #e8bb6110, transparent 65%), var(--panel);
+}
+@media (hover:hover) and (pointer:fine) {
+  .idx-card:hover {
+    border-color:color-mix(in srgb, var(--trend, var(--arc)) 48%, var(--border));
+    box-shadow:inset 0 1px 0 #ffffff08, 0 7px 18px #0002;
+  }
+  .idx-card:hover::before { opacity:1; }
+  .idx-card:hover .market-plot polyline { filter:drop-shadow(0 0 2px var(--trend, var(--arc))); }
+  .us-session-card:not(.current):hover,.ind-cell:hover { border-color:var(--border-hi); }
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  .reactor-core svg { animation:radar-turn 1.15s cubic-bezier(.22,.72,.25,1); }
+  .hud:has(#refresh-btn[aria-busy="true"]) .radar-sweep {
+    animation:radar-refresh 1.4s linear infinite;
+  }
+  .hud:has(#refresh-btn[aria-busy="true"]) .hud-header::after {
+    background:linear-gradient(90deg,transparent 35%,var(--arc) 50%,transparent 65%)
+      100% 0 / 300% 100% no-repeat, var(--border);
+    animation:request-sweep 1.45s ease-in-out infinite;
+  }
+  .market-plot.trace-in { animation:trace-history 780ms cubic-bezier(.22,.64,.28,1) both; }
+  .idx-card:nth-child(2) .trace-in { animation-delay:55ms; }
+  .idx-card:nth-child(3) .trace-in { animation-delay:110ms; }
+  .idx-card:nth-child(4) .trace-in { animation-delay:165ms; }
+  .idx-card:nth-child(5) .trace-in { animation-delay:220ms; }
+  #ind-chart:has(.chart-hit:is(:hover,:focus,.selected)) .trace-in { animation:none; }
+  .chart-cursor[visibility="visible"] .cursor-halo {
+    transform-box:fill-box;
+    transform-origin:center;
+    animation:locate-point 360ms ease-out;
+  }
+  .data-disclosures details[open] > .data-audit-detail,
+  .backup-menu[open] > div, .watch-dialog[open],
+  .us-session-card.opening .us-session-detail,
+  .refresh-result:is([data-state="success"],[data-state="warning"],[data-state="error"]) {
+    animation:reveal-detail 220ms ease-out;
+  }
+  .data-disclosures summary::before,.us-session-toggle::after { transition:transform 190ms ease; }
+  .data-disclosures details[open] summary::before { content:'▸'; transform:rotate(90deg); }
+  .quick-nav a,.btn,.refresh-btn {
+    transition:transform 150ms ease, border-color 180ms ease, background-color 180ms ease;
+  }
+  .quick-nav a:active,.btn:enabled:active,.refresh-btn:enabled:active { transform:scale(.97); }
+  .idx-card::before,.us-session-card,.ind-cell { transition:opacity 220ms, border-color 220ms; }
+  .idx-card:hover::before { animation:edge-light 360ms ease-out; }
+  .price-flash-up,.price-flash-dn { animation:quote-update 850ms ease-out; }
+  .price-flash-up { --quote-tint:var(--pos); }
+  .price-flash-dn { --quote-tint:var(--neg); }
+  .quick-nav a:active { background:var(--arc-dim); }
+  .sec-label.in-view .sec-label-line {
+    background:linear-gradient(90deg,transparent 35%,var(--arc) 50%,transparent 65%)
+      100% 0 / 300% 100% no-repeat, var(--border);
+    animation:request-sweep 950ms ease-out;
+  }
+  .hud-panel:target > .sec-label .sec-label-line {
+    background:linear-gradient(90deg,var(--arc),var(--border) 75%);
+    animation:edge-light 410ms ease-out;
+    transform-origin:left;
+  }
+}
+@keyframes radar-turn { from { transform:rotate(-360deg); } }
+@keyframes radar-refresh { to { transform:rotate(360deg); } }
+@keyframes request-sweep { to { background-position:0 0; } }
+@keyframes trace-history {
+  from { clip-path:inset(-12px 100% -12px -8px); }
+  to { clip-path:inset(-12px -8px -12px -8px); }
+}
+@keyframes locate-point { from { opacity:0; transform:scale(1.7); } }
+@keyframes reveal-detail { from { opacity:.45; transform:translateY(-4px); } }
+@keyframes edge-light { from { transform:scaleX(.1); } }
+@keyframes quote-update {
+  0% { background-color:color-mix(in srgb, var(--quote-tint) 18%, transparent); }
+  100% { background-color:transparent; }
+}

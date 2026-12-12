@@ -68,10 +68,41 @@ const UI = (() => {
   // INDEX CARDS
   // ═══════════════════════════════════════
   let indexQuoteMap = {};
+  const drawnIndexes = new Set();
+  function traceVisiblePlot(element) {
+    const plot = element.querySelector?.('.market-plot');
+    if (!plot) return;
+    plot.classList.add('trace-in');
+    if (element.dataset.index) drawnIndexes.add(element.dataset.index);
+  }
+
+  // A phone shows one index at a time. Let each chart draw on its first view.
+  const plotObserver = typeof IntersectionObserver === 'undefined' ? null :
+    new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting || entry.intersectionRatio < 0.35) continue;
+        traceVisiblePlot(entry.target);
+        plotObserver.unobserve(entry.target);
+      }
+    }, {threshold:0.35});
+
+  function queueTrace(element) {
+    if (plotObserver) plotObserver.observe(element);
+    else traceVisiblePlot(element);
+  }
+
   function renderIndexCards(indexes) {
-    indexQuoteMap = Object.fromEntries(indexes.map(item => [item.id, item]));
     const container = document.getElementById('index-cards');
     if (!container) return;
+    // Repeated refreshes of identical quotes should leave the chart in place.
+    if (indexes.length && indexes.length === Object.keys(indexQuoteMap).length && indexes.every(item => {
+      const prior = indexQuoteMap[item.id];
+      return prior && ['price','changePct','prevClose','priceType','asOf','unavailable'].every(key => prior[key] === item[key]);
+    })) return;
+    indexQuoteMap = Object.fromEntries(indexes.map(item => [item.id, item]));
+    if (plotObserver) {
+      container.querySelectorAll('.idx-spark-wrap').forEach(wrap => plotObserver.unobserve(wrap));
+    }
 
     container.innerHTML = indexes.map(idx => {
       const price = idx.price;
@@ -138,11 +169,14 @@ const UI = (() => {
             <stop offset="0%" stop-color="${color}" stop-opacity=".35"/>
             <stop offset="100%" stop-color="${color}" stop-opacity="0"/>
           </linearGradient></defs>
+          <g class="market-plot">
           <path fill="url(#${gradId})" d="M0,30 ${geometry.area} 100,30 Z"/>
           <polyline fill="none" stroke="${color}" stroke-width="1.5" opacity=".9" points="${geometry.line}"/>
           <circle cx="100" cy="${geometry.lastY}" r="2" fill="${color}" filter="drop-shadow(0 0 3px ${color})"/>
+          </g>
         </svg>
         <div class="idx-spark-meta">${series.period} · ${series.interval} · 較昨收</div>`;
+      if (!drawnIndexes.has(id)) queueTrace(wrap);
     });
   }
 
@@ -443,6 +477,7 @@ const UI = (() => {
   let indicatorChartData = null;
   let indicatorChartZone = 'Asia/Taipei';
   let indicatorChartObserver = null;
+  let indicatorChartSymbol = null;
 
   function drawIndicatorChart() {
     const chart = document.getElementById('ind-chart');
@@ -514,9 +549,14 @@ const UI = (() => {
     if (chart && indData?.chartData) {
       indicatorChartData = indData.chartData;
       indicatorChartZone = String(indData.symbol).endsWith('.TW') ? 'Asia/Taipei' : 'America/New_York';
+      const changed = indicatorChartSymbol !== indData.symbol;
+      indicatorChartSymbol = indData.symbol;
       drawIndicatorChart();
+      if (changed) queueTrace(chart);
       if (!indicatorChartObserver && typeof ResizeObserver !== 'undefined') {
-        indicatorChartObserver = new ResizeObserver(drawIndicatorChart);
+        indicatorChartObserver = new ResizeObserver(() => {
+          if (Math.round(chart.getBoundingClientRect().width) !== chart.viewBox.baseVal.width) drawIndicatorChart();
+        });
         indicatorChartObserver.observe(chart);
       }
       const detail = document.getElementById('chart-detail');
@@ -535,17 +575,13 @@ const UI = (() => {
     const bottom = h - 22;
     const stepX = plotWidth / (closes.length - 1);
 
-    const points = closes.map((c, i) => {
+    const coordinates = closes.map((c, i) => {
       const x = (i * stepX).toFixed(1);
       const y = (bottom - ((c - min) / range) * (bottom - 20)).toFixed(1);
-      return `${x},${y}`;
-    }).join(' ');
-
-    const areaPts = `0,${bottom} ${closes.map((c, i) => {
-      const x = (i * stepX).toFixed(1);
-      const y = (bottom - ((c - min) / range) * (bottom - 20)).toFixed(1);
-      return `${x},${y}`;
-    }).join(' ')} ${plotWidth},${bottom}`;
+      return {x, y};
+    });
+    const points = coordinates.map(({x, y}) => `${x},${y}`).join(' ');
+    const areaPts = `0,${bottom} ${points} ${plotWidth},${bottom}`;
 
     const color = closes[closes.length - 1] >= closes[0] ? '#ff3d1a' : '#cc1133';
     const targets = data.map((row, i) => {
@@ -553,7 +589,9 @@ const UI = (() => {
       const value = key => Number(row[key]).toFixed(2);
       const label = `${date} · 還原價格 開 ${value('open')} 高 ${value('high')} 低 ${value('low')} 收 ${value('close')}`;
       const left = Math.max(0, (i-.5)*stepX);
-      return `<rect class="chart-hit" data-chart-detail="${label}" role="button" aria-label="${label}" tabindex="${i === data.length-1 ? 0 : -1}" x="${left}" y="15" width="${Math.min(plotWidth,left+stepX)-left}" height="${bottom-15}"><title>${label}</title></rect>`;
+      const right = Math.min(plotWidth, (i+.5)*stepX);
+      const {x, y} = coordinates[i];
+      return `<rect class="chart-hit" data-x="${x}" data-y="${y}" data-chart-detail="${label}" role="button" aria-label="${label}" tabindex="${i === data.length-1 ? 0 : -1}" x="${left}" y="15" width="${right-left}" height="${bottom-15}"><title>${label}</title></rect>`;
     }).join('');
     const ticks = [0,.5,1].map(f => {
       const y = bottom - f*(bottom-20);
@@ -569,9 +607,17 @@ const UI = (() => {
       </linearGradient>
     </defs>
     ${ticks}
+    <g class="market-plot">
     <path fill="url(#icg)" d="M${areaPts}"/>
     <polyline fill="none" stroke="${color}" stroke-width="2" points="${points}"/>
-    <circle cx="${plotWidth}" cy="${bottom - ((closes.at(-1) - min) / range) * (bottom - 20)}" r="3" fill="${color}"/>
+    <circle cx="${plotWidth}" cy="${coordinates.at(-1).y}" r="3" fill="${color}"/>
+    </g>
+    <g class="chart-cursor" aria-hidden="true" visibility="hidden" pointer-events="none">
+      <line y1="15" y2="${bottom}"/>
+      <line x1="0" x2="${plotWidth}"/>
+      <circle class="cursor-halo" r="8"/>
+      <circle r="3.5" fill="var(--gold)" stroke="var(--panel)" stroke-width="1.5"/>
+    </g>
     <text x="0" y="11" fill="#adb5c1" font-size="10">還原日線 · 價格刻度</text>
     <text x="0" y="${h-4}" fill="#adb5c1" font-size="11">${dateLabel(data[0])}</text>
     <text x="${plotWidth}" y="${h-4}" text-anchor="end" fill="#adb5c1" font-size="11">${dateLabel(data.at(-1))}</text>${targets}`;
@@ -836,9 +882,13 @@ const UI = (() => {
     const grid = document.getElementById('ind-grid');
     if (!grid) return;
     const symName = symbol.replace('.TW', '');
+    indicatorChartSymbol = null;
     indicatorChartData = null;
     const chart = document.getElementById('ind-chart');
-    if (chart) chart.innerHTML = '';
+    if (chart) {
+      plotObserver?.unobserve(chart);
+      chart.innerHTML = '';
+    }
     const detail = document.getElementById('chart-detail');
     if (detail) detail.textContent = '資料完整後將自動恢復圖表與指標。';
     const label = document.getElementById('ind-label');

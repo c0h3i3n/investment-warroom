@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/readability.css?v=3.26.0">
 <link rel="stylesheet" href="css/us-sessions.css?v=3.26.0">
 <link rel="stylesheet" href="css/data-audit.css?v=3.26.0">
+<link rel="stylesheet" href="css/motion.css?v=3.27.0">
 </head>
 <body>
 
@@ -26,8 +27,17 @@
   <!-- ═══ HEADER ═══ -->
   <header class="hud-header">
     <div class="reactor">
-      <div class="reactor-core">
+      <div class="reactor-core" aria-hidden="true">
         <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+          <g class="radar-sweep">
+            <path d="M24 24 L24 2 A22 22 0 0 1 43.05 13Z" fill="url(#radar-beam)"/>
+            <line x1="24" y1="24" x2="43.05" y2="13" stroke="currentColor" stroke-width="1.3"/>
+            <circle cx="43.05" cy="13" r="1.8" fill="currentColor"/>
+          </g>
+          <defs><linearGradient id="radar-beam">
+            <stop stop-color="currentColor" stop-opacity="0"/>
+            <stop offset="1" stop-color="currentColor" stop-opacity=".55"/>
+          </linearGradient></defs>
           <circle cx="24" cy="24" r="22" stroke="rgba(255,61,26,0.2)" stroke-width="1"/>
           <circle cx="24" cy="24" r="16" stroke="rgba(255,61,26,0.4)" stroke-width="1"/>
           <circle cx="24" cy="24" r="8"  stroke="rgba(255,80,34,0.8)" stroke-width="1.5"/>
@@ -44,7 +54,7 @@
       </div>
       <div class="reactor-text">
         <h1>WARROOM</h1>
-        <div class="sub">INVESTMENT INTELLIGENCE · v3.26.0</div>
+        <div class="sub">INVESTMENT INTELLIGENCE · v3.27.0</div>
       </div>
     </div>
 
@@ -241,7 +251,7 @@
   </div>
 
   <footer>
-    <span>WARROOM · INVESTMENT INTELLIGENCE · v3.26.0</span>
+    <span>WARROOM · INVESTMENT INTELLIGENCE · v3.27.0</span>
     <span id="fdate"></span>
     <span class="latency-badge"><span class="dot live"></span> 台股 MIS 即時</span>
     <span class="latency-badge"><span class="dot delay"></span> 夜盤狀態見頁首</span>
@@ -293,11 +303,11 @@
 <script src="js/indicators.js?v=3.20.0"></script>
 <script src="js/news.js?v=3.24.0"></script>
 <script src="js/night-analysis.js?v=3.15.1"></script>
-<script src="js/ui.js?v=3.26.0"></script>
+<script src="js/ui.js?v=3.27.0"></script>
 <script src="js/watchlist-tools.js?v=3.24.0"></script>
 <script src="js/main.js?v=3.26.0"></script>
-<script src="js/us-sessions-ui.js?v=3.26.0"></script>
-<script src="js/interactions.js?v=3.14.0"></script>
+<script src="js/us-sessions-ui.js?v=3.27.0"></script>
+<script src="js/interactions.js?v=3.27.0"></script>
 <script src="js/data-audit.js?v=3.26.1"></script>
 
 

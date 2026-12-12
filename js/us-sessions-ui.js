@@ -113,7 +113,9 @@ const UsSessionsUI = (() => {
       if (expanded) expandedSessions.add(key);
       else expandedSessions.delete(key);
       toggle.setAttribute('aria-expanded', String(expanded));
-      toggle.closest('.us-session-card').dataset.expanded = String(expanded);
+      const card = toggle.closest('.us-session-card');
+      card.dataset.expanded = String(expanded);
+      card.classList.toggle('opening', expanded);
     });
     document.getElementById('us-session-symbol').addEventListener('change',event=>selectSymbol(event.target.value));
     document.getElementById('watch-us-sessions-link')?.addEventListener('click',event=>{
