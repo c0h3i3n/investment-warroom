@@ -1,9 +1,11 @@
-export const NEWS_KEY = 'market:news:v1';
+export const NEWS_KEY = 'market:news:v2';
 export const NEWS_MAX_AGE = 72 * 3600000;
+const CNA='中央通訊社';
 export const NEWS_FEEDS = [
   {name:'鉅亨頭條',category:'headline',region:'INTL'},
   {name:'鉅亨台股',category:'tw_stock',region:'TW'},
   {name:'鉅亨美股',category:'wd_stock',region:'US'},
+  {name:CNA,url:'https://feeds.feedburner.com/rsscna/finance',region:'INTL'},
 ];
 const decode = value => String(value || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
   .replace(/<[^>]*>/g,' ').replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi,(all,key)=>{
@@ -23,7 +25,11 @@ export function validNews(items, now = Date.now()) {
       || now-item.publishedAt>NEWS_MAX_AGE) return false;
     try {
       const url=new URL(item.link);
-      if (url.origin!=='https://news.cnyes.com' || !/^\/news\/id\/\d+$/.test(url.pathname)) return false;
+      if (url.username || url.password) return false;
+      const allowed=item.source===CNA
+        ? url.origin==='https://www.cna.com.tw' && /^\/news\/[a-z]+\/\d{12}\.aspx$/.test(url.pathname)
+        : url.origin==='https://news.cnyes.com' && /^\/news\/id\/\d+$/.test(url.pathname);
+      if (!allowed) return false;
       if (seen.has(url.href)) return false;
       seen.add(url.href); return true;
     } catch { return false; }
@@ -45,7 +51,7 @@ export function parseNewsRss(xml, feed, now = Date.now()) {
 }
 
 async function fetchFeed(feed,now) {
-  const response=await fetch(`https://news.cnyes.com/rss/v1/news/category/${feed.category}`,{
+  const response=await fetch(feed.url || `https://news.cnyes.com/rss/v1/news/category/${feed.category}`,{
     signal:AbortSignal.timeout(5000),headers:{Accept:'application/rss+xml, application/xml'},cache:'no-store',
   });
   if (!response.ok) throw new Error(`News source HTTP ${response.status}`);

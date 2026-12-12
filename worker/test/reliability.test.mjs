@@ -41,13 +41,15 @@ test('news API serves original RSS via CORS, deduplicates and marks partial sour
   const original=globalThis.fetch;t.after(()=>{globalThis.fetch=original;});
   const realNow=Date.now;Date.now=()=>now;t.after(()=>{Date.now=realNow;});
   let saved;
-  globalThis.fetch=async url=>String(url).includes('wd_stock')?new Response('blocked',{status:503}):new Response(rss);
+  globalThis.fetch=async url=>String(url).includes('wd_stock')?new Response('blocked',{status:503})
+    : new Response(String(url).includes('feedburner.com') ? rss.replace(article.link,'https://www.cna.com.tw/news/afe/202610230123.aspx') : rss);
   const response=await handleRequest(new Request('https://example.com/api/news',{headers:{Origin:'https://c0h3i3n.github.io'}}),
     {MARKET_CACHE:{get:async()=>null,put:async(_,data)=>{saved=JSON.parse(data);}}});
   assert.equal(response.status,200);
   assert.equal(response.headers.get('Access-Control-Allow-Origin'),'https://c0h3i3n.github.io');
   const payload=await response.json();
-  assert.equal(payload.data.length,1);
+  assert.equal(payload.data.length,2);
+  assert.equal(payload.data[1].source,'中央通訊社');
   assert.deepEqual(payload.failedSources,['鉅亨美股']);
   assert.equal(saved.data[0].headline,'台積電 & 晶片');
 });
@@ -134,4 +136,17 @@ test('official monthly parser validates identity, OHLC, split note and excludes 
   assert.equal(rows[0].volume,132441805);
   assert.equal(rows[0].change,-1.25);
   assert.throws(()=>parseTwseMonth(payload,'2330','2026-10',now));
+});
+
+test('CNA finance RSS requires its original host, article path, source and date',()=>{
+  const cna=NEWS_FEEDS.find(feed=>feed.name==='中央通訊社');
+  const url='https://www.cna.com.tw/news/afe/202610230123.aspx';
+  const xml=rss.replace(article.link,url);
+  const [item]=parseNewsRss(xml,cna,now);
+  assert.equal(item.link,url);
+  assert.equal(item.publishedAt,article.publishedAt);
+  assert.throws(()=>parseNewsRss(xml,NEWS_FEEDS[0],now));
+  assert.throws(()=>parseNewsRss(rss,cna,now));
+  assert.throws(()=>parseNewsRss(xml.replace('cna.com.tw','cna.com.tw.example.org'),cna,now));
+  assert.throws(()=>parseNewsRss(xml,cna,now+73*3600000));
 });

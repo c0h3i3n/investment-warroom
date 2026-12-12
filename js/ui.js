@@ -252,12 +252,12 @@ const UI = (() => {
       <div class="night-context">${data.calendarUnverified ? '官方開休市待確認，非已確認交易中訊號' : data.status === 'open' ? '夜盤交易中' : '最近夜盤收盤，非目前即時方向'} · ${escapeHtml(scope)}。</div>
       <div class="session-timeline"><b>歸屬交易日</b> ${escapeHtml(data.sessionTradingDay||'待確認')}（期交所）${nextSession ? ' · <b>下次預定夜盤</b> '+escapeHtml(nextSession) : ''}<br>現貨參考 ${escapeHtml(spotTime)}；下方日線另以完整收盤資料計算，不含夜盤，亦非隔日開盤預測。</div>
       <details class="night-details" ${detailsOpen ? 'open' : ''}>
-      <summary>${data.status === 'open' ? '夜盤行情' : '最近夜盤收盤'} · ${level(data.price)} 點 · ${arrow} ${Math.abs(Number(data.changePct)).toFixed(2)}% <span>展開／收合明細</span></summary>
+      <summary>${data.status === 'open' ? '夜盤行情' : '最近夜盤收盤'} · ${level(data.price)} 點 · ${arrow} ${Math.abs(Number(data.changePct)).toFixed(2)}% <small class="night-base">較日盤結算價 ${level(data.referencePrice)}</small> <span>展開／收合明細</span></summary>
       <div class="night-layout">
         <div class="night-primary">
           <div class="night-price ${cls}">${level(data.price)} <small>PTS</small></div>
           <div class="night-change ${cls}">${arrow} ${Math.abs(Number(data.change || 0)).toFixed(2)} (${Math.abs(Number(data.changePct || 0)).toFixed(2)}%)</div>
-          <div class="night-reference">相對日盤參考價 ${level(data.referencePrice)}</div>
+          <div class="night-reference">相對日盤結算價 ${level(data.referencePrice)}</div>
         </div>
         <div class="night-metrics">
           <div><span>最高／最低</span><b>${level(data.high)}／${level(data.low)}</b></div>
@@ -666,11 +666,7 @@ const UI = (() => {
       container.innerHTML = '<div class="news-empty" role="status">目前沒有符合自選股的新聞，可關閉篩選查看市場情報。</div>';
       return;
     }
-    const half = Math.ceil(newsItems.length / 2);
-    const left = newsItems.slice(0, half);
-    const right = newsItems.slice(half);
-
-    const renderCol = (items) => items.map(n => {
+    const renderItems = (items) => items.map(n => {
       const link = safeHttpUrl(n.link);
       const headline = escapeHtml(n.headline);
       const region = ['TW', 'US', 'INTL', 'CRYPTO'].includes(n.region) ? n.region : 'INTL';
@@ -680,7 +676,7 @@ const UI = (() => {
         ? new Intl.DateTimeFormat('zh-TW', { timeZone:'Asia/Taipei', month:'2-digit', day:'2-digit', hour:'2-digit', minute:'2-digit', hour12:false }).format(new Date(publishedAt))
         : n.time || '--';
       const headlineHtml = link
-        ? `<a class="n-headline" href="${link}" target="_blank" rel="noopener">${headline}</a>`
+        ? `<a class="n-headline" href="${link}" target="_blank" rel="noopener noreferrer">${headline}<span class="news-out" aria-hidden="true">↗</span></a>`
         : `<span class="n-headline">${headline}</span>`;
       return `
       <div class="news-item">
@@ -689,13 +685,19 @@ const UI = (() => {
           ${headlineHtml}
           <div class="n-meta">
             <span>${escapeHtml(n.source)}</span><span>${escapeHtml(publishedText)}</span>
-            ${n.related ? '<span class="news-related">自選相關</span>' : ''}
           </div>
         </div>
       </div>`;
     }).join('');
 
-    container.innerHTML = `<div>${renderCol(left)}</div><div>${renderCol(right)}</div>`;
+    const group = (title, rows) => {
+      if (!rows.length) return '';
+      rows.sort((a,b)=>Number(b.publishedAt||0)-Number(a.publishedAt||0));
+      return `<section class="news-group"><h3>${title}<small>${rows.length} 則</small></h3>
+        <div class="news-list">${renderItems(rows)}</div></section>`;
+    };
+    container.innerHTML = group('自選相關', newsItems.filter(n=>n.related))
+      + group('其他市場動態', newsItems.filter(n=>!n.related));
   }
 
 
@@ -829,7 +831,7 @@ const UI = (() => {
     if (sysLabel) {
       sysLabel.textContent = mode === 'cache' && fresh > 0
         ? 'QUOTES CACHED'
-        : complete ? '行情已齊全｜含延遲／收盤資料' : fresh > 0 ? '部分行情缺漏' : '行情無法取得';
+        : complete ? '行情齊全' : fresh > 0 ? '部分行情缺漏' : '行情無法取得';
     }
     if (tickerMode) {
       tickerMode.textContent = mode === 'cache' && fresh > 0

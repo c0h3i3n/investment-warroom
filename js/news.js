@@ -74,13 +74,22 @@ const NewsService = (() => {
         return { ...n, headline, region:region === 'INTL' && ['TW','US'].includes(n.feedRegion) ? n.feedRegion : region, related, score };
       }).sort((a,b) => Number(b.publishedAt || 0) - Number(a.publishedAt || 0));
     const seen = new Set();
-    return sorted.filter(n => {
+    const ranked = sorted.filter(n => {
       const bulletin = n.headline.match(/盤中速報\s*[-－—]\s*(.+?)(?:大漲|大跌|上漲|下跌)/);
       const key = bulletin ? `bulletin:${bulletin[1].trim().toUpperCase()}` : n.headline.replace(/[\s\p{P}]/gu, '').toUpperCase();
       if (seen.has(key)) return false;
       seen.add(key);
       return true;
-    }).sort((a,b) => b.score - a.score || Number(b.publishedAt || 0) - Number(a.publishedAt || 0)).slice(0,10);
+    }).sort((a,b) => b.score - a.score || Number(b.publishedAt || 0) - Number(a.publishedAt || 0));
+    // Keep self-selected matches first. Reserve one market slot for another
+    // publisher when a busy feed would otherwise fill the entire shortlist.
+    const shortlist = ranked.slice(0,10);
+    const publisher = n => n.source==='中央通訊社' ? 'cna' : 'cnyes';
+    if (ranked.length>10 && !shortlist.at(-1).related && shortlist.every(n=>publisher(n)===publisher(shortlist[0]))) {
+      const alternative = ranked.find(n=>publisher(n)!==publisher(shortlist[0]) && n.score>0);
+      if (alternative) shortlist[shortlist.length-1]=alternative;
+    }
+    return shortlist;
   }
 
   function currentItems(items) {

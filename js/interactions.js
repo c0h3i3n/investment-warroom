@@ -107,6 +107,13 @@
     sections.forEach((section,i)=>{
       if (section && section.getBoundingClientRect().top<=threshold) current=i;
     });
+    // A short feed can reach the bottom before its heading clears the sticky bar.
+    const newsIndex=sections.findIndex(el=>el?.id==='news-section');
+    if (newsIndex>=0) {
+      const top=sections[newsIndex].getBoundingClientRect().top;
+      const atEnd=window.scrollY+window.innerHeight>=document.documentElement.scrollHeight-2;
+      if (top<window.innerHeight && (atEnd || top<=window.innerHeight*0.4)) current=newsIndex;
+    }
     // On wide screens watchlist and technicals share a row.
     if (window.innerWidth>1200 && sections[current]?.id==='technical-section'
       && location.hash!=='#technical-section') current=sections.findIndex(el=>el?.id==='watch-section');
@@ -121,6 +128,10 @@
   window.addEventListener('scroll',queueLocation,{passive:true});
   window.addEventListener('resize',queueLocation);
   window.addEventListener('hashchange',queueLocation);
+  if ('ResizeObserver' in window) {
+    const resized=new ResizeObserver(queueLocation);
+    sections.filter(Boolean).forEach(el=>resized.observe(el));
+  }
   queueLocation();
   if ('IntersectionObserver' in window) {
     const visibility=new IntersectionObserver(entries=>{
