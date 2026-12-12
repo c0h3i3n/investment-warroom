@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-12",
-  "attemptedAt": 1797077499557,
+  "attemptedAt": 1797081718841,
   "annual": {
     "year": 2026,
     "closed": [
@@ -118,17 +118,17 @@
   "checks": {
     "annual": {
       "ok": true,
-      "checkedAt": 1797077499557,
+      "checkedAt": 1797081718841,
       "error": null
     },
     "notices": {
       "ok": true,
-      "checkedAt": 1797077499557,
+      "checkedAt": 1797081718841,
       "error": null
     },
     "futures": {
       "ok": true,
-      "checkedAt": 1797077499557,
+      "checkedAt": 1797081718841,
       "error": null
     }
   },
