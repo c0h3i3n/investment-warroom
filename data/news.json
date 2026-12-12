@@ -1,8 +1,272 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T20:42:54.074Z",
-  "checkedAt": 1797021774074,
+  "generatedAt": "2026-12-12T00:46:47.395Z",
+  "checkedAt": 1797036407395,
   "data": [
+    {
+      "headline": "才獲美銀力挺 輝達報告為CoreWeave潑冷水",
+      "link": "https://news.cnyes.com/news/id/6690959",
+      "publishedAt": 1797036003000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "台積電2027徵才鳴槍 元月5日起展開一對一面談 鎖定副工程師與技術員",
+      "link": "https://news.cnyes.com/news/id/6691090",
+      "publishedAt": 1797035403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "通膨超標已五年多 Fed理事庫克：可能還需升息2至3次",
+      "link": "https://news.cnyes.com/news/id/6691446",
+      "publishedAt": 1797034803000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：南亞科(2408-TW)目標價調降至640元，幅度約3.03%",
+      "link": "https://news.cnyes.com/news/id/6691463",
+      "publishedAt": 1797034219000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "〈熱門股〉美時11月營收靚、攻美國注射劑市場商機 周漲逾2成",
+      "link": "https://news.cnyes.com/news/id/6684555",
+      "publishedAt": 1797034204000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "盤中速報 - COMP大漲11.64%，報11.99美元",
+      "link": "https://news.cnyes.com/news/id/6691462",
+      "publishedAt": 1797033921000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "價值股今年狂勝成長股 30 個百分點！現在換股還來得及？",
+      "link": "https://news.cnyes.com/news/id/6691274",
+      "publishedAt": 1797033609000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "營收速報 - 2026年12月12日台股中小型公司11月營收一覽（新增1267家）",
+      "link": "https://news.cnyes.com/news/id/6691457",
+      "publishedAt": 1797033317000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股營收"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "營收速報 - 2026年12月12日台股大型公司11月營收一覽（新增146家）",
+      "link": "https://news.cnyes.com/news/id/6691456",
+      "publishedAt": 1797033316000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股營收"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "只差20個基點！美銀看美國經濟邁向「金髮姑娘」 僅4%基金經理相信",
+      "link": "https://news.cnyes.com/news/id/6691406",
+      "publishedAt": 1797032404000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "美銀示警：標普500長達5年買盤熱潮正在退燒",
+      "link": "https://news.cnyes.com/news/id/6690957",
+      "publishedAt": 1797031803000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "標普12月開局創八年最差！美股能否靠聖誕行情翻身？",
+      "link": "https://news.cnyes.com/news/id/6691422",
+      "publishedAt": 1797031475000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "川普政府公布新規 擴大量子運算、先進半導體技術出口管制",
+      "link": "https://news.cnyes.com/news/id/6691434",
+      "publishedAt": 1797030146000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "〈貴金屬盤後〉Fed明年預料進一步升息 黃金周線下跌1.7%",
+      "link": "https://news.cnyes.com/news/id/6690828",
+      "publishedAt": 1797029850000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "黃金"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "〈能源盤後〉地緣政治溢價快速消退！原油重挫6%至8月低點 布油失守85美元",
+      "link": "https://news.cnyes.com/news/id/6691413",
+      "publishedAt": 1797028253000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "能源"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Lineage, Inc.(LINE-US)EPS預估上修至-1.21元，預估目標價為37.00元",
+      "link": "https://news.cnyes.com/news/id/6691430",
+      "publishedAt": 1797027339000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Dick s體育用品DKS-US的目標價調降至160元，幅度約5.6%",
+      "link": "https://news.cnyes.com/news/id/6691429",
+      "publishedAt": 1797027325000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3% 那指終止連二週漲",
+      "link": "https://news.cnyes.com/news/id/6690796",
+      "publishedAt": 1797025413000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "盤中速報 - 陶氏(DOW-US)大跌5.02%，報25.66美元",
+      "link": "https://news.cnyes.com/news/id/6691409",
+      "publishedAt": 1797023537000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.68%，報10.22美元",
+      "link": "https://news.cnyes.com/news/id/6691408",
+      "publishedAt": 1797023107000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大跌5%，報122.07美元",
+      "link": "https://news.cnyes.com/news/id/6691405",
+      "publishedAt": 1797022842000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797036407395
+    },
+    {
+      "headline": "AI基建虛胖？德州67%資料中心計畫還沒找到客戶",
+      "link": "https://news.cnyes.com/news/id/6691387",
+      "publishedAt": 1797022570000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797036407395
+    },
     {
       "headline": "盤中速報 - 數據狗(DDOG-US)大跌5.04%，報165.62美元",
       "link": "https://news.cnyes.com/news/id/6691396",
@@ -13,7 +277,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：MOLSN COORS BRTAP.A-US的目標價調降至40元，幅度約3.61%",
@@ -25,7 +289,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "Megaspeed 撇清輝達轉運案新被告 路透：黃樂早核准過與其旗下公司合作",
@@ -37,7 +301,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - 大零幣大跌8.39%，報697.3美元",
@@ -49,7 +313,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "輝達晶片流入中國誰該負責？盧特尼克私下甩鍋貝森特",
@@ -61,7 +325,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - 科磊(KLAC-US)大漲5.01%，報143.07美元",
@@ -73,7 +337,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - ApeCoin大漲9.67%，報0.0556美元",
@@ -85,7 +349,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "雙普通話！川普：普丁同意兩輪節日停火",
@@ -97,7 +361,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：SK海力士ADRSKHY-US的目標價調降至240元，幅度約4%",
@@ -109,7 +373,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Glaukos公司GKOS-US的目標價調升至270元，幅度約7.14%",
@@ -121,7 +385,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - 英特格(ENTG-US)大漲5.01%，報141.36美元",
@@ -133,10 +397,10 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
-      "headline": "AI 晶片需求推升物價！Fed 古爾斯比：升息恐需更積極",
+      "headline": "AI晶片需求推升物價！Fed古爾斯比：升息恐需更積極",
       "link": "https://news.cnyes.com/news/id/6691316",
       "publishedAt": 1797011929000,
       "source": "鉅亨頭條",
@@ -145,7 +409,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "費半自高點重挫近四成 花旗估2027年仍有震盪 點名博通、德儀等5檔防禦型晶片股",
@@ -157,7 +421,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "禁官員炒股排第一！《CNBC》民調：美選民看重程度勝過拚經濟",
@@ -169,7 +433,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - 萊特幣大漲8.27%，報38.88美元",
@@ -181,7 +445,7 @@
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - 芯源系統(MPWR-US)大漲5.07%，報1354.82美元",
@@ -193,7 +457,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - 應用材料(AMAT-US)大漲5%，報311.75美元",
@@ -205,7 +469,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     },
     {
       "headline": "盤中速報 - 艾司摩爾(ASML-US)大漲5.04%，報1309.82美元",
@@ -217,271 +481,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 和康電訊(MTSI-US)大漲5.01%，報228.29美元",
-      "link": "https://news.cnyes.com/news/id/6691314",
-      "publishedAt": 1797007250000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "外匯速報 - 美元/墨西哥披索(USDMXN) 大跌0.83%，報19.8402元",
-      "link": "https://news.cnyes.com/news/id/6691313",
-      "publishedAt": 1797007220000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "外匯盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 繽客控股(BKNG-US)大漲5.01%，報158.73美元",
-      "link": "https://news.cnyes.com/news/id/6691311",
-      "publishedAt": 1797007179000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - DoorDash公司(DASH-US)大漲5.01%，報174.71美元",
-      "link": "https://news.cnyes.com/news/id/6691310",
-      "publishedAt": 1797007174000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 泰瑞達(TER-US)大漲5.14%，報222.3美元",
-      "link": "https://news.cnyes.com/news/id/6691308",
-      "publishedAt": 1797006972000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "「黃仁勳只在乎一件事」美議員轟：把賺錢擺在國安前面",
-      "link": "https://news.cnyes.com/news/id/6691176",
-      "publishedAt": 1797006714000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - Meta平台(META-US)大漲5.03%，報681.97美元",
-      "link": "https://news.cnyes.com/news/id/6691296",
-      "publishedAt": 1797005936000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 拼多多控股(PDD-US)大漲5.01%，報91.84美元",
-      "link": "https://news.cnyes.com/news/id/6691295",
-      "publishedAt": 1797005813000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 防特網(FTNT-US)大漲5.01%，報179.98美元",
-      "link": "https://news.cnyes.com/news/id/6691294",
-      "publishedAt": 1797005738000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - UMA大跌11.16%，報0.22美元",
-      "link": "https://news.cnyes.com/news/id/6691276",
-      "publishedAt": 1797005123000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 阿拉貢大漲11.22%，報0.1031美元",
-      "link": "https://news.cnyes.com/news/id/6691275",
-      "publishedAt": 1797005122000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "美股重挫不是恐慌？貝萊德：只是買盤罷工、仍看好美股",
-      "link": "https://news.cnyes.com/news/id/6691158",
-      "publishedAt": 1797004803000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 露露檸檬(LULU-US)大漲5%，報98.89美元",
-      "link": "https://news.cnyes.com/news/id/6691267",
-      "publishedAt": 1797004095000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 博通(AVGO-US)大漲5.05%，報338.94美元",
-      "link": "https://news.cnyes.com/news/id/6691266",
-      "publishedAt": 1797003985000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 連貫(COHR-US)大漲5.06%，報251.29美元",
-      "link": "https://news.cnyes.com/news/id/6691265",
-      "publishedAt": 1797003984000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "美股賣壓還沒完？富國：標普站上 7,400 點前 趨勢基金恐續賣",
-      "link": "https://news.cnyes.com/news/id/6691249",
-      "publishedAt": 1797003931000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "好市多拿4.89億美元關稅退款降肋眼牛排、咖啡售價 降價效益能撐多久？下季財報恐先遭拖累",
-      "link": "https://news.cnyes.com/news/id/6689876",
-      "publishedAt": 1797003603000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 萊迪思半導體(LSCC-US)大漲5%，報143.59美元",
-      "link": "https://news.cnyes.com/news/id/6691262",
-      "publishedAt": 1797003547000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 美光科技(MU-US)大漲5%，報745.28美元",
-      "link": "https://news.cnyes.com/news/id/6691261",
-      "publishedAt": 1797003490000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "AI股跑太快？OECD調查：僅6%成人每天用AI工作",
-      "link": "https://news.cnyes.com/news/id/6691159",
-      "publishedAt": 1797002318000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "〈美股早盤〉聖誕行情難盼？半導體股走強、油價重挫逾 6% 主要指數平盤拉鋸",
-      "link": "https://news.cnyes.com/news/id/6691066",
-      "publishedAt": 1797000967000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797021774074
-    },
-    {
-      "headline": "盤中速報 - 埃克森美孚(XOM-US)大跌5%，報152.96美元",
-      "link": "https://news.cnyes.com/news/id/6691231",
-      "publishedAt": 1797000814000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797021774074
+      "fetchedAt": 1797036407395
     }
   ],
   "failedSources": [],
