@@ -102,6 +102,10 @@ const App = (() => {
     const usClose = MarketCalendar.closeMinutes('US', dayNumber(usTime));
     const isPostMarket = isWeekday(usTime) && usMinutes >= usClose && usMinutes < (usClose < 960 ? 1020 : 1200);
 
+    const twOpen = verification.checked && isWeekday(twTime) && twMinutes>=540 && twMinutes<810;
+    const nightOpen = nightMarketData?.status==='open' && !nightMarketData.calendarUnverified
+      && !nightMarketData.stale && verification.futuresChecked && Date.now()-nightMarketData.asOf<=300000;
+    document.documentElement.dataset.session = twOpen ? 'tw' : isMarketOpen ? 'us' : nightOpen ? 'night' : 'rest';
     if (usOrb && usLabel) {
       if (isMarketOpen) {
         usOrb.className = 'status-orb live';
@@ -156,7 +160,9 @@ const App = (() => {
       newsGeneration += 1;
     }
     refreshInFlight = true;
-    window.UsSessionsUI?.refresh();
+    // Sessions have their own timer. Only manual refresh should trigger both.
+    if (forceRefresh) window.UsSessionsUI?.refresh();
+    window.MarketOverview?.refresh();
     const generation = ++refreshGeneration;
     if (forceRefresh) DataService.clearCache();
     UI.setRefreshing(true, forceRefresh);
@@ -177,6 +183,7 @@ const App = (() => {
     }
     const publishStatus = () => {
       if (generation !== refreshGeneration) return;
+      window.MarketOverview?.render(watchlistQuotes,indexData);
       const freshness = currentFreshness();
       const sourceTimes = freshness
         .map(x => typeof x.asOf === 'string' ? Date.parse(x.asOf) : Number(x.asOf))
@@ -350,6 +357,7 @@ const App = (() => {
         });
         if (generation !== refreshGeneration) return false;
         UI.renderNightMarket(nightMarketData, indexData);
+        updateMarketStatus();
 
         // Technical indicators refresh in the background every 15 minutes.
         // They never delay quotes or the data-status badge.
@@ -441,6 +449,7 @@ const App = (() => {
         UI.renderWatchlist(watchData);
         UI.renderFeatured();
         UI.renderTicker(watchData);
+        window.MarketOverview?.render(watchData,indexData);
       }
       if (expectedGeneration !== refreshGeneration || refreshInFlight) return false;
       UI.renderNews(news || []);
@@ -672,24 +681,21 @@ const App = (() => {
   // ═══════════════════════════════════════
   // ═══════════════════════════════════════
   // ═══════════════════════════════════════
-  // PRICE FLICKER EFFECT
-  // ═══════════════════════════════════════
-  function startPriceFlicker() {
-    setInterval(() => {
-      const els = document.querySelectorAll('.idx-price,.w-price');
-      if (els.length === 0) return;
-      const el = els[Math.floor(Math.random() * els.length)];
-      el.style.opacity = '.25';
-      setTimeout(() => el.style.opacity = '1', 90);
-    }, 2800);
-  }
-
-  // ═══════════════════════════════════════
   // AUTO REFRESH
   // ═══════════════════════════════════════
   function startAutoRefresh() {
-    setInterval(() => fetchAllData(false), CONFIG.REFRESH_QUOTES);
-    setInterval(updateMarketStatus, 30000);
+    let lastCheck = 0;
+    const resume = () => {
+      if (document.hidden || Date.now()-lastCheck < 1500) return;
+      lastCheck=Date.now();
+      updateMarketStatus();
+      window.MarketOverview?.render(watchlistQuotes,indexData);
+      fetchAllData(false);
+    };
+    document.addEventListener('visibilitychange',resume);
+    window.addEventListener('pageshow',e=>{ if (e.persisted) resume(); });
+    setInterval(resume, CONFIG.REFRESH_QUOTES);
+    setInterval(()=>{if (!document.hidden) updateMarketStatus();},30000);
   }
 
   // ═══════════════════════════════════════
@@ -714,6 +720,7 @@ const App = (() => {
     UI.renderWatchlist(watchData);
     UI.renderFeatured({loading:true});
     UI.renderTicker(watchData);
+    window.MarketOverview?.render(watchData,indexData);
     UI.renderNews([]);
     const newsStatus = document.getElementById('news-status');
     if (newsStatus) newsStatus.textContent = '正在取得有發布時間的新聞…';
@@ -755,7 +762,7 @@ const App = (() => {
 
 
 
-    console.log('J.A.R.V.I.S WARROOM v3.9 · SYSTEM ONLINE');
+    console.log('J.A.R.V.I.S WARROOM v3.29.0 · SYSTEM ONLINE');
   }
 
   // ═══════════════════════════════════════

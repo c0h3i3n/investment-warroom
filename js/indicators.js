@@ -23,12 +23,12 @@ const IndicatorsService = (() => {
     }
     let avgGain = gains.slice(0, period).reduce((a, b) => a + b, 0) / period;
     let avgLoss = losses.slice(0, period).reduce((a, b) => a + b, 0) / period;
-    if (avgLoss === 0) return 100;
-    let rsi = 100 - (100 / (1 + avgGain / avgLoss));
+    // Keep smoothing even when the seed period has no losses.
+    let rsi = avgLoss === 0 ? (avgGain === 0 ? 50 : 100) : 100 - (100 / (1 + avgGain / avgLoss));
     for (let i = period; i < gains.length; i++) {
       avgGain = (avgGain * (period - 1) + gains[i]) / period;
       avgLoss = (avgLoss * (period - 1) + losses[i]) / period;
-      if (avgLoss === 0) { rsi = 100; continue; }
+      if (avgLoss === 0) { rsi = avgGain === 0 ? 50 : 100; continue; }
       rsi = 100 - (100 / (1 + avgGain / avgLoss));
     }
     return isNaN(rsi) ? null : rsi;
@@ -428,5 +428,8 @@ const IndicatorsService = (() => {
   // ═══════════════════════════════════════
   // Public API
   // ═══════════════════════════════════════
-  return { calculateFor, calcSMA, calcMACD, analyzeVolume, historyFreshness, summarizeDaily };
+  return { calculateFor, calcSMA, calcRSI, calcStochastic, calcMACD, analyzeVolume, historyFreshness, summarizeDaily };
 })();
+
+// The scheduled audit verifies the exact functions used by the dashboard.
+globalThis.WarroomIndicators = IndicatorsService;

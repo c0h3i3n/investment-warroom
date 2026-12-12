@@ -9,7 +9,10 @@ const key = 'market:audit:v1';
 // The private binding makes the same requests as the GitHub audit, even if Pages is down.
 export async function runAudit(env, fetchOfficial = fetch) {
   const previous = await env.MARKET_CACHE.get(key, {type:'json'});
+  // Leave room for the previous-report read and the final write even on retries.
+  let requests=0;
   const request = (url, options) => {
+    if (++requests>47) throw Object.assign(new Error('Audit request budget reached'),{retryable:false});
     if (url.startsWith(config.MARKET_API + '/')) return env.MARKET.fetch(url, options);
     return fetchOfficial(url, options);
   };

@@ -3,6 +3,7 @@ import '../../js/history-validation.js';
 import { CALENDAR_KEY, refreshOfficialCalendar } from './official-calendar.mjs';
 import { getNewsSnapshot } from './news.mjs';
 import { createUsSessionService } from './us-sessions.mjs';
+import {overviewSnapshot} from './overview.mjs';
 const getUsSessions = createUsSessionService();
 import { repairTwseHistory, checkCachedVolume, applyOfficialVolumes, OFFICIAL_VOLUME_SOURCE, completedTwSession } from './history-repair.mjs';
 const SNAPSHOT_KEY = 'market:snapshot:v1';
@@ -427,7 +428,7 @@ export async function fetchYahooQuote(symbol) {
   const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(yahooSymbol)}?range=1d&interval=1d`;
   const json = await fetchJson(url);
   const meta = json?.chart?.result?.[0]?.meta;
-  if (!meta) return null;
+  if (!meta || (symbol==='^DJI' && meta.symbol!==symbol)) return null;
 
   const originalSymbol = OTC_YAHOO_REVERSE[meta.symbol] || symbol;
   const price = Number(meta.regularMarketPrice);
@@ -995,6 +996,9 @@ export async function handleRequest(request, env, ctx) {
   }
   if (request.method === 'GET' && path !== '/api/news' && (path.startsWith('/api/') || path === '/health')) {
     await loadOfficialCalendar(env,false,ctx).catch(error => console.warn('Official calendar check failed', error));
+  }
+  if (path === '/api/overview' && request.method === 'GET') {
+    return jsonResponse(await overviewSnapshot(fetchYahooQuote),200,request);
   }
   if (path === '/api/market-calendar' && request.method === 'GET') {
     return jsonResponse({ calendar: MarketCalendar.officialState(), verification: MarketCalendar.verification() }, 200, request);

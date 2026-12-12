@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="css/us-sessions.css?v=3.26.0">
 <link rel="stylesheet" href="css/data-audit.css?v=3.26.0">
 <link rel="stylesheet" href="css/motion.css?v=3.28.0">
+<link rel="stylesheet" href="css/overview.css?v=3.29.0">
 </head>
 <body>
 
@@ -54,7 +55,7 @@
       </div>
       <div class="reactor-text">
         <h1>WARROOM</h1>
-        <div class="sub">INVESTMENT INTELLIGENCE · v3.28.0</div>
+        <div class="sub">INVESTMENT INTELLIGENCE · v3.29.0</div>
       </div>
     </div>
 
@@ -127,10 +128,25 @@
   </div>
 
   <nav class="quick-nav" aria-label="區塊快捷導覽">
-    <a href="#index-cards">總覽</a><a href="#night-section">夜盤</a>
+    <a href="#overview">總覽</a><a href="#night-section">夜盤</a>
     <a href="#us-sessions-section">美股</a>
-    <a href="#watch-section">自選股</a><a href="#technical-section">技術</a>
+    <a href="#watch-section">自選股</a><a href="#technical-section">技術</a><a href="#news-section">情報</a>
   </nav>
+
+  <section class="hud-panel overview" id="overview" aria-labelledby="overview-title">
+    <div class="ov-heading">
+      <h2 id="overview-title">市場全貌 <small>MARKET OVERVIEW</small></h2>
+      <span id="overview-state">正在核對行情…</span>
+    </div>
+    <div id="overview-cards" class="ov-grid"></div>
+    <details class="ov-info">
+      <summary>範圍、成分股與換算依據</summary>
+      <p>台、美分別比較自選清單相對前收的漲跌幅，含 ETF，排除中間報價及過期資料。筆數不足時暫停排名。美股主題僅計入下列自選成分，缺值不計平均。四指數採正常盤，未計入主行情筆數。</p>
+      <p id="overview-note"></p>
+      <p id="overview-basis"></p>
+      <p>每份 ADR 代表 5 股。匯率採<a href="https://www.cbc.gov.tw/tw/lp-645-1-1-60.html" target="_blank" rel="noopener noreferrer">央行公布的美元收盤匯率</a>，台美交易時段不同，價差僅供對照。</p>
+    </details>
+  </section>
 
   <!-- ═══ INDEX CARDS ═══ -->
   <div class="index-row" id="index-cards" tabindex="0" role="region" aria-label="市場指數；手機可左右滑動查看">
@@ -302,7 +318,7 @@
   </div>
 
   <!-- ═══ NEWS ═══ -->
-  <div class="hud-panel" style="animation-delay:.6s">
+  <div class="hud-panel" id="news-section" style="animation-delay:.6s">
     <div class="bracket bracket-tl"></div><div class="bracket bracket-tr"></div>
     <div class="bracket bracket-bl"></div><div class="bracket bracket-br"></div>
     <div class="sec-label" style="margin-bottom:14px">
@@ -319,7 +335,7 @@
   </div>
 
   <footer>
-    <span>WARROOM · INVESTMENT INTELLIGENCE · v3.28.0</span>
+    <span>WARROOM · INVESTMENT INTELLIGENCE · v3.29.0</span>
     <span id="fdate"></span>
     <span class="latency-badge"><span class="dot live"></span> 台股 MIS 即時</span>
     <span class="latency-badge"><span class="dot delay"></span> 夜盤狀態見頁首</span>
@@ -368,15 +384,16 @@
 <script src="js/history-validation.js?v=3.27.0"></script>
 <script src="js/data.js?v=3.27.0"></script>
 <script>console.log("data.js loaded, CONFIG proxies:", CONFIG?.CORS_PROXIES?.length);</script>
-<script src="js/indicators.js?v=3.27.0"></script>
+<script src="js/indicators.js?v=3.29.0"></script>
 <script src="js/news.js?v=3.24.0"></script>
 <script src="js/night-analysis.js?v=3.15.1"></script>
-<script src="js/ui.js?v=3.27.0"></script>
+<script src="js/ui.js?v=3.29.0"></script>
 <script src="js/watchlist-tools.js?v=3.24.0"></script>
-<script src="js/main.js?v=3.27.0"></script>
-<script src="js/us-sessions-ui.js?v=3.28.0"></script>
-<script src="js/interactions.js?v=3.28.0"></script>
-<script src="js/data-audit.js?v=3.27.0"></script>
+<script src="js/overview.js?v=3.29.0"></script>
+<script src="js/main.js?v=3.29.0"></script>
+<script src="js/us-sessions-ui.js?v=3.29.0"></script>
+<script src="js/interactions.js?v=3.29.0"></script>
+<script src="js/data-audit.js?v=3.29.0"></script>
 
 
 </body>

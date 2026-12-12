@@ -95,6 +95,41 @@
   document.documentElement.addEventListener('pointerleave',clearLight);
   window.addEventListener('blur',clearLight);
 
+  const links=[...document.querySelectorAll('.quick-nav a')];
+  const sections=links.map(link=>document.getElementById(link.hash.slice(1)));
+  let queued=false;
+  function locate() {
+    queued=false;
+    const nav=links[0]?.closest('nav');
+    if (!nav?.offsetHeight) return;
+    const threshold=Math.max(82,nav.offsetHeight+28); // Include the 70px anchor offset.
+    let current=0;
+    sections.forEach((section,i)=>{
+      if (section && section.getBoundingClientRect().top<=threshold) current=i;
+    });
+    // On wide screens watchlist and technicals share a row.
+    if (window.innerWidth>1200 && sections[current]?.id==='technical-section'
+      && location.hash!=='#technical-section') current=sections.findIndex(el=>el?.id==='watch-section');
+    links.forEach((link,i)=>{
+      if (i===current) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  function queueLocation() {
+    if (!queued) {queued=true;requestAnimationFrame(locate);}
+  }
+  window.addEventListener('scroll',queueLocation,{passive:true});
+  window.addEventListener('resize',queueLocation);
+  window.addEventListener('hashchange',queueLocation);
+  queueLocation();
+  if ('IntersectionObserver' in window) {
+    const visibility=new IntersectionObserver(entries=>{
+      for (const entry of entries) entry.target.toggleAttribute('data-outside',!entry.isIntersecting);
+      queueLocation();
+    });
+    document.querySelectorAll('.hud-header,.data-disclosures,.hud-panel,.index-row,.ticker-bar')
+      .forEach(node=>visibility.observe(node));
+  }
   const newsFilter = document.getElementById('news-related-only');
   if (newsFilter) newsFilter.addEventListener('change', () => UI.setNewsRelatedOnly(newsFilter.checked));
   const button = document.getElementById('ticker-toggle');

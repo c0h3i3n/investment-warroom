@@ -244,13 +244,13 @@ const UI = (() => {
       <div class="night-headline">
         <div>
           <span class="night-session ${stateClass}">${state}</span>
-          <span class="night-contract">TX ${contract}${data.sessionTradingDay ? ` · 交易日 ${escapeHtml(data.sessionTradingDay)}` : ''} · ${escapeHtml(data.source || 'TAIFEX')}</span>
+          <span class="night-contract">TX ${contract} · ${escapeHtml(data.source || 'TAIFEX')}</span>
         </div>
-        <div class="night-asof">行情時間 ${asOf}</div>
+        <div class="night-asof">行情時間（台北） ${asOf}</div>
       </div>
       ${warning}
-      <div class="night-context">${data.calendarUnverified ? '官方開休市待確認，非已確認交易中訊號' : data.status === 'open' ? '夜盤交易中' : '最近夜盤收盤，非目前即時方向'} · ${escapeHtml(scope)}。${data.status==='closed'&&nextSession ? ' 下次預定夜盤 '+escapeHtml(nextSession)+'。' : ''}</div>
-      <div class="session-timeline">夜盤觀察｜${escapeHtml(data.sessionTradingDay ? '期交所交易日 '+data.sessionTradingDay : '交易日未確認')} · 現貨參考 ${escapeHtml(spotTime)}；下方日線另以完整收盤資料計算，不含夜盤，亦非隔日開盤預測。</div>
+      <div class="night-context">${data.calendarUnverified ? '官方開休市待確認，非已確認交易中訊號' : data.status === 'open' ? '夜盤交易中' : '最近夜盤收盤，非目前即時方向'} · ${escapeHtml(scope)}。</div>
+      <div class="session-timeline"><b>歸屬交易日</b> ${escapeHtml(data.sessionTradingDay||'待確認')}（期交所）${nextSession ? ' · <b>下次預定夜盤</b> '+escapeHtml(nextSession) : ''}<br>現貨參考 ${escapeHtml(spotTime)}；下方日線另以完整收盤資料計算，不含夜盤，亦非隔日開盤預測。</div>
       <details class="night-details" ${detailsOpen ? 'open' : ''}>
       <summary>${data.status === 'open' ? '夜盤行情' : '最近夜盤收盤'} · ${level(data.price)} 點 · ${arrow} ${Math.abs(Number(data.changePct)).toFixed(2)}% <span>展開／收合明細</span></summary>
       <div class="night-layout">

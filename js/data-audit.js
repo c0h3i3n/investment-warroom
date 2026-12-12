@@ -29,11 +29,14 @@ globalThis.DataAudit = (() => {
     function line(text) {const p=document.createElement('p');p.textContent=text;body.appendChild(p);}
     if(!v.checked) {line('尚未取得可驗證的巡檢結果；不代表資料已通過檢查。');return;}
     line(`範圍：預設 ${report.scope.quotes.length} 檔自選股、${report.scope.indexes.length} 項指數、美股三時段與官方行事曆。瀏覽器自行新增的股票未包含在排程巡檢內。`);
+    if (report.checks.some(c=>c.id==='night:tx')) {
+      line('加查範圍 · 台指期夜盤、新聞更新與 0050／2330 的 MA、RSI、MACD、KD 驗算。');
+    }
     line(`巡檢來源 · ${report.provider || 'GitHub Actions'} · 台北時間`);
     line(`通過 ${report.counts.pass} 項 · 未比對 ${report.counts.skip} 項 · 待確認 ${report.counts.pending} 項 · 持續異常 ${report.counts.warning} 項。`);
     if(v.state==='stale') line('這是上次巡檢結果，已超過有效時間；目前狀態尚未確認。');
     if(failed) line('最新巡檢報告暫時無法讀取，保留上次結果及原始時間。');
-    for(const check of report.checks.filter(c=>c.id.startsWith('volume:')&&c.status==='pass')) {
+    for(const check of report.checks.filter(c=>/^(volume|technical|news|night):/.test(c.id)&&c.status==='pass')) {
       line(`通過：${check.message}`);
     }
     const attention=report.checks.filter(c=>c.status!=='pass').sort((a,b)=>states.indexOf(b.status)-states.indexOf(a.status));

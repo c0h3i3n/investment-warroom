@@ -2,6 +2,7 @@
 const UsSessionsUI = (() => {
   const S=UsMarketSessions;
   let snapshot=null,selected='',generation=0,loading=false,failed=false,started=false;
+  let inFlight = null;
   const expandedSessions = new Set();
   const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const fmt=time=>new Intl.DateTimeFormat('zh-TW',{timeZone:'Asia/Taipei',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(time));
@@ -48,7 +49,7 @@ const UsSessionsUI = (() => {
       const expanded = expandedSessions.has(key);
       return `<article class="us-session-card${data.phase===key?' current':''}" data-expanded="${expanded}">
         <div class="us-session-main">
-          <div class="us-session-card-head"><h3><svg aria-hidden="true" class="phase-art ${key}" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">${phaseArt[key]}</svg>${S.names[key]}</h3><span>${labels[slot.state]}</span></div>
+          <div class="us-session-card-head"><h3><svg aria-hidden="true" class="phase-art ${key}" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">${phaseArt[key]}</svg>${S.names[key]}</h3><span>${labels[slot.state]}</span><time class="slot-time">${quote?fmt(quote.asOf):"—"}</time></div>
           <div class="us-session-price">${quote?'$'+quote.price.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}):'--'}</div>
           <div class="us-session-change ${cls}${pct===null?' no-baseline':''}">
             ${quote?change:'—'}${pct===null?'':`<small class="us-session-brief-reference">${key==='post'?'較當日收盤':'較前收'}</small>`}
@@ -79,8 +80,10 @@ const UsSessionsUI = (() => {
   async function refresh() {
     if(!started) return;
     syncSymbols();
+    if(inFlight?.symbol===selected && inFlight.ticket===generation) return;
     const ticket=++generation,symbol=selected;
-    if(!symbol) {loading=false;render();return;}
+    inFlight={symbol,ticket};
+    if(!symbol) {inFlight=null;loading=false;render();return;}
     loading=true;failed=false;render();
     try {
       const response=await fetch(`${CONFIG.MARKET_API.replace(/\/$/,'')}/api/us-sessions?symbol=${encodeURIComponent(symbol)}`,{
@@ -95,6 +98,7 @@ const UsSessionsUI = (() => {
       if(ticket!==generation) return;
       failed=true;
     } finally {
+      if(inFlight?.ticket===ticket) inFlight=null;
       if(ticket===generation) {loading=false;render();}
     }
   }

@@ -2,6 +2,8 @@ import '../../js/market-calendar.js';
 import '../../js/us-market-sessions.js';
 import {OFFICIAL_VOLUME_SOURCE} from '../../worker/src/history-repair.mjs';
 
+import {expandedChecks} from './expanded-checks.mjs';
+
 const S=globalThis.UsMarketSessions, M=60000, DAY=86400000;
 const time=value=>new Date(typeof value==='number'?value:Date.parse(value)).getTime();
 const positive=value=>typeof value==='number'&&Number.isFinite(value)&&value>0;
@@ -39,7 +41,7 @@ export function finalizedVolumeSession(calendar, now) {
 }
 
 // Inspect delivered data independently of the UI's filtering.
-export function inspectData({market,calendar,sessions={},scope,errors={},volumeSession,volumes={}},now=Date.now()) {
+export function inspectData({market,calendar,sessions={},scope,errors={},volumeSession,volumes={},night,news},now=Date.now()) {
   const checks=[];
   const add=(id,status,message,session)=>checks.push(session?{id,status,message,session}:{id,status,message});
   const check=(id,ok,message)=>add(id,ok?'pass':'issue',message);
@@ -158,6 +160,7 @@ export function inspectData({market,calendar,sessions={},scope,errors={},volumeS
         `${prefix}：網站 ${shares.toLocaleString('en-US')} 股／證交所 ${official.toLocaleString('en-US')} 股`,volumeSession);
     }
   }
+  if(scope.expanded) expandedChecks({night,news,scope,volumes},now,add);
   return checks;
 }
 
