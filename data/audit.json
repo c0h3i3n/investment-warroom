@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T09:55:18.971Z",
-  "expiresAt": "2026-12-13T10:40:18.971Z",
-  "status": "pending",
+  "checkedAt": "2026-12-13T17:25:58.283Z",
+  "expiresAt": "2026-12-13T18:10:58.283Z",
+  "status": "ok",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,9 +40,9 @@
     ]
   },
   "counts": {
-    "pass": 188,
+    "pass": 189,
     "skip": 0,
-    "pending": 1,
+    "pending": 0,
     "warning": 0
   },
   "checks": [
@@ -981,9 +981,8 @@
     },
     {
       "id": "news:feeds",
-      "status": "pending",
-      "message": "新聞來源部分失敗、更新逾時或發布資料無效",
-      "occurrences": 1
+      "status": "pass",
+      "message": "新聞來源更新正常，發布時間有效"
     },
     {
       "id": "technical:0050.TW",
