@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-13T02:44:35.632325+00:00",
-  "generatedAt": "2026-12-13T02:44:35.632325+00:00",
+  "timestamp": "2026-12-13T17:25:18.901100+00:00",
+  "generatedAt": "2026-12-13T17:25:18.901100+00:00",
   "calendar": {
     "schemaVersion": 1,
-    "date": "2026-12-13",
-    "attemptedAt": 1797129873606,
+    "date": "2026-12-14",
+    "attemptedAt": 1797182717244,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,17 +121,17 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1797129873606,
+        "checkedAt": 1797182717244,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1797129873606,
+        "checkedAt": 1797182717244,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1797129873606,
+        "checkedAt": 1797182717244,
         "error": null
       }
     },
