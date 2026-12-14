@@ -1,471 +1,471 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T07:41:50.827Z",
-  "checkedAt": 1797234110827,
+  "generatedAt": "2026-12-14T14:31:52.378Z",
+  "checkedAt": 1797258712378,
   "data": [
     {
-      "headline": "BP達成36億美元協議退出北海 結束逾60年英國水域營運",
-      "link": "https://news.cnyes.com/news/id/6692699",
-      "publishedAt": 1797234004000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "歐亞股"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "外匯速報 - 美元/印度盧比(USDINR) 大跌0.33%，報92.0275元",
-      "link": "https://news.cnyes.com/news/id/6692786",
-      "publishedAt": 1797233463000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "外匯盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "「拋售美國」大逆轉 華爾街集體看好美元、小摩喊出多年牛市",
-      "link": "https://news.cnyes.com/news/id/6692534",
-      "publishedAt": 1797233404000,
+      "headline": "用了AI真的賺更多？高盛問了273家避險基金 少有經理人能證明",
+      "link": "https://news.cnyes.com/news/id/6693244",
+      "publishedAt": 1797258002000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "日本企業信心創35年新高 支持日本央行本周升息",
-      "link": "https://news.cnyes.com/news/id/6692698",
-      "publishedAt": 1797232203000,
+      "headline": "鉅亨速報 - Factset 最新調查：Eldorado Gold Corp.(EGO-US)EPS預估下修至2.5元，預估目標價為41.00元",
+      "link": "https://news.cnyes.com/news/id/6693308",
+      "publishedAt": 1797257741000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：百特醫療產品BAX-US的目標價調升至26元，幅度約4%",
+      "link": "https://news.cnyes.com/news/id/6693307",
+      "publishedAt": 1797257737000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：國際紙業(IP-US)EPS預估上修至0.94元，預估目標價為36.00元",
+      "link": "https://news.cnyes.com/news/id/6693306",
+      "publishedAt": 1797257736000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Eldorado Gold Corp.EGO-US的目標價調降至41元，幅度約3.41%",
+      "link": "https://news.cnyes.com/news/id/6693305",
+      "publishedAt": 1797257732000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：MasTec公司MTZ-US的目標價調降至279.5元，幅度約5.41%",
+      "link": "https://news.cnyes.com/news/id/6693304",
+      "publishedAt": 1797257730000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：伯靈頓商店BURL-US的目標價調降至330元，幅度約4.07%",
+      "link": "https://news.cnyes.com/news/id/6693303",
+      "publishedAt": 1797257728000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：SentinelOne公司S-US的目標價調升至34元，幅度約3.03%",
+      "link": "https://news.cnyes.com/news/id/6693302",
+      "publishedAt": 1797257725000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：和碩(4938-TW)EPS預估下修至5.75元，預估目標價為99元",
+      "link": "https://news.cnyes.com/news/id/6693296",
+      "publishedAt": 1797257480000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：長榮(2603-TW)EPS預估上修至48.7元，預估目標價為280元",
+      "link": "https://news.cnyes.com/news/id/6693295",
+      "publishedAt": 1797257477000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "俄羅斯宣布：將在聖誕節、新年期間實施三次停火",
+      "link": "https://news.cnyes.com/news/id/6693262",
+      "publishedAt": 1797257197000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "台股收復3萬7關 外資終結連六賣回補249億、三大法人買超219.96億元",
-      "link": "https://news.cnyes.com/news/id/6692750",
-      "publishedAt": 1797231693000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "假的！護盤台積電慘賠104億？臺銀火速澄清：揭分點籌碼真實來源",
-      "link": "https://news.cnyes.com/news/id/6666698",
-      "publishedAt": 1797231348000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "梁文鋒有望成中國首個「兆元富翁」？DeepSeek衝刺2500億美元IPO 目標估值1.67兆人民幣超阿里",
-      "link": "https://news.cnyes.com/news/id/6692692",
-      "publishedAt": 1797231004000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "歐亞股"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "澳洲遭大規模網路攻擊 總理忙會見AI巨頭尋求解方",
-      "link": "https://news.cnyes.com/news/id/6692694",
-      "publishedAt": 1797230410000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "電價審議會16日登場 711億元撥補到位 民生工業電價料雙凍漲",
-      "link": "https://news.cnyes.com/news/id/6691048",
-      "publishedAt": 1797230359000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "〈台股盤後〉台積電漲近2%撐盤 漲213點收37028點",
-      "link": "https://news.cnyes.com/news/id/6692730",
-      "publishedAt": 1797229511000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤勢"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "外資上週減碼台股1298億元 今年累計賣超近3.6兆",
-      "link": "https://www.cna.com.tw/news/afe/202612140126.aspx",
-      "publishedAt": 1797229277000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "外匯速報 - 美元/泰銖(USDTHB) 大漲0.5%，報34.08元",
-      "link": "https://news.cnyes.com/news/id/6692725",
-      "publishedAt": 1797228622000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "外匯盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "12月台股期指漲544點",
-      "link": "https://www.cna.com.tw/news/afe/202612140122.aspx",
-      "publishedAt": 1797228128000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "12月電子期漲 金融期跌",
-      "link": "https://www.cna.com.tw/news/afe/202612140121.aspx",
-      "publishedAt": 1797228066000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "台股漲213.78點",
-      "link": "https://www.cna.com.tw/news/afe/202612140119.aspx",
-      "publishedAt": 1797227461000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "用戶成長難換穩定訂閱收入！哈佛研究：AI產業陷「亞馬遜式」獲利困局",
-      "link": "https://news.cnyes.com/news/id/6692568",
-      "publishedAt": 1797227405000,
+      "headline": "輝達中國生意再挨刀！新華三採購擔保砍半 分析師：美禁令影響不可逆",
+      "link": "https://news.cnyes.com/news/id/6693226",
+      "publishedAt": 1797256529000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "台股反攻收斂 收漲逾200點站回37000點",
-      "link": "https://www.cna.com.tw/news/afe/202612140118.aspx",
-      "publishedAt": 1797227279000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "習近平展開G20外交行程：先見歐洲重要領袖 隨後將與川普會面",
-      "link": "https://news.cnyes.com/news/id/6692673",
-      "publishedAt": 1797226802000,
+      "headline": "印度要買更多糖？免稅進口鬆綁 國際原糖期貨盤中急漲4.8%",
+      "link": "https://news.cnyes.com/news/id/6693212",
+      "publishedAt": 1797255604000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "輝達海外GPU改「只租不賣」 下財年營收恐少246億美元 還得自己扛折舊",
-      "link": "https://news.cnyes.com/news/id/6692672",
-      "publishedAt": 1797226251000,
+      "headline": "大亞：台灣不缺電 持續布局綠電儲能市場",
+      "link": "https://www.cna.com.tw/news/afe/202612140273.aspx",
+      "publishedAt": 1797255399000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "9大投行看旺美股 標普500指數2027年底有望大漲20%",
+      "link": "https://www.cna.com.tw/news/afe/202612140271.aspx",
+      "publishedAt": 1797253770000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "宏碁資訊：為客戶維運售票系統平台遭攻擊 已完成漏洞修補",
+      "link": "https://www.cna.com.tw/news/afe/202612140270.aspx",
+      "publishedAt": 1797253528000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "黃仁勳風波也擋不住！小摩：散戶大跌不接了 唯獨輝達照買",
+      "link": "https://news.cnyes.com/news/id/6693173",
+      "publishedAt": 1797253417000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "〈焦點股〉光通訊一片全倒慘綠 華星光、統新亮燈跌停板",
-      "link": "https://news.cnyes.com/news/id/6692683",
-      "publishedAt": 1797226243000,
+      "headline": "公股4金2銀前11月賺1518億創高 兆豐稱雙冠王 華南彰銀躍3百億及2百億俱樂部",
+      "link": "https://news.cnyes.com/news/id/6693224",
+      "publishedAt": 1797253414000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "12年燒掉近40億美元、交車不到20輛！法拉第未來放棄造車轉戰機器人",
-      "link": "https://news.cnyes.com/news/id/6692562",
-      "publishedAt": 1797226209000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "連買25周！中國黃金儲備直逼全球第三 分析師曝真正野心",
-      "link": "https://news.cnyes.com/news/id/6692574",
-      "publishedAt": 1797225262000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "大陸政經"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 能率亞洲(7777)股價拉至漲停，漲停價27.05元，成交2,482張",
-      "link": "https://news.cnyes.com/news/id/6692674",
-      "publishedAt": 1797224874000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "張忠謀談台灣供電疑慮 吳誠文：科學園區無廠商反映缺電",
-      "link": "https://www.cna.com.tw/news/afe/202612140097.aspx",
-      "publishedAt": 1797224772000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 生技醫療類股表現疲軟，跌幅2.33%，總成交額56.08億",
-      "link": "https://news.cnyes.com/news/id/6692671",
-      "publishedAt": 1797224658000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 德宏(5475)股價殺至跌停，跌停價148.5元，成交10,670張",
-      "link": "https://news.cnyes.com/news/id/6692662",
-      "publishedAt": 1797223865000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "〈焦點股〉美國低軌衛星鬆綁利多 萊德光電-KY一度亮燈漲停板",
-      "link": "https://news.cnyes.com/news/id/6692658",
-      "publishedAt": 1797223647000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "回測報酬狂飆777% 櫃買上櫃電子供應鏈動能指數今重磅登場",
-      "link": "https://news.cnyes.com/news/id/6692599",
-      "publishedAt": 1797223527000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 統新(6426)股價殺至跌停，跌停價220.0元，成交1,360張",
-      "link": "https://news.cnyes.com/news/id/6692660",
-      "publishedAt": 1797223513000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 微端(3285)股價殺至跌停，跌停價59.0元，成交6,954張",
-      "link": "https://news.cnyes.com/news/id/6692657",
-      "publishedAt": 1797223213000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 精材(3374)股價殺至跌停，跌停價264.0元，成交11,823張",
-      "link": "https://news.cnyes.com/news/id/6692655",
-      "publishedAt": 1797223088000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "iRent與URiDE跨平台合作 推共享租車新模式",
-      "link": "https://www.cna.com.tw/news/afe/202612140087.aspx",
-      "publishedAt": 1797223071000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 欣大健康(4198)股價拉至漲停，漲停價65.5元，成交399張",
-      "link": "https://news.cnyes.com/news/id/6692654",
-      "publishedAt": 1797223011000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 詮欣(6205)股價拉至漲停，漲停價53.1元，成交319張",
-      "link": "https://news.cnyes.com/news/id/6692653",
-      "publishedAt": 1797222997000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 正達(3149)股價拉至漲停，漲停價58.8元，成交4,615張",
-      "link": "https://news.cnyes.com/news/id/6692652",
-      "publishedAt": 1797222893000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "盤中速報 - 玻璃陶瓷類股表現疲軟，跌幅2.07%，總成交額95.26億",
-      "link": "https://news.cnyes.com/news/id/6692651",
-      "publishedAt": 1797222859000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797234110827
-    },
-    {
-      "headline": "AI基建熱潮「投機真相」浮出水面 德州70%資料中心還沒找到客戶",
-      "link": "https://news.cnyes.com/news/id/6692569",
-      "publishedAt": 1797222269000,
+      "headline": "黃仁勳之後換他！中國為何仍用得到輝達晶片？盧特尼克將面對國會五大追問",
+      "link": "https://news.cnyes.com/news/id/6693129",
+      "publishedAt": 1797253202000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "盤中速報 - 南亞(1303)股價殺至跌停，跌停價200.5元，成交70,027張",
-      "link": "https://news.cnyes.com/news/id/6692642",
-      "publishedAt": 1797222156000,
+      "headline": "2越南航空公司與美企簽260億美元訂單 為貿易協議打頭陣",
+      "link": "https://www.cna.com.tw/news/aopl/202612140268.aspx",
+      "publishedAt": 1797252983000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "威力彩第115100期開獎",
+      "link": "https://www.cna.com.tw/news/ahel/202612140267.aspx",
+      "publishedAt": 1797252741000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "今彩539第115301期開獎",
+      "link": "https://www.cna.com.tw/news/ahel/202612140266.aspx",
+      "publishedAt": 1797252259000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "韓國央行睽違13年重啟購金 首次買入350公斤國產實物黃金",
+      "link": "https://news.cnyes.com/news/id/6693220",
+      "publishedAt": 1797252169000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台股盤中"
+        "國際政經"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "閎康攜手是德科技深化矽光子合作 強化高頻光電元件分析驗證",
-      "link": "https://news.cnyes.com/news/id/6692611",
-      "publishedAt": 1797221781000,
+      "headline": "海斯稱「黃仁勳銀行玩完了」 比特幣將迎陣痛期 預測聯準會將轉向救市",
+      "link": "https://news.cnyes.com/news/id/6693050",
+      "publishedAt": 1797252006000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "幣圈"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "掩護性買權ETF再+1 統一投信總座：AI熱度降溫非消失 00428A雙引擎搶收益",
+      "link": "https://news.cnyes.com/news/id/6693138",
+      "publishedAt": 1797251882000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
     },
     {
-      "headline": "美光桃園工會結束絕食行動 12/18勞資調解會議",
-      "link": "https://www.cna.com.tw/news/afe/202612140081.aspx",
-      "publishedAt": 1797221678000,
+      "headline": "統一超無人店轉型調整據點 6店布局校園",
+      "link": "https://www.cna.com.tw/news/afe/202612140264.aspx",
+      "publishedAt": 1797251775000,
       "source": "中央通訊社",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797234110827
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "卜蜂看明年營運優於今年 雞價難回低檔",
+      "link": "https://www.cna.com.tw/news/afe/202612140262.aspx",
+      "publishedAt": 1797250870000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "美股還能再漲兩成？Oppenheimer看標普500指數2027年底衝8550點",
+      "link": "https://news.cnyes.com/news/id/6693080",
+      "publishedAt": 1797250804000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Anthropic, PBC Class A(ANT-US)EPS預估下修至0.48元，預估目標價為150.00元",
+      "link": "https://news.cnyes.com/news/id/6693209",
+      "publishedAt": 1797250544000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Take-Two互動軟體(TTWO-US)EPS預估上修至7.69元，預估目標價為296.00元",
+      "link": "https://news.cnyes.com/news/id/6693208",
+      "publishedAt": 1797250542000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Aegon Ltd. - New York Shares(AEG-US)EPS預估上修至1.28元，預估目標價為9.36元",
+      "link": "https://news.cnyes.com/news/id/6693207",
+      "publishedAt": 1797250539000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：新東方(EDU-US)EPS預估下修至4.1元，預估目標價為68.83元",
+      "link": "https://news.cnyes.com/news/id/6693206",
+      "publishedAt": 1797250537000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Glaukos公司(GKOS-US)EPS預估上修至0.68元，預估目標價為280.00元",
+      "link": "https://news.cnyes.com/news/id/6693205",
+      "publishedAt": 1797250534000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Reddit公司RDDT-US的目標價調降至125元，幅度約7.41%",
+      "link": "https://news.cnyes.com/news/id/6693204",
+      "publishedAt": 1797250533000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Summit Therapeutics IncSMMT-US的目標價調降至33元，幅度約5.71%",
+      "link": "https://news.cnyes.com/news/id/6693202",
+      "publishedAt": 1797250531000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Madrigal Pharmaceuticals Inc(MDGL-US)EPS預估下修至-1.97元，預估目標價為666.50元",
+      "link": "https://news.cnyes.com/news/id/6693203",
+      "publishedAt": 1797250531000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：雅保ALB-US的目標價調降至117元，幅度約4.1%",
+      "link": "https://news.cnyes.com/news/id/6693201",
+      "publishedAt": 1797250530000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Banco de Chile - ADR(BCH-US)EPS預估下修至2.52元，預估目標價為40.71元",
+      "link": "https://news.cnyes.com/news/id/6693200",
+      "publishedAt": 1797250529000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Uber Technologies IncUBER-US的目標價調降至95元，幅度約3.06%",
+      "link": "https://news.cnyes.com/news/id/6693199",
+      "publishedAt": 1797250528000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：Glaukos公司GKOS-US的目標價調升至280元，幅度約3.7%",
+      "link": "https://news.cnyes.com/news/id/6693198",
+      "publishedAt": 1797250525000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797258712378
     }
   ],
   "failedSources": [],
