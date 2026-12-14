@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-14T09:58:18.022Z",
-  "expiresAt": "2026-12-14T10:43:18.022Z",
-  "status": "pending",
+  "checkedAt": "2026-12-14T10:31:30.782Z",
+  "expiresAt": "2026-12-14T11:16:30.782Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 102,
     "skip": 17,
-    "pending": 2,
-    "warning": 0
+    "pending": 0,
+    "warning": 2
   },
   "checks": [
     {
@@ -553,9 +553,9 @@
     },
     {
       "id": "sessions:ANET:pre",
-      "status": "pending",
+      "status": "warning",
       "message": "ANET 盤前報價類型、時間與時段邊界",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "sessions:ANET:compare",
@@ -630,10 +630,10 @@
     },
     {
       "id": "volume:2330.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "2026-12-14 2330 全市場成交股數：網站 28,001,867 股／證交所 29,130,867 股",
       "session": "2026-12-14",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "night:tx",
