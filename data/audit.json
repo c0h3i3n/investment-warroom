@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T11:49:17.426Z",
-  "expiresAt": "2026-12-16T12:34:17.426Z",
-  "status": "pending",
+  "checkedAt": "2026-12-16T12:17:00.723Z",
+  "expiresAt": "2026-12-16T13:02:00.723Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 99,
+    "pass": 101,
     "skip": 17,
-    "pending": 5,
-    "warning": 0
+    "pending": 0,
+    "warning": 3
   },
   "checks": [
     {
@@ -58,9 +58,9 @@
     },
     {
       "id": "calendar:futures",
-      "status": "pending",
+      "status": "warning",
       "message": "期交所公告查核結果與時間",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "market:response",
@@ -524,9 +524,8 @@
     },
     {
       "id": "sessions:META:pre",
-      "status": "pending",
-      "message": "META 盤前報價類型、時間與時段邊界",
-      "occurrences": 1
+      "status": "pass",
+      "message": "META 盤前報價類型、時間與時段邊界"
     },
     {
       "id": "sessions:META:compare",
@@ -555,9 +554,8 @@
     },
     {
       "id": "sessions:ANET:pre",
-      "status": "pending",
-      "message": "ANET 盤前報價類型、時間與時段邊界",
-      "occurrences": 1
+      "status": "pass",
+      "message": "ANET 盤前報價類型、時間與時段邊界"
     },
     {
       "id": "sessions:ANET:compare",
@@ -632,17 +630,17 @@
     },
     {
       "id": "volume:2330.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "2026-12-16 2330 全市場成交股數：網站 39,638,712 股／證交所 41,136,712 股",
       "session": "2026-12-16",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-17",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
