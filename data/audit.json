@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T22:15:09.039Z",
-  "expiresAt": "2026-12-16T23:00:09.039Z",
+  "checkedAt": "2026-12-16T22:40:27.869Z",
+  "expiresAt": "2026-12-16T23:25:27.869Z",
   "status": "warning",
   "scope": {
     "quotes": [
@@ -60,7 +60,7 @@
       "id": "calendar:futures",
       "status": "warning",
       "message": "期交所公告查核結果與時間",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "id": "market:response",
@@ -350,7 +350,7 @@
     {
       "id": "quote:^IXIC:time",
       "status": "pass",
-      "message": "^IXIC 來源時間 2026-12-16T22:10:44.000Z／交易日檢查"
+      "message": "^IXIC 來源時間 2026-12-16T22:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^IXIC:change",
@@ -360,7 +360,7 @@
     {
       "id": "quote:^SOX:time",
       "status": "pass",
-      "message": "^SOX 來源時間 2026-12-16T22:10:44.000Z／交易日檢查"
+      "message": "^SOX 來源時間 2026-12-16T22:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^SOX:change",
