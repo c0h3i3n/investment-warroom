@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-16",
-  "attemptedAt": 1797382882856,
+  "attemptedAt": 1797415538983,
   "annual": {
     "year": 2026,
     "closed": [
@@ -118,18 +118,18 @@
   "checks": {
     "annual": {
       "ok": true,
-      "checkedAt": 1797382882856,
+      "checkedAt": 1797415538983,
       "error": null
     },
     "notices": {
       "ok": true,
-      "checkedAt": 1797382882856,
+      "checkedAt": 1797415538983,
       "error": null
     },
     "futures": {
-      "ok": true,
+      "ok": false,
       "checkedAt": 1797382882856,
-      "error": null
+      "error": "The operation was aborted due to timeout"
     }
   },
   "preload": {
