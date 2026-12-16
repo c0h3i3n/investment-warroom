@@ -1,8 +1,124 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T11:48:57.734Z",
-  "checkedAt": 1797421737734,
+  "generatedAt": "2026-12-16T12:15:58.051Z",
+  "checkedAt": 1797423358051,
   "data": [
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：技嘉(2376-TW)EPS預估上修至41.06元，預估目標價為400元",
+      "link": "https://news.cnyes.com/news/id/6695156",
+      "publishedAt": 1797423041000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)EPS預估下修至11.7元，預估目標價為675元",
+      "link": "https://news.cnyes.com/news/id/6695155",
+      "publishedAt": 1797423039000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：穩懋(3105-TW)目標價調降至675元，幅度約3.57%",
+      "link": "https://news.cnyes.com/news/id/6695154",
+      "publishedAt": 1797423022000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股預估"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "中信金斥310億元娶安泰銀 每股20.6元轉換溢價近2成、隆力約8.4元退場",
+      "link": "https://news.cnyes.com/news/id/6695148",
+      "publishedAt": 1797423020000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "美選後產業版圖大洗牌！台經院張建一：加密貨幣與AI監管趨嚴 綠能「重返榮耀」",
+      "link": "https://news.cnyes.com/news/id/6695149",
+      "publishedAt": 1797422566000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "央行會議明登場 三三會林伯豐：傳產大環境仍艱辛、籲不應升息",
+      "link": "https://news.cnyes.com/news/id/6695150",
+      "publishedAt": 1797422381000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "115年下半年電價不調整 經部支持民生電價凍漲至117年1月",
+      "link": "https://www.cna.com.tw/news/afe/202612160338.aspx",
+      "publishedAt": 1797422355000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "川普周五海湖莊園會李在明！聚焦南韓核潛艦與1500億美元造船投資",
+      "link": "https://news.cnyes.com/news/id/6695144",
+      "publishedAt": 1797421951000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "是時候擔心中國經濟衰退？美銀睽違近11年重納「尾部風險」調查選項",
+      "link": "https://news.cnyes.com/news/id/6695069",
+      "publishedAt": 1797421805000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "中信金宣布310億併購安泰銀 明年3/12召開股東會通過",
+      "link": "https://www.cna.com.tw/news/afe/202612160335.aspx",
+      "publishedAt": 1797421208000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
     {
       "headline": "印尼央行連兩月升息至6.25% 力阻印尼盾貶勢",
       "link": "https://news.cnyes.com/news/id/6695134",
@@ -13,7 +129,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "財經名嘴：金髮女孩就是不再相信輝達了",
@@ -25,7 +141,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "台股大V轉外資竟買超不到1億元 外資連2賣台積電、倒貨3檔金融股",
@@ -37,7 +153,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "和運租車整合移動服務 斥資逾3.6億元買下和雲全數股權",
@@ -49,7 +165,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "盤中速報 - CFX大漲9.66%，報0.0311美元",
@@ -64,6 +180,16 @@
       "fetchedAt": 1797421737734
     },
     {
+      "headline": "台日簽署3項合作備忘錄 深化產業合作及通關便捷化",
+      "link": "https://www.cna.com.tw/news/afe/202612160331.aspx",
+      "publishedAt": 1797420720000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
+    {
       "headline": "亞馬遜下單還拿認股權！意法半導體接數十億美元訂單 潛在持股達4.3%",
       "link": "https://news.cnyes.com/news/id/6695139",
       "publishedAt": 1797420704000,
@@ -73,7 +199,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "不搶主流減重市場 阿斯特捷利康砸百億美元收購Rhythm 切入罕見肥胖用藥",
@@ -85,7 +211,27 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "前11月僑外來台投資年增逾9成 美光增資成主要動能",
+      "link": "https://www.cna.com.tw/news/afe/202612160330.aspx",
+      "publishedAt": 1797420357000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "第35屆台灣精品獎 AI應用、永續創新與跨域整合成3大趨勢",
+      "link": "https://www.cna.com.tw/news/afe/202612160328.aspx",
+      "publishedAt": 1797420173000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "環球購物重磅找來日本atré合作！車站升級範圍涵蓋台鐵、機捷這些據點",
@@ -97,7 +243,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "搶攻AI記憶體商機！兆豐銀主辦宇瞻50億元聯貸 超額認購1.43倍",
@@ -109,7 +255,27 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "高端取得諾羅疫苗區域授權 明年拚二期臨床",
+      "link": "https://www.cna.com.tw/news/afe/202612160324.aspx",
+      "publishedAt": 1797419505000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "愛立信：5G SA加速 差異化連接服務年增63%",
+      "link": "https://www.cna.com.tw/news/afe/202612160320.aspx",
+      "publishedAt": 1797419316000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "英國11月CPI持平於3.6% 市場仍預計英國央行升息",
@@ -121,7 +287,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "AI追價意願歸零！摩根：43%全球經理人變心 轉向銀行保險類股",
@@ -133,7 +299,37 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "立院初審中小企業發展條例 研發投資抵減等關鍵條文保留協商",
+      "link": "https://www.cna.com.tw/news/afe/202612160319.aspx",
+      "publishedAt": 1797418714000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "00919成分股調整8進8出 文曄、技嘉等新入列",
+      "link": "https://www.cna.com.tw/news/afe/202612160315.aspx",
+      "publishedAt": 1797418585000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "金管會與數發部示警勿信來路不明APP 避免手機遭遠端盜轉",
+      "link": "https://www.cna.com.tw/news/afe/202612160314.aspx",
+      "publishedAt": 1797418463000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "中鴻明年元月內銷開平盤 降低下游採購成本波動風險",
@@ -145,7 +341,17 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "高齡浪潮席捲台灣 114年高齡給付1.37兆續創高",
+      "link": "https://www.cna.com.tw/news/afe/202612160311.aspx",
+      "publishedAt": 1797417857000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "外匯速報 - 歐元/美元(EURUSD) 大跌0.48%，報1.071元",
@@ -169,7 +375,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "大摩也按讚！大幅上修台灣2027年GDP衝8.7% 看好AI引擎「馬力全開」",
@@ -181,7 +387,27 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "市場關注各國升息可能性 亞股賣壓沉重多收低",
+      "link": "https://www.cna.com.tw/news/afe/202612160310.aspx",
+      "publishedAt": 1797417255000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "蘋果Mac mini休士頓最終組裝出貨 鴻海廠區扮要角",
+      "link": "https://www.cna.com.tw/news/afe/202612160309.aspx",
+      "publishedAt": 1797417132000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "凱基銀深化私銀業務 攜開發資本推首檔未具證基金布局全球私募",
@@ -193,7 +419,17 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
+    },
+    {
+      "headline": "大摩估台灣2027年GDP成長8.7% 留意AI投資放緩",
+      "link": "https://www.cna.com.tw/news/afe/202612160308.aspx",
+      "publishedAt": 1797417010000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "歐元區12月PMI降至半年新低 但商業信心普遍回升",
@@ -205,7 +441,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     },
     {
       "headline": "秀泰影城預計明年1月上旬登錄興櫃 北高新據點加入明年營運成長",
@@ -217,271 +453,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "展新投顧估聯準會2027下半年重啟降息 股債迎布局契機",
-      "link": "https://news.cnyes.com/news/id/6695126",
-      "publishedAt": 1797416707000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "華城明年AIDC營收比重逾2成 訂單能見度看至2030年",
-      "link": "https://news.cnyes.com/news/id/6684685",
-      "publishedAt": 1797415437000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "00919換股8進8出！新增IC通路雙雄、威剛、技嘉 剔除瑞昱、中信金",
-      "link": "https://news.cnyes.com/news/id/6695122",
-      "publishedAt": 1797415154000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "ETF"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤中速報 - Memecoin大跌21.9%，報0美元",
-      "link": "https://news.cnyes.com/news/id/6695121",
-      "publishedAt": 1797414618000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "核三研議公投通過 三三會提三建言籲核二、三廠應儘快落地重啟",
-      "link": "https://news.cnyes.com/news/id/6695118",
-      "publishedAt": 1797414379000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "AI行情瓦解！全球股市再跌不到1%就吐光今年漲幅 台日韓中港全陷熊市",
-      "link": "https://news.cnyes.com/news/id/6694796",
-      "publishedAt": 1797413405000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "台鋼3.0啟動 集結五虎攻光通訊生態系 友訊扮出海口明年Q4啟動出貨",
-      "link": "https://news.cnyes.com/news/id/6692969",
-      "publishedAt": 1797413314000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "〈中華信評展望〉銀行業2027放款估增6%至8% 壽險緊盯外匯風險與市場波動",
-      "link": "https://news.cnyes.com/news/id/6695109",
-      "publishedAt": 1797413249000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "普發1萬年前領得到？財長喊話1月5日是關鍵 力拚春節前入帳",
-      "link": "https://news.cnyes.com/news/id/6695094",
-      "publishedAt": 1797413128000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台灣政經"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過19.01億美元，BETA(BETA)24小時漲幅達64%",
-      "link": "https://news.cnyes.com/news/id/6695113",
-      "publishedAt": 1797412518000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "鼎基明年成長樂觀獲利衝新高 切入先進製程、低軌衛星應用",
-      "link": "https://news.cnyes.com/news/id/6695108",
-      "publishedAt": 1797412421000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "外匯速報 - 美元/韓元(USDKRW) 大漲1.19%，報1355.66元",
-      "link": "https://news.cnyes.com/news/id/6695110",
-      "publishedAt": 1797412222000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "外匯盤中"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "ING：美元短期強勢難擋 聯準會鷹派立場增添升息風險",
-      "link": "https://news.cnyes.com/news/id/6695059",
-      "publishedAt": 1797412206000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "外匯"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "〈中華信評展望〉AI為2027關鍵變數 預估台灣央行利率持平、GDP成長4.3%",
-      "link": "https://news.cnyes.com/news/id/6695095",
-      "publishedAt": 1797412182000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 長華*(8070)次交易(17)日除息0.8元，參考價41.75元",
-      "link": "https://news.cnyes.com/news/id/6695107",
-      "publishedAt": 1797411930000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 遠見(3040)次交易(17)日除息3.5元，參考價19.4元",
-      "link": "https://news.cnyes.com/news/id/6695106",
-      "publishedAt": 1797411930000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 京城樂富R1(01010T)次交易(17)日除息0.09元，參考價10.0元",
-      "link": "https://news.cnyes.com/news/id/6695105",
-      "publishedAt": 1797411929000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 復華台灣科技優息(00929)次交易(17)日除息0.38元，參考價22.04元",
-      "link": "https://news.cnyes.com/news/id/6695104",
-      "publishedAt": 1797411928000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 復華富時不動產(00712)次交易(17)日除息0.2元，參考價6.51元",
-      "link": "https://news.cnyes.com/news/id/6695103",
-      "publishedAt": 1797411928000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 復華彭博新興債(00711B)次交易(17)日除息0.2元，參考價15.32元",
-      "link": "https://news.cnyes.com/news/id/6695102",
-      "publishedAt": 1797411927000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 復華彭博非投等債(00710B)次交易(17)日除息0.39元，參考價18.57元",
-      "link": "https://news.cnyes.com/news/id/6695101",
-      "publishedAt": 1797411926000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
-    },
-    {
-      "headline": "盤後速報 - 八方雲集(2753)下週(12月23日)除息4.95元，預估參考價166.05元",
-      "link": "https://news.cnyes.com/news/id/6695100",
-      "publishedAt": 1797411925000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤後"
-      ],
-      "fetchedAt": 1797421737734
+      "fetchedAt": 1797423358051
     }
   ],
   "failedSources": [],
