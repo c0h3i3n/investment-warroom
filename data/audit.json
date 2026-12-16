@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T21:39:36.086Z",
-  "expiresAt": "2026-12-16T22:24:36.086Z",
-  "status": "pending",
+  "checkedAt": "2026-12-16T22:15:09.039Z",
+  "expiresAt": "2026-12-16T23:00:09.039Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 188,
     "skip": 0,
-    "pending": 1,
-    "warning": 0
+    "pending": 0,
+    "warning": 1
   },
   "checks": [
     {
@@ -58,9 +58,9 @@
     },
     {
       "id": "calendar:futures",
-      "status": "pending",
+      "status": "warning",
       "message": "期交所公告查核結果與時間",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "market:response",
@@ -340,7 +340,7 @@
     {
       "id": "quote:^GSPC:time",
       "status": "pass",
-      "message": "^GSPC 來源時間 2026-12-16T21:20:01.000Z／交易日檢查"
+      "message": "^GSPC 來源時間 2026-12-16T21:36:38.000Z／交易日檢查"
     },
     {
       "id": "quote:^GSPC:change",
@@ -350,7 +350,7 @@
     {
       "id": "quote:^IXIC:time",
       "status": "pass",
-      "message": "^IXIC 來源時間 2026-12-16T21:35:41.000Z／交易日檢查"
+      "message": "^IXIC 來源時間 2026-12-16T22:10:44.000Z／交易日檢查"
     },
     {
       "id": "quote:^IXIC:change",
@@ -360,7 +360,7 @@
     {
       "id": "quote:^SOX:time",
       "status": "pass",
-      "message": "^SOX 來源時間 2026-12-16T21:35:43.000Z／交易日檢查"
+      "message": "^SOX 來源時間 2026-12-16T22:10:44.000Z／交易日檢查"
     },
     {
       "id": "quote:^SOX:change",
