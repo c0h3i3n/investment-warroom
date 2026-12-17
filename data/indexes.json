@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-16T21:38:52.195132+00:00",
-  "generatedAt": "2026-12-16T21:38:52.195132+00:00",
+  "timestamp": "2026-12-17T02:14:31.445311+00:00",
+  "generatedAt": "2026-12-17T02:14:31.445311+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-17",
-    "attemptedAt": 1797457129521,
+    "attemptedAt": 1797473669189,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,18 +121,18 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1797457129521,
+        "checkedAt": 1797473669189,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1797457129521,
+        "checkedAt": 1797473669189,
         "error": null
       },
       "futures": {
-        "ok": false,
-        "checkedAt": 1797457129521,
-        "error": "Announcement requires manual review"
+        "ok": true,
+        "checkedAt": 1797473669189,
+        "error": null
       }
     },
     "preload": {
@@ -150,12 +150,12 @@
       "name": "加權指數 TAIEX",
       "region": "TW",
       "currency": "NT$",
-      "price": 36866.52,
-      "change": 764.46,
-      "changePct": 2.12,
-      "asOf": "2026-12-16T05:33:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "id": "otc",
@@ -163,12 +163,12 @@
       "name": "OTC 櫃買指數",
       "region": "TW",
       "currency": "NT$",
-      "price": 290.92,
-      "change": 10.15,
-      "changePct": 3.62,
-      "asOf": "2026-12-16T05:33:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "id": "spx",
@@ -192,7 +192,7 @@
       "price": 23448.498,
       "change": 342.07,
       "changePct": 1.48,
-      "asOf": "2026-12-16T21:38:52+00:00",
+      "asOf": "2026-12-16T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -205,7 +205,7 @@
       "price": 9369.93,
       "change": 529.74,
       "changePct": 5.99,
-      "asOf": "2026-12-16T21:38:48+00:00",
+      "asOf": "2026-12-16T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }

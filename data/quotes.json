@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-16T21:38:52.195132+00:00",
-  "generatedAt": "2026-12-16T21:38:52.195132+00:00",
+  "timestamp": "2026-12-17T02:14:31.445311+00:00",
+  "generatedAt": "2026-12-17T02:14:31.445311+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-17",
-    "attemptedAt": 1797457129521,
+    "attemptedAt": 1797473669189,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,18 +121,18 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1797457129521,
+        "checkedAt": 1797473669189,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1797457129521,
+        "checkedAt": 1797473669189,
         "error": null
       },
       "futures": {
-        "ok": false,
-        "checkedAt": 1797457129521,
-        "error": "Announcement requires manual review"
+        "ok": true,
+        "checkedAt": 1797473669189,
+        "error": null
       }
     },
     "preload": {
@@ -147,82 +147,82 @@
     {
       "symbol": "0050.TW",
       "name": "",
-      "price": 86.5,
-      "change": 1.5,
-      "changePct": 1.76,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "2330.TW",
       "name": "",
-      "price": 2020.0,
-      "change": 20.0,
-      "changePct": 1.0,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "00679B.TW",
       "name": "",
-      "price": 26.93,
-      "change": 0.02,
-      "changePct": 0.07,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "00878.TW",
       "name": "",
-      "price": 27.23,
-      "change": 0.44,
-      "changePct": 1.64,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "00929.TW",
       "name": "",
-      "price": 22.42,
-      "change": 0.74,
-      "changePct": 3.41,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "00933B.TW",
       "name": "",
-      "price": 15.8,
-      "change": 0.0,
-      "changePct": 0.0,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "00937B.TW",
       "name": "",
-      "price": 14.35,
-      "change": -0.03,
-      "changePct": -0.21,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "009800.TW",
       "name": "",
-      "price": 12.01,
-      "change": -0.03,
-      "changePct": -0.25,
-      "asOf": "2026-12-16T06:30:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "symbol": "SPCX",
