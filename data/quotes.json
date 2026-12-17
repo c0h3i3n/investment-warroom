@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-17T06:08:27.218227+00:00",
-  "generatedAt": "2026-12-17T06:08:27.218227+00:00",
+  "timestamp": "2026-12-17T09:37:19.106516+00:00",
+  "generatedAt": "2026-12-17T09:37:19.106516+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-17",
-    "attemptedAt": 1797487703315,
+    "attemptedAt": 1797500237398,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,18 +121,18 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1797487703315,
+        "checkedAt": 1797500237398,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1797487703315,
+        "checkedAt": 1797500237398,
         "error": null
       },
       "futures": {
-        "ok": false,
-        "checkedAt": 1797476588684,
-        "error": "The operation was aborted due to timeout"
+        "ok": true,
+        "checkedAt": 1797500237398,
+        "error": null
       }
     },
     "preload": {
@@ -150,7 +150,7 @@
       "price": 89.95,
       "change": 3.45,
       "changePct": 3.99,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -160,7 +160,7 @@
       "price": 2090.0,
       "change": 70.0,
       "changePct": 3.47,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -170,7 +170,7 @@
       "price": 26.56,
       "change": -0.37,
       "changePct": -1.37,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -180,7 +180,7 @@
       "price": 27.73,
       "change": 0.5,
       "changePct": 1.84,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -190,7 +190,7 @@
       "price": 22.56,
       "change": 0.52,
       "changePct": 2.36,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -200,7 +200,7 @@
       "price": 15.69,
       "change": -0.11,
       "changePct": -0.7,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -210,7 +210,7 @@
       "price": 14.22,
       "change": -0.13,
       "changePct": -0.91,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
@@ -220,7 +220,7 @@
       "price": 12.2,
       "change": 0.19,
       "changePct": 1.58,
-      "asOf": "2026-12-17T05:30:00+00:00",
+      "asOf": "2026-12-17T06:30:00+00:00",
       "source": "TWSE MIS",
       "priceType": "trade"
     },
