@@ -1,8 +1,234 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:27:32.785Z",
-  "checkedAt": 1797524852785,
+  "generatedAt": "2026-12-17T21:07:20.565Z",
+  "checkedAt": 1797541640565,
   "data": [
+    {
+      "headline": "Claude語音輸入跨出自家App 幾乎任何網站開口就能打字",
+      "link": "https://news.cnyes.com/news/id/6697530",
+      "publishedAt": 1797539277000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - Atlassian Corporation - Class A(TEAM-US)大漲5.01%，報128.59美元",
+      "link": "https://news.cnyes.com/news/id/6697529",
+      "publishedAt": 1797538656000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盧特尼克甩鍋貝森特、葛里爾 稱他們為換稀土暫停擴大對中管制",
+      "link": "https://news.cnyes.com/news/id/6697481",
+      "publishedAt": 1797538601000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：捷普JBL-US的目標價調升至406元，幅度約3.44%",
+      "link": "https://news.cnyes.com/news/id/6697528",
+      "publishedAt": 1797538528000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股預估"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "AI資料中心還借得到錢嗎？華爾街更挑案子 借款成本與撥款門檻雙升",
+      "link": "https://news.cnyes.com/news/id/6696705",
+      "publishedAt": 1797537604000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.04%，報9.04美元",
+      "link": "https://news.cnyes.com/news/id/6697520",
+      "publishedAt": 1797535890000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "中東24小時內至少8艘油輪遇襲！國際油價盤中漲逾3% 布蘭特逼近89美元",
+      "link": "https://news.cnyes.com/news/id/6697448",
+      "publishedAt": 1797534004000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - MongoDB公司(MDB-US)大漲5.01%，報272.25美元",
+      "link": "https://news.cnyes.com/news/id/6697509",
+      "publishedAt": 1797533524000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - Alphabet公司(A)(GOOGL-US)大漲5.01%，報279.33美元",
+      "link": "https://news.cnyes.com/news/id/6697508",
+      "publishedAt": 1797533253000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "輝達盤中飆逾10%！單日市值有望增逾3千億美元 兩位美國部長說了什麼？",
+      "link": "https://news.cnyes.com/news/id/6697499",
+      "publishedAt": 1797532223000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "英相擬廢除700年歷史上議院 白金漢宮罕見發聲",
+      "link": "https://news.cnyes.com/news/id/6697166",
+      "publishedAt": 1797532074000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "美參院要求輝達董事長等5人6周內公開作證 未自願出席恐收傳票",
+      "link": "https://news.cnyes.com/news/id/6697472",
+      "publishedAt": 1797531216000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - 德州儀器(TXN-US)大漲5.03%，報287美元",
+      "link": "https://news.cnyes.com/news/id/6697488",
+      "publishedAt": 1797530610000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "歐洲央行如預期升息、英國意外按兵不動 歐股收高",
+      "link": "https://www.cna.com.tw/news/afe/202612180002.aspx",
+      "publishedAt": 1797529489000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - 道瓊指數大漲2%，報48872.93點",
+      "link": "https://news.cnyes.com/news/id/6697469",
+      "publishedAt": 1797527804000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - 美光科技(MU-US)大漲5.05%，報842.25美元",
+      "link": "https://news.cnyes.com/news/id/6697466",
+      "publishedAt": 1797527354000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "先進晶片進中國就自動停用？盧特尼克曝美國新規接近定案",
+      "link": "https://news.cnyes.com/news/id/6697452",
+      "publishedAt": 1797527048000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "「貝森特說錯了！」盧特尼克否認拖延將Megaspeed列入黑名單",
+      "link": "https://news.cnyes.com/news/id/6697440",
+      "publishedAt": 1797526805000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1797541640565
+    },
+    {
+      "headline": "盤中速報 - Alphabet公司(C)(GOOG-US)大漲5.03%，報275.14美元",
+      "link": "https://news.cnyes.com/news/id/6697451",
+      "publishedAt": 1797525469000,
+      "source": "鉅亨美股",
+      "region": "US",
+      "feedRegion": "US",
+      "categories": [
+        "美股盤中"
+      ],
+      "fetchedAt": 1797541640565
+    },
     {
       "headline": "中國車恐至少15年進不了美國！國會通過禁令 送交川普簽署",
       "link": "https://news.cnyes.com/news/id/6697435",
@@ -13,7 +239,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：康卡斯特CMCSA-US的目標價調升至30元，幅度約3.45%",
@@ -25,7 +251,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：特許通訊CHTR-US的目標價調升至150元，幅度約7.14%",
@@ -37,7 +263,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 格羅方德(GFS-US)大漲5.13%，報39.52美元",
@@ -49,7 +275,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 星座能源(CEG-US)大漲5.02%，報264.64美元",
@@ -61,7 +287,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "Fed明年還要升息幾次？哈瑪克估還需數次 古爾斯比憂AI熱潮推高物價",
@@ -73,7 +299,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 新思科技(SNPS-US)大漲5.01%，報473.71美元",
@@ -85,7 +311,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "「400億美元營收沒了」 盧特尼克爆黃仁勳傳訊怨出口管制",
@@ -97,7 +323,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 超捷國際(MCHP-US)大漲5.03%，報62.28美元",
@@ -109,7 +335,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - Cadence設計系統(CDNS-US)大漲5.09%，報322.86美元",
@@ -121,7 +347,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 亞德諾(ADI-US)大漲5.08%，報356.47美元",
@@ -133,7 +359,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 艾司摩爾(ASML-US)大漲5.01%，報1396美元",
@@ -145,7 +371,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 數據狗(DDOG-US)大漲5.04%，報195.68美元",
@@ -157,7 +383,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盧特尼克曝延後封殺Megaspeed原因：習近平訪白宮",
@@ -169,7 +395,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "軟體股2027年有望翻身跑贏大盤！瑞穗點名六大首選 甲骨文、Snowflake入列",
@@ -181,7 +407,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 萊迪思半導體(LSCC-US)大漲5.01%，報179.05美元",
@@ -193,7 +419,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - Meta平台(META-US)大漲5.01%，報711.91美元",
@@ -205,7 +431,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "晶片類股繼續反攻 美股開盤上揚",
@@ -215,7 +441,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 博通(AVGO-US)大漲5.01%，報378.74美元",
@@ -227,7 +453,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "盤中速報 - 台積電ADR(TSM-US)大漲5.01%，報350.11美元",
@@ -239,7 +465,7 @@
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     },
     {
       "headline": "拓荒數碼：陳鵬宇已非登記負責人 全力配合調查",
@@ -249,235 +475,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 道瓊指數大漲1%，報48395.65點",
-      "link": "https://news.cnyes.com/news/id/6697340",
-      "publishedAt": 1797519503000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 恩智浦半導體(NXPI-US)大漲5.11%，報265.57美元",
-      "link": "https://news.cnyes.com/news/id/6697339",
-      "publishedAt": 1797519298000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "「效果是一樣的！」盧特尼克：輝達內部禁售效果等同實體清單",
-      "link": "https://news.cnyes.com/news/id/6697335",
-      "publishedAt": 1797519269000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 安森美半導體(ON-US)大漲5.01%，報67.89美元",
-      "link": "https://news.cnyes.com/news/id/6697338",
-      "publishedAt": 1797519175000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "豪砸250億美元！美光在紐約州建HBM先進封裝廠 估2031年投產",
-      "link": "https://news.cnyes.com/news/id/6697313",
-      "publishedAt": 1797519133000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 英特爾(INTC-US)大漲5%，報56.33美元",
-      "link": "https://news.cnyes.com/news/id/6697337",
-      "publishedAt": 1797518900000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 高通(QCOM-US)大漲5.05%，報165.15美元",
-      "link": "https://news.cnyes.com/news/id/6697336",
-      "publishedAt": 1797518884000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 邁威爾科技(MRVL-US)大漲5.06%，報167.21美元",
-      "link": "https://news.cnyes.com/news/id/6697334",
-      "publishedAt": 1797518803000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 超微電腦(SMCI-US)大漲5.08%，報24.21美元",
-      "link": "https://news.cnyes.com/news/id/6697333",
-      "publishedAt": 1797518794000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 超微半導體(AMD-US)大漲5.17%，報477.96美元",
-      "link": "https://news.cnyes.com/news/id/6697332",
-      "publishedAt": 1797518788000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 甲骨文(ORCL-US)大漲5.04%，報118.09美元",
-      "link": "https://news.cnyes.com/news/id/6697331",
-      "publishedAt": 1797518771000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 連貫(COHR-US)大漲5.13%，報272.26美元",
-      "link": "https://news.cnyes.com/news/id/6697330",
-      "publishedAt": 1797518739000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 芯源系統(MPWR-US)大漲5.23%，報1455美元",
-      "link": "https://news.cnyes.com/news/id/6697329",
-      "publishedAt": 1797518729000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 安可(AMKR-US)大漲5.33%，報32.63美元",
-      "link": "https://news.cnyes.com/news/id/6697328",
-      "publishedAt": 1797518721000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - Onto Innovation Inc.(ONTO-US)大漲5.19%，報184.78美元",
-      "link": "https://news.cnyes.com/news/id/6697327",
-      "publishedAt": 1797518713000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 伊魯米納(ILMN-US)大漲5.67%，報237.58美元",
-      "link": "https://news.cnyes.com/news/id/6697326",
-      "publishedAt": 1797518713000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 科林研發(LRCX-US)大漲5.47%，報194.99美元",
-      "link": "https://news.cnyes.com/news/id/6697324",
-      "publishedAt": 1797518712000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 英特格(ENTG-US)大漲5.29%，報159.25美元",
-      "link": "https://news.cnyes.com/news/id/6697325",
-      "publishedAt": 1797518712000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
-    },
-    {
-      "headline": "盤中速報 - 安謀控股公司(ARM-US)大漲6.6%，報182.06美元",
-      "link": "https://news.cnyes.com/news/id/6697323",
-      "publishedAt": 1797518710000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797524852785
+      "fetchedAt": 1797541640565
     }
   ],
   "failedSources": [],
