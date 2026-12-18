@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T02:42:21.679Z",
-  "expiresAt": "2026-12-18T03:27:21.679Z",
-  "status": "warning",
+  "checkedAt": "2026-12-18T05:00:11.318Z",
+  "expiresAt": "2026-12-18T05:45:11.318Z",
+  "status": "pending",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 169,
+    "pass": 188,
     "skip": 0,
-    "pending": 0,
-    "warning": 10
+    "pending": 1,
+    "warning": 0
   },
   "checks": [
     {
@@ -67,52 +67,84 @@
       "message": "整體行情回應格式與取得時間"
     },
     {
-      "id": "quote:0050.TW",
-      "status": "warning",
-      "message": "0050.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:0050.TW:time",
+      "status": "pass",
+      "message": "0050.TW 來源時間 2026-12-18T04:59:49.000Z／交易日檢查"
     },
     {
-      "id": "quote:2330.TW",
-      "status": "warning",
-      "message": "2330.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:0050.TW:change",
+      "status": "pass",
+      "message": "0050.TW 漲跌金額與百分比驗算"
     },
     {
-      "id": "quote:00679B.TW",
-      "status": "warning",
-      "message": "00679B.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:2330.TW:time",
+      "status": "pass",
+      "message": "2330.TW 來源時間 2026-12-18T05:00:00.000Z／交易日檢查"
     },
     {
-      "id": "quote:00878.TW",
-      "status": "warning",
-      "message": "00878.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:2330.TW:change",
+      "status": "pass",
+      "message": "2330.TW 漲跌金額與百分比驗算"
     },
     {
-      "id": "quote:00929.TW",
-      "status": "warning",
-      "message": "00929.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:00679B.TW:time",
+      "status": "pass",
+      "message": "00679B.TW 來源時間 2026-12-18T04:59:42.000Z／交易日檢查"
     },
     {
-      "id": "quote:00933B.TW",
-      "status": "warning",
-      "message": "00933B.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:00679B.TW:change",
+      "status": "pass",
+      "message": "00679B.TW 漲跌金額與百分比驗算"
     },
     {
-      "id": "quote:00937B.TW",
-      "status": "warning",
-      "message": "00937B.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:00878.TW:time",
+      "status": "pass",
+      "message": "00878.TW 來源時間 2026-12-18T04:58:14.000Z／交易日檢查"
     },
     {
-      "id": "quote:009800.TW",
-      "status": "warning",
-      "message": "009800.TW 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:00878.TW:change",
+      "status": "pass",
+      "message": "00878.TW 漲跌金額與百分比驗算"
+    },
+    {
+      "id": "quote:00929.TW:time",
+      "status": "pass",
+      "message": "00929.TW 來源時間 2026-12-18T04:59:38.000Z／交易日檢查"
+    },
+    {
+      "id": "quote:00929.TW:change",
+      "status": "pass",
+      "message": "00929.TW 漲跌金額與百分比驗算"
+    },
+    {
+      "id": "quote:00933B.TW:time",
+      "status": "pass",
+      "message": "00933B.TW 來源時間 2026-12-18T04:59:16.000Z／交易日檢查"
+    },
+    {
+      "id": "quote:00933B.TW:change",
+      "status": "pass",
+      "message": "00933B.TW 漲跌金額與百分比驗算"
+    },
+    {
+      "id": "quote:00937B.TW:time",
+      "status": "pass",
+      "message": "00937B.TW 來源時間 2026-12-18T05:00:02.000Z／交易日檢查"
+    },
+    {
+      "id": "quote:00937B.TW:change",
+      "status": "pass",
+      "message": "00937B.TW 漲跌金額與百分比驗算"
+    },
+    {
+      "id": "quote:009800.TW:time",
+      "status": "pass",
+      "message": "009800.TW 來源時間 2026-12-18T04:57:34.000Z／交易日檢查"
+    },
+    {
+      "id": "quote:009800.TW:change",
+      "status": "pass",
+      "message": "009800.TW 漲跌金額與百分比驗算"
     },
     {
       "id": "quote:SPCX:time",
@@ -285,16 +317,24 @@
       "message": "PLTR 漲跌金額與百分比驗算"
     },
     {
-      "id": "quote:^TWII",
-      "status": "warning",
-      "message": "^TWII 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:^TWII:time",
+      "status": "pass",
+      "message": "^TWII 來源時間 2026-12-18T05:00:00.000Z／交易日檢查"
     },
     {
-      "id": "quote:^TWOII",
-      "status": "warning",
-      "message": "^TWOII 報價缺失、重複或格式無效",
-      "occurrences": 2
+      "id": "quote:^TWII:change",
+      "status": "pass",
+      "message": "^TWII 漲跌金額與百分比驗算"
+    },
+    {
+      "id": "quote:^TWOII:time",
+      "status": "pass",
+      "message": "^TWOII 來源時間 2026-12-18T05:00:00.000Z／交易日檢查"
+    },
+    {
+      "id": "quote:^TWOII:change",
+      "status": "pass",
+      "message": "^TWOII 漲跌金額與百分比驗算"
     },
     {
       "id": "quote:^GSPC:time",
@@ -935,9 +975,10 @@
     },
     {
       "id": "night:tx",
-      "status": "pass",
-      "message": "夜盤交易日、報價時間與漲跌驗算相符",
-      "session": "2026-12-18"
+      "status": "pending",
+      "message": "夜盤交易日、報價時間或漲跌待確認",
+      "session": "2026-12-18",
+      "occurrences": 1
     },
     {
       "id": "news:feeds",
