@@ -1,8 +1,80 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T05:38:19.635Z",
-  "checkedAt": 1797572299635,
+  "generatedAt": "2026-12-18T06:27:21.493Z",
+  "checkedAt": 1797575241493,
   "data": [
+    {
+      "headline": "〈台北金融科技展〉戴上AI眼鏡秒懂房產鑑價！臺企銀未來列車4月台秀AI與數位金融應用",
+      "link": "https://news.cnyes.com/news/id/6698036",
+      "publishedAt": 1797574729000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797575241493
+    },
+    {
+      "headline": "晶片與AI需求爆發 馬來西亞11月出口激增75%再創新高",
+      "link": "https://news.cnyes.com/news/id/6697994",
+      "publishedAt": 1797574209000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1797575241493
+    },
+    {
+      "headline": "科明：年底白內障手術旺季看好12月營收維持高檔 29日轉上櫃",
+      "link": "https://news.cnyes.com/news/id/6698016",
+      "publishedAt": 1797573567000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797575241493
+    },
+    {
+      "headline": "〈台股盤後〉漲逾千點後收斂 終場僅漲170點失守3萬9 營建、工業電腦族群走強",
+      "link": "https://news.cnyes.com/news/id/6698009",
+      "publishedAt": 1797572597000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797575241493
+    },
+    {
+      "headline": "艾克曼喊美股「便宜得離譜」 布局微軟、Netflix、Uber等標的",
+      "link": "https://news.cnyes.com/news/id/6697985",
+      "publishedAt": 1797572405000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797575241493
+    },
+    {
+      "headline": "川普淡化美中共訂AI護欄可能性！警告單方面設限 美國恐幾個月內退居第二",
+      "link": "https://news.cnyes.com/news/id/6697578",
+      "publishedAt": 1797572403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797575241493
+    },
     {
       "headline": "盤中速報 - 華邦電(2344)股價殺至跌停，跌停價101.5元，成交117,243張",
       "link": "https://news.cnyes.com/news/id/6697998",
@@ -13,7 +85,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "晶片股正式步入新一輪多頭市場！歷史經驗揭後市可能走勢",
@@ -25,7 +97,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 力旺(3529)股價拉至漲停，漲停價3530.0元，成交752張",
@@ -37,7 +109,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "00919填息達陣！162萬人息利雙收 連15季年化配息率逾10%",
@@ -49,7 +121,7 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 佳和(1449)股價拉至漲停，漲停價10.6元，成交282張",
@@ -61,7 +133,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "分析：「只租不賣」新模式 輝達變身AI算力守門人",
@@ -71,7 +143,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "全球晶片競賽白熱化！AI巨頭集體自研晶片 為何紛紛與黃仁勳「為敵」？",
@@ -83,7 +155,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 昇佳電子(6732)股價拉至漲停，漲停價117.5元，成交259張",
@@ -95,7 +167,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "當沖與飆股利多！櫃買中心處置新制今上路 3大核心變革一次看懂",
@@ -107,7 +179,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "央行鬆綁信用管制 營建股走揚、京城欣巴巴漲停",
@@ -117,7 +189,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "〈焦點股〉喬山本月迎銷售高峰全年營收戰新高 漲逾半根停板",
@@ -129,7 +201,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "39歲身價320億美元！Anthropic總裁丹妮拉登美國白手起家女首富 曾主導離職OpenAI談判",
@@ -141,7 +213,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "升息抗通膨又擔憂消費疲弱 日本央行面臨政策兩難",
@@ -151,7 +223,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "日銀升息至1.5％創31年新高 37年來首見一年升息3次",
@@ -161,7 +233,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "星際之門迎關鍵突破！1650億美元數據中心天然氣管道獲批 甲骨文漲逾6%",
@@ -173,7 +245,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "美光豪砸250億美元 首座HBM先進封裝廠落腳紐約州",
@@ -183,7 +255,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "新台幣午盤貶2.3分 暫收33.143元",
@@ -193,7 +265,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 櫃買市場加權指數下跌-6.06點至297.56點，跌幅2%",
@@ -205,7 +277,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 聯茂(6213)股價殺至跌停，跌停價465.5元，成交28,979張",
@@ -217,7 +289,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "《科學》公佈2026年度十大科學突破：頭號突破是「它」 中國兩項科研成果入選",
@@ -229,7 +301,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "貝爾威勒掛牌上市 徐瑞瑛：力拓機器人、航太等市場",
@@ -239,7 +311,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "寧德時代正式控告美國國防部！不滿遭列中國軍事企業 福特等合作案恐受波及",
@@ -251,7 +323,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "2026台北金融科技展 台新新光金攜子公司展現AI創新成果",
@@ -263,7 +335,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 光 電 業類股表現疲軟，跌幅2.68%，總成交額182.02億",
@@ -275,7 +347,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "韓國對美投資將再撥2515億元 推動德州燃氣發電計畫",
@@ -285,7 +357,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 同方友友-DR(911868)股價殺至跌停，跌停價0.82元，成交1,104張",
@@ -297,7 +369,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "425億美元寬頻計畫護航馬斯克？13名參議員轟商務部為SpaceX改規則",
@@ -309,7 +381,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 德宏(5475)股價殺至跌停，跌停價152.5元，成交10,745張",
@@ -321,7 +393,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 油電燃氣類股表現疲軟，跌幅2.46%，總成交額16.23億",
@@ -333,7 +405,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 半導體類指數類股表現疲軟，跌幅2.16%，總成交額657.41億",
@@ -345,7 +417,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "瑞銀示警2027年AI投資新陷阱：看對AI也可能買錯股 稀缺實體資產反成贏家",
@@ -357,7 +429,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "日銀升息1碼至1.5%！37年來首度一年升息三次 日元卻收斂漲幅",
@@ -369,7 +441,7 @@
       "categories": [
         "歐亞股"
       ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "日本央行升息至1.5% 利率創31年來新高",
@@ -379,7 +451,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     },
     {
       "headline": "盤中速報 - 詮欣(6205)股價拉至漲停，漲停價63.2元，成交967張",
@@ -391,77 +463,7 @@
       "categories": [
         "台股盤中"
       ],
-      "fetchedAt": 1797572299635
-    },
-    {
-      "headline": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
-      "link": "https://news.cnyes.com/news/id/6697870",
-      "publishedAt": 1797564004000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797572299635
-    },
-    {
-      "headline": "台股盤中漲幅收斂 營建與機器人股走強",
-      "link": "https://www.cna.com.tw/news/afe/202612180064.aspx",
-      "publishedAt": 1797563952000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797572299635
-    },
-    {
-      "headline": "盤中速報 - 耀億(4430)股價拉至漲停，漲停價25.3元，成交529張",
-      "link": "https://news.cnyes.com/news/id/6697898",
-      "publishedAt": 1797563790000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797572299635
-    },
-    {
-      "headline": "盤中速報 - 遠見(3040)股價殺至跌停，跌停價15.75元，成交1,783張",
-      "link": "https://news.cnyes.com/news/id/6697891",
-      "publishedAt": 1797563710000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1797572299635
-    },
-    {
-      "headline": "美光財報優股價仍跌！大幅庫藏股買回難消景氣見頂疑慮",
-      "link": "https://news.cnyes.com/news/id/6697597",
-      "publishedAt": 1797562803000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797572299635
-    },
-    {
-      "headline": "微星智慧能源布局報捷 Hyper 80 Dual快充樁奪第35屆台灣精品銀質獎",
-      "link": "https://news.cnyes.com/news/id/6697877",
-      "publishedAt": 1797562800000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797572299635
+      "fetchedAt": 1797575241493
     }
   ],
   "failedSources": [],
