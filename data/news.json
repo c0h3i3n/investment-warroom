@@ -1,8 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:01:27.853Z",
-  "checkedAt": 1797598887853,
+  "generatedAt": "2026-12-18T13:45:31.652Z",
+  "checkedAt": 1797601531652,
   "data": [
+    {
+      "headline": "比特幣帳面虧損破4000億美元！年底恐掀認賠殺出潮",
+      "link": "https://news.cnyes.com/news/id/6698660",
+      "publishedAt": 1797600895000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "幣圈"
+      ],
+      "fetchedAt": 1797601531652
+    },
+    {
+      "headline": "蘋果iPhone 18e愈來愈像標準版？Air 2傳添雙鏡頭 機身反而變厚",
+      "link": "https://news.cnyes.com/news/id/6698632",
+      "publishedAt": 1797600603000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797601531652
+    },
+    {
+      "headline": "盧特尼克聽證後輝達飆近12% 黃仁勳過關了嗎？",
+      "link": "https://news.cnyes.com/news/id/6698633",
+      "publishedAt": 1797600183000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797601531652
+    },
+    {
+      "headline": "「歐洲製造」該多嚴？歐盟汽車談判卡關 重啟日期未定",
+      "link": "https://news.cnyes.com/news/id/6698571",
+      "publishedAt": 1797598968000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797601531652
+    },
     {
       "headline": "科技股暴力反彈！台股連3紅衝上39409點 野村：股市迎F3時代",
       "link": "https://news.cnyes.com/news/id/6698626",
@@ -13,7 +61,7 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "英國央行意外按兵不動 瑞銀為何仍堅定看好英鎊前景？",
@@ -25,7 +73,7 @@
       "categories": [
         "外匯"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "蕭美琴：AI新十大建設仰賴電機工程界 期盼持續投入維持高度競爭力",
@@ -37,7 +85,7 @@
       "categories": [
         "台灣政經"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "台塑化加碼再增持台橡持股達6.8萬張 深化上下游產業整合",
@@ -49,7 +97,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：LENNAR CORP B(LEN.B-US)EPS預估下修至3.76元，預估目標價為61.00元",
@@ -61,7 +109,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：萊納房屋(LEN-US)EPS預估下修至3.85元，預估目標價為62.00元",
@@ -73,7 +121,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Anthropic, PBC Class A(ANT-US)EPS預估上修至0.28元，預估目標價為150.00元",
@@ -85,7 +133,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Talen Energy Corp(TLN-US)EPS預估下修至14.96元，預估目標價為456.50元",
@@ -97,7 +145,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：通用磨坊(GIS-US)EPS預估下修至3.01元，預估目標價為33.00元",
@@ -109,7 +157,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：車美仕(KMX-US)EPS預估上修至3.5元，預估目標價為61.00元",
@@ -121,7 +169,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：微策略(MSTR-US)EPS預估上修至-5.06元，預估目標價為208.00元",
@@ -133,7 +181,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Suzano S.A. - ADR(SUZ-US)EPS預估上修至1.04元，預估目標價為11.71元",
@@ -145,7 +193,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Service Corp. InternationalSCI-US的目標價調降至89元，幅度約6.32%",
@@ -157,7 +205,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：美光科技(MU-US)EPS預估上修至179.57元，預估目標價為1,457.00元",
@@ -169,7 +217,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Argen X SE - ADR(ARGX-US)EPS預估下修至27.76元，預估目標價為1,300.50元",
@@ -181,7 +229,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Stellantis N.VSTLA-US的目標價調降至4.34元，幅度約7.72%",
@@ -193,7 +241,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：信達思CTAS-US的目標價調升至242元，幅度約5.22%",
@@ -205,7 +253,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "振樺電明年上半年訂單能見度佳 大型專案及新品相繼發酵",
@@ -217,7 +265,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "今年一起升息 明年誰先降？十大央行利率動向一次看",
@@ -229,7 +277,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "《外交政策》解析全球AI新角力：美國領先技術、中國主導標準",
@@ -241,7 +289,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "華星光自結公告11月獲利年增19.6% 訂單能見度已看到2028年底",
@@ -253,7 +301,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "日銀升息3次難振日元！植田和男還能慢下來嗎？",
@@ -265,7 +313,7 @@
       "categories": [
         "歐亞股"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "核電重啟再推進！台電送交核二廠再運轉計畫 曝5大審查重點",
@@ -277,7 +325,7 @@
       "categories": [
         "台灣政經"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "華電網明年成長動能增強 PQC需求升溫導入多家金融機構",
@@ -289,7 +337,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "從一張合照到被寫進遺囑！巴菲特為何惦記CNBC主播奎克？",
@@ -301,7 +349,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "台灣機器人聯盟啟動 胡書賓：逾300家會員打造供應鏈樞紐",
@@ -311,7 +359,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "央行升息 國銀存款利率12/21起調整",
@@ -321,7 +369,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "中國「國家隊」護盤策略轉向？中信證券：穩定資金從「托底」邁向「築底」",
@@ -333,7 +381,7 @@
       "categories": [
         "A股"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
@@ -345,7 +393,7 @@
       "categories": [
         "A股"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "台灣高鐵車隊將汰舊換新 與JR東海簽MOU 2033年起交車",
@@ -357,7 +405,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "006208富邦台50分割案過關 擬1拆6降低投資門檻",
@@ -367,7 +415,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "緯創砸逾百億擴建新竹廠 布局美墨越產能",
@@ -377,7 +425,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "立院通過普發1萬元預算 賴清德：國人可在年前領紅包、行政團隊將做好準備",
@@ -389,7 +437,7 @@
       "categories": [
         "台灣政經"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "美銀：股市出現逆勢買進訊號 但持續反彈空間仍受限",
@@ -401,7 +449,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "雷科明年半導體設備出貨續強 營收估增3成",
@@ -413,7 +461,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     },
     {
       "headline": "管理戶數增逾3成！租服全聯會：73%續約租金持平 欠租成最大痛點",
@@ -425,51 +473,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797598887853
-    },
-    {
-      "headline": "公股銀行開第一槍！土銀調升存款牌告利率半碼 臺銀等國銀下周跟進",
-      "link": "https://news.cnyes.com/news/id/6698451",
-      "publishedAt": 1797590168000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797598887853
-    },
-    {
-      "headline": "外資買超台股逾207億 敲進金融股、調節台塑聯電",
-      "link": "https://www.cna.com.tw/news/afe/202612180287.aspx",
-      "publishedAt": 1797589814000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797598887853
-    },
-    {
-      "headline": "大摩列微軟為2027年軟體股首選 目標價650美元、看漲47%",
-      "link": "https://news.cnyes.com/news/id/6697598",
-      "publishedAt": 1797589806000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797598887853
-    },
-    {
-      "headline": "德律看好明年良好成長 新產品、半導體和AI基建驅動",
-      "link": "https://www.cna.com.tw/news/afe/202612180286.aspx",
-      "publishedAt": 1797589752000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797598887853
+      "fetchedAt": 1797601531652
     }
   ],
   "failedSources": [],
