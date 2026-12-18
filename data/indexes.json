@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-18T00:28:39.810009+00:00",
-  "generatedAt": "2026-12-18T00:28:39.810009+00:00",
+  "timestamp": "2026-12-18T05:37:59.461807+00:00",
+  "generatedAt": "2026-12-18T05:37:59.461807+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-18",
-    "attemptedAt": 1797553717652,
+    "attemptedAt": 1797572277637,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,17 +121,17 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1797553717652,
+        "checkedAt": 1797572277637,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1797553717652,
+        "checkedAt": 1797572277637,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1797553717652,
+        "checkedAt": 1797572277637,
         "error": null
       }
     },
@@ -150,11 +150,11 @@
       "name": "加權指數 TAIEX",
       "region": "TW",
       "currency": "NT$",
-      "price": 38267.23,
-      "change": 1400.71,
-      "changePct": 3.8,
-      "asOf": "2026-12-17T05:33:15+00:00",
-      "source": "Yahoo Finance",
+      "price": 38437.38,
+      "change": 170.15,
+      "changePct": 0.44,
+      "asOf": "2026-12-18T05:33:00+00:00",
+      "source": "TWSE MIS",
       "priceType": "trade"
     },
     {
@@ -163,12 +163,12 @@
       "name": "OTC 櫃買指數",
       "region": "TW",
       "currency": "NT$",
-      "price": null,
-      "change": null,
-      "changePct": null,
-      "asOf": null,
-      "source": null,
-      "priceType": null
+      "price": 300.16,
+      "change": -3.46,
+      "changePct": -1.14,
+      "asOf": "2026-12-18T05:33:00+00:00",
+      "source": "TWSE MIS",
+      "priceType": "trade"
     },
     {
       "id": "spx",
