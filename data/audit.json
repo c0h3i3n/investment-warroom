@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T23:56:24.449Z",
-  "expiresAt": "2026-12-18T00:41:24.449Z",
+  "checkedAt": "2026-12-18T00:29:26.157Z",
+  "expiresAt": "2026-12-18T01:14:26.157Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -58,9 +58,8 @@
     },
     {
       "id": "calendar:futures",
-      "status": "pending",
-      "message": "期交所公告查核結果與時間",
-      "occurrences": 1
+      "status": "pass",
+      "message": "期交所公告查核結果與時間"
     },
     {
       "id": "market:response",
@@ -804,8 +803,9 @@
     },
     {
       "id": "sessions:ANET:post",
-      "status": "pass",
-      "message": "ANET 盤後報價類型、時間與時段邊界"
+      "status": "pending",
+      "message": "ANET 盤後報價類型、時間與時段邊界",
+      "occurrences": 1
     },
     {
       "id": "sessions:ANET:baseline",
