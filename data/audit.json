@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T06:28:05.860Z",
-  "expiresAt": "2026-12-18T07:13:05.860Z",
+  "checkedAt": "2026-12-18T08:55:27.877Z",
+  "expiresAt": "2026-12-18T09:40:27.877Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -40,9 +40,9 @@
     ]
   },
   "counts": {
-    "pass": 186,
+    "pass": 185,
     "skip": 0,
-    "pending": 3,
+    "pending": 4,
     "warning": 0
   },
   "checks": [
@@ -58,8 +58,9 @@
     },
     {
       "id": "calendar:futures",
-      "status": "pass",
-      "message": "期交所公告查核結果與時間"
+      "status": "pending",
+      "message": "期交所公告查核結果與時間",
+      "occurrences": 1
     },
     {
       "id": "market:response",
@@ -978,7 +979,7 @@
       "id": "night:tx",
       "status": "pending",
       "message": "夜盤交易日、報價時間或漲跌待確認",
-      "session": "2026-12-18",
+      "session": "2026-12-21",
       "occurrences": 1
     },
     {
