@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T01:58:20.115Z",
-  "expiresAt": "2026-12-18T02:43:20.115Z",
-  "status": "pending",
+  "checkedAt": "2026-12-18T02:42:21.679Z",
+  "expiresAt": "2026-12-18T03:27:21.679Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 169,
     "skip": 0,
-    "pending": 10,
-    "warning": 0
+    "pending": 0,
+    "warning": 10
   },
   "checks": [
     {
@@ -68,51 +68,51 @@
     },
     {
       "id": "quote:0050.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "0050.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:2330.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "2330.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:00679B.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "00679B.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:00878.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "00878.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:00929.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "00929.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:00933B.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "00933B.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:00937B.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "00937B.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:009800.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "009800.TW 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:SPCX:time",
@@ -286,15 +286,15 @@
     },
     {
       "id": "quote:^TWII",
-      "status": "pending",
+      "status": "warning",
       "message": "^TWII 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:^TWOII",
-      "status": "pending",
+      "status": "warning",
       "message": "^TWOII 報價缺失、重複或格式無效",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "quote:^GSPC:time",
