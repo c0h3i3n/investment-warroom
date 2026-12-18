@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-18T05:38:42.697Z",
-  "expiresAt": "2026-12-18T06:23:42.697Z",
-  "status": "warning",
+  "checkedAt": "2026-12-18T06:28:05.860Z",
+  "expiresAt": "2026-12-18T07:13:05.860Z",
+  "status": "pending",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 188,
+    "pass": 186,
     "skip": 0,
-    "pending": 0,
-    "warning": 1
+    "pending": 3,
+    "warning": 0
   },
   "checks": [
     {
@@ -963,9 +963,10 @@
     },
     {
       "id": "volume:0050.TW",
-      "status": "pass",
-      "message": "2026-12-17 0050 全市場成交股數：網站 126,605,268 股／證交所 126,605,268 股",
-      "session": "2026-12-17"
+      "status": "pending",
+      "message": "2026-12-17 0050 全市場成交股數：網站日線缺少可比對的官方口徑成交量",
+      "session": "2026-12-17",
+      "occurrences": 1
     },
     {
       "id": "volume:2330.TW",
@@ -975,10 +976,10 @@
     },
     {
       "id": "night:tx",
-      "status": "warning",
+      "status": "pending",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-18",
-      "occurrences": 2
+      "occurrences": 1
     },
     {
       "id": "news:feeds",
@@ -987,15 +988,16 @@
     },
     {
       "id": "technical:0050.TW",
-      "status": "pass",
-      "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 驗算相符",
-      "session": "2026-12-17"
+      "status": "pending",
+      "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 資料或計算待確認",
+      "session": "2026-12-18",
+      "occurrences": 1
     },
     {
       "id": "technical:2330.TW",
       "status": "pass",
       "message": "2330.TW 日線 MA20／60、RSI、MACD、KD 驗算相符",
-      "session": "2026-12-17"
+      "session": "2026-12-18"
     }
   ]
 }
