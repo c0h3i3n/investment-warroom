@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T18:47:57.696Z",
-  "expiresAt": "2026-12-19T19:32:57.696Z",
+  "checkedAt": "2026-12-19T19:22:13.167Z",
+  "expiresAt": "2026-12-19T20:07:13.167Z",
   "status": "warning",
   "scope": {
     "quotes": [
@@ -978,7 +978,7 @@
       "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-21",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "id": "news:feeds",
