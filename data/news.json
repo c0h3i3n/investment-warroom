@@ -1,8 +1,80 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T07:45:36.153Z",
-  "checkedAt": 1797666336153,
+  "generatedAt": "2026-12-19T14:01:13.604Z",
+  "checkedAt": 1797688873604,
   "data": [
+    {
+      "headline": "今彩539第115306期開獎",
+      "link": "https://www.cna.com.tw/news/ahel/202612190170.aspx",
+      "publishedAt": 1797684122000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797688873604
+    },
+    {
+      "headline": "AI衝擊年輕世代就業市場 全球初階白領職缺縮減",
+      "link": "https://www.cna.com.tw/news/aopl/202612190164.aspx",
+      "publishedAt": 1797679368000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797688873604
+    },
+    {
+      "headline": "智邦：非屬美列管實體 與華運無股權關係將申請BIS更正",
+      "link": "https://www.cna.com.tw/news/afe/202612190163.aspx",
+      "publishedAt": 1797678946000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797688873604
+    },
+    {
+      "headline": "遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
+      "link": "https://news.cnyes.com/news/id/6699326",
+      "publishedAt": 1797678351000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797688873604
+    },
+    {
+      "headline": "中油：21日起汽柴油價格不調整 累計吸收約383億元",
+      "link": "https://www.cna.com.tw/news/afe/202612190152.aspx",
+      "publishedAt": 1797673759000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797688873604
+    },
+    {
+      "headline": "埃及IMF融資計畫到期 分析：債務沉重與改革遲緩仍未解",
+      "link": "https://www.cna.com.tw/news/aopl/202612190150.aspx",
+      "publishedAt": 1797672855000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797688873604
+    },
+    {
+      "headline": "美增出口管制清單 專家：恐加劇零組件與伺服器代工廠出貨遞延",
+      "link": "https://www.cna.com.tw/news/afe/202612190121.aspx",
+      "publishedAt": 1797667271000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797688873604
+    },
     {
       "headline": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
       "link": "https://news.cnyes.com/news/id/6699239",
@@ -13,7 +85,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "台企遭列美國出口管制清單 經部：部分已被地檢署起訴",
@@ -23,7 +95,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "梁杰財葬禮逾千人送別！家屬宣布成立公益機構、15歲嫌犯獲准返家",
@@ -35,7 +107,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
@@ -47,10 +119,10 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
-      "headline": "風暴來襲！上櫃德晉、優必達等10家遭列美國黑名單！經部坦承：部分已遭檢方起訴",
+      "headline": "風暴來襲！德晉等10家遭列美國黑名單！經部坦承：部分已遭檢方起訴",
       "link": "https://news.cnyes.com/news/id/6699209",
       "publishedAt": 1797660348000,
       "source": "鉅亨頭條",
@@ -59,7 +131,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "關稅之外還要談什麼？南韓貿易首長赴美 聚焦數位貿易規則",
@@ -71,7 +143,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "珍珠串計畫打造供水韌性網 未來導入AI強化調度效率",
@@ -81,7 +153,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "告別百年大旱惡夢 珍珠串挺進關鍵一哩拚2028年完工",
@@ -91,7 +163,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "阿莫迪批科技巨頭「凌駕法律之上」、「再怎麼犯錯都會被找回」疑影射黃仁勳",
@@ -103,10 +175,10 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
-      "headline": "後量子密碼商機引爆！KOL曲建仲直播銀行Deepfake防偽 點名台廠資安供應鏈",
+      "headline": "後量子密碼商機引爆！KOL曲建仲直播華南金Deepfake防偽 點名台廠資安供應鏈",
       "link": "https://news.cnyes.com/news/id/6699145",
       "publishedAt": 1797654227000,
       "source": "鉅亨頭條",
@@ -115,7 +187,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "央行兩年半來首度升息半碼、房市管制再鬆綁、中信金砸310億元併安泰銀 本周大事回顧",
@@ -127,7 +199,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "Anthropic祭出重大AI安全限制！下一代Opus封鎖大模型預訓練研究 防止AI加速打造更強AI",
@@ -139,7 +211,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "〈熱門股〉精誠金融周漲幅達47% 創6個月新高價",
@@ -151,7 +223,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "美銀：資安股是「反向AI交易」！無論AI支出增減都有望受惠",
@@ -163,7 +235,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "AI股占散戶組合34% 年輕人最敢押！42檔AI股占標普500市值48% 買指數基金也躲不掉！",
@@ -175,7 +247,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "甲骨文OpenAI資料中心進度受阻！天然氣管線二度延期、2027年5月啟用",
@@ -187,7 +259,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "AI代理帶來新資安風險！Palo Alto與Okta今年分別大漲170%和160% 能否挺過下一波AI賣壓？",
@@ -199,7 +271,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "美新增47實體出口管制黑名單 台灣10企業2人入列",
@@ -209,7 +281,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "幫馬斯克生娃卻被Grok脫衣！St. Clair告xAI接近和解 孩子爸沒道歉還反告她告錯法院",
@@ -221,7 +293,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "Anthropic上市以來飆87%！股價創新高 已超越華爾街平均目標價",
@@ -233,7 +305,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "分析師點出Nike一大難題：規模太大反而失去魅力",
@@ -245,7 +317,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "輝達揭黃仁勳復職內幕！董事會曾與「這幾位」川普政府高層磋商、「未談」川普介入引質疑",
@@ -257,7 +329,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "及早防詐！富邦人壽逾1.6萬保戶申請指定聯絡人 7成投保時就完成約定",
@@ -269,7 +341,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "〈熱門股〉華城明年AIDC營收比重上看2成以上 周漲逾2成收復季線",
@@ -281,7 +353,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "輝達只租不賣防堵轉運 台廠與AI雲端業者影響一次看",
@@ -291,7 +363,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "CNBC：輝達要求雲端業者審查「客戶的客戶」",
@@ -301,7 +373,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "〈熱門股〉大銀微系統連飆3根漲停創新高 近一月噴漲5成",
@@ -313,7 +385,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "川普談晶片出口管制 才說「台灣製造」下一句又說是「中國製造」",
@@ -325,7 +397,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "〈熱門股〉低軌衛星與AI交換器雙引擎點火 啟碁本周狂飆近三成",
@@ -337,7 +409,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "軍事監督主席敏感時機賣光SpaceX持股！持有期間公司拿16億美元太空軍訂單",
@@ -349,7 +421,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "中國國家級行為？美大型銀行屢遭AI駭客攻擊 資安支出暴增 股價承壓 小摩、美銀今年大跌",
@@ -361,7 +433,7 @@
       "categories": [
         "美股"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "川普政府同意擴大關稅退款！小型進口商終於入列 可望追回最高300億美元",
@@ -373,7 +445,7 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     },
     {
       "headline": "營收速報 - 2026年12月19日台股中小型公司11月營收一覽（新增11家）",
@@ -385,91 +457,7 @@
       "categories": [
         "台股營收"
       ],
-      "fetchedAt": 1797666336153
-    },
-    {
-      "headline": "營收速報 - 2026年12月19日台股大型公司11月營收一覽（新增2家）",
-      "link": "https://news.cnyes.com/news/id/6699017",
-      "publishedAt": 1797638111000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股營收"
-      ],
-      "fetchedAt": 1797666336153
-    },
-    {
-      "headline": "Google五周換新模型！Gemini Helium編碼成本砍3成 定價比OpenAI低25% 速度還快2倍！",
-      "link": "https://news.cnyes.com/news/id/6698989",
-      "publishedAt": 1797637802000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797666336153
-    },
-    {
-      "headline": "〈台北金融科技展〉只剩今天！土銀加碼送數位券與台灣伴手禮 體驗「轉動台灣」有玩又有賺",
-      "link": "https://news.cnyes.com/news/id/6698777",
-      "publishedAt": 1797637203000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797666336153
-    },
-    {
-      "headline": "輝達如何從最熱門AI交易標的 淪為表現最差半導體股之一？",
-      "link": "https://news.cnyes.com/news/id/6698719",
-      "publishedAt": 1797636605000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797666336153
-    },
-    {
-      "headline": "Anthropic市值突破2兆美元！連漲六天股價創歷史新高",
-      "link": "https://news.cnyes.com/news/id/6698995",
-      "publishedAt": 1797636132000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797666336153
-    },
-    {
-      "headline": "數據中心惹民怨！舒默喊阻止擴建 AI監管列最高優先 硬槓川普自願協議",
-      "link": "https://news.cnyes.com/news/id/6698953",
-      "publishedAt": 1797636003000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1797666336153
-    },
-    {
-      "headline": "川普力挺盧特尼克！聽證會後明年3月前下台機率驟降至41%",
-      "link": "https://news.cnyes.com/news/id/6698939",
-      "publishedAt": 1797634827000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797666336153
+      "fetchedAt": 1797688873604
     }
   ],
   "failedSources": [],
