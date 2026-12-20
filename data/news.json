@@ -1,8 +1,166 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T06:07:28.508Z",
-  "checkedAt": 1797746848508,
+  "generatedAt": "2026-12-20T13:11:21.400Z",
+  "checkedAt": 1797772281400,
   "data": [
+    {
+      "headline": "〈熱門股〉受惠機器人商業化發展前景看好 和椿周漲31.59%站回季線",
+      "link": "https://news.cnyes.com/news/id/6699794",
+      "publishedAt": 1797772105000,
+      "source": "鉅亨台股",
+      "region": "TW",
+      "feedRegion": "TW",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
+      "link": "https://news.cnyes.com/news/id/6699668",
+      "publishedAt": 1797770402000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "馬斯克宣稱二手特斯拉價格快速上漲！專家：別被誤導 僅小眾車型有收藏溢價",
+      "link": "https://news.cnyes.com/news/id/6699662",
+      "publishedAt": 1797768004000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "訂單轉了四手 在中國誰分走叫車司機的錢？",
+      "link": "https://news.cnyes.com/news/id/6699750",
+      "publishedAt": 1797766564000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "大陸政經"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "Anthropic封鎖AI研發激怒矽谷大佬！楊立昆帶頭喊告別Claude、馬斯克也發聲",
+      "link": "https://news.cnyes.com/news/id/6699639",
+      "publishedAt": 1797761403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "卑詩台商僑界許新年願望 盼儘速簽署台加貿易協議",
+      "link": "https://www.cna.com.tw/news/aipl/202612200129.aspx",
+      "publishedAt": 1797760526000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "總統盃無人機競賽評選惹議 經部：將檢視評審紀錄",
+      "link": "https://www.cna.com.tw/news/afe/202612200125.aspx",
+      "publishedAt": 1797759737000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "Anthropic公布Claude 270項生物學猜想！砸最高1億美元邀全球科學家驗證",
+      "link": "https://news.cnyes.com/news/id/6699648",
+      "publishedAt": 1797758402000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "黃仁勳遇亂流AI股拉回免驚！法人揭3大AI主軸 定期定額5年勝率100%",
+      "link": "https://news.cnyes.com/news/id/6699642",
+      "publishedAt": 1797757802000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "基金"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "國銀外幣存款餘額10月達17.67兆續創高 中信銀穩居寶座",
+      "link": "https://www.cna.com.tw/news/afe/202612200098.aspx",
+      "publishedAt": 1797755598000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "字節跳動推Seedance 2.6！即夢AI影片模型升級、重建圓明園令人驚艷",
+      "link": "https://news.cnyes.com/news/id/6699605",
+      "publishedAt": 1797754203000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "A股"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "華誼兄弟股價跌破1元人民幣陷退市危機！市值剩24億、黎瑞剛接手能救昔日影視巨頭？",
+      "link": "https://news.cnyes.com/news/id/6699604",
+      "publishedAt": 1797750602000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "A股"
+      ],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "台塑石化：21日起汽柴油不漲價",
+      "link": "https://www.cna.com.tw/news/afe/202612200079.aspx",
+      "publishedAt": 1797748476000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797772281400
+    },
+    {
+      "headline": "台股今年狂飆逼近5萬點大關後急殺 史上最大漲跌點紀錄接連改寫",
+      "link": "https://www.cna.com.tw/news/afe/202612200070.aspx",
+      "publishedAt": 1797745514000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797772281400
+    },
     {
       "headline": "國泰世華證實網銀遭異常登入 部分身分驗證功能暫時關閉",
       "link": "https://www.cna.com.tw/news/afe/202612200061.aspx",
@@ -11,7 +169,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI",
@@ -23,7 +181,7 @@
       "categories": [
         "基金"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "《復仇者聯盟》口碑翻車、網友負評洗版！對決《沙丘》華爾街在背後賺翻",
@@ -35,7 +193,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "Garmin台灣扛9成產值 整合自製是企業DNA不吃「低成本鴉片」【專訪】",
@@ -45,7 +203,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "Google推新模型Gemini Helium！Token用量減逾40%、AI程式設計速度翻倍",
@@ -57,7 +215,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "股市震盪存股族縮手？11月ETF定期定額人數下滑 僅3家逆增貝萊德稱冠",
@@ -69,7 +227,7 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "電動機車銷售不如預期 經部擬提高汰舊換購補助",
@@ -79,7 +237,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "電動機車市場需求趨緩 114年產量產值雙雙年減逾4成",
@@ -89,7 +247,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "當資金湧向AI 台灣青年靠食品、美妝登富比世榜單",
@@ -99,7 +257,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪",
@@ -111,7 +269,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "代理式AI引爆上行流量飆升 台網通廠啟碁、中磊、智易大咬北美電信與雲端商機",
@@ -123,7 +281,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "AI泡沫正在「漏氣」而非破裂？「華爾街最準分析師」：2027標普500或上看9000點",
@@ -135,7 +293,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "盤中速報 - LayerZero大漲8.68%，報0.73美元",
@@ -217,7 +375,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "今彩539第115306期開獎",
@@ -227,7 +385,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "AI衝擊年輕世代就業市場 全球初階白領職缺縮減",
@@ -237,7 +395,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "智邦：非屬美列管實體 與華運無股權關係將申請BIS更正",
@@ -247,7 +405,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
@@ -259,7 +417,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "中油：21日起汽柴油價格不調整 累計吸收約383億元",
@@ -269,7 +427,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "埃及IMF融資計畫到期 分析：債務沉重與改革遲緩仍未解",
@@ -279,7 +437,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1797746848508
+      "fetchedAt": 1797772281400
     },
     {
       "headline": "盤中速報 - Ethena大漲8.28%，報0.12美元",
@@ -292,172 +450,6 @@
         "虛擬貨幣盤中"
       ],
       "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過18.01億美元，BETA(BETA)24小時漲幅達64%",
-      "link": "https://news.cnyes.com/news/id/6699298",
-      "publishedAt": 1797671719000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - 萊特幣大漲8.05%，報43.61美元",
-      "link": "https://news.cnyes.com/news/id/6699288",
-      "publishedAt": 1797670219000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - NEAR大漲8.66%，報2.448美元",
-      "link": "https://news.cnyes.com/news/id/6699285",
-      "publishedAt": 1797669319000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - FLOKI大跌16.15%，報0美元",
-      "link": "https://news.cnyes.com/news/id/6699282",
-      "publishedAt": 1797668421000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - GALA大跌10.11%，報0.001美元",
-      "link": "https://news.cnyes.com/news/id/6699279",
-      "publishedAt": 1797667527000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - 文件幣大漲8.68%，報0.47美元",
-      "link": "https://news.cnyes.com/news/id/6699278",
-      "publishedAt": 1797667526000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - Sui大漲9.35%，報0.62美元",
-      "link": "https://news.cnyes.com/news/id/6699277",
-      "publishedAt": 1797667526000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - Worldcoin大漲16.59%，報0.26美元",
-      "link": "https://news.cnyes.com/news/id/6699276",
-      "publishedAt": 1797667525000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - UNI大漲10.59%，報4.44美元",
-      "link": "https://news.cnyes.com/news/id/6699275",
-      "publishedAt": 1797667525000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - 狗狗幣大漲8.85%，報0.05005美元",
-      "link": "https://news.cnyes.com/news/id/6699274",
-      "publishedAt": 1797667524000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - SOL大漲8.34%，報60.25美元",
-      "link": "https://news.cnyes.com/news/id/6699273",
-      "publishedAt": 1797667524000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "盤中速報 - 以太幣大漲10.15%，報1,578.58美元",
-      "link": "https://news.cnyes.com/news/id/6699272",
-      "publishedAt": 1797667523000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797717608123
-    },
-    {
-      "headline": "美增出口管制清單 專家：恐加劇零組件與伺服器代工廠出貨遞延",
-      "link": "https://www.cna.com.tw/news/afe/202612190121.aspx",
-      "publishedAt": 1797667271000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797746848508
-    },
-    {
-      "headline": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
-      "link": "https://news.cnyes.com/news/id/6699239",
-      "publishedAt": 1797663361000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1797746848508
     }
   ],
   "failedSources": [],
