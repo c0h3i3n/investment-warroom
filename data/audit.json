@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-20T06:59:12.391Z",
-  "expiresAt": "2026-12-20T07:44:12.391Z",
-  "status": "pending",
+  "checkedAt": "2026-12-20T07:10:32.714Z",
+  "expiresAt": "2026-12-20T07:55:32.714Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 188,
     "skip": 0,
-    "pending": 1,
-    "warning": 0
+    "pending": 0,
+    "warning": 1
   },
   "checks": [
     {
@@ -975,10 +975,10 @@
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
