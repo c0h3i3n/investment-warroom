@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T05:55:06.355Z",
-  "expiresAt": "2026-12-21T06:40:06.355Z",
-  "status": "pending",
+  "checkedAt": "2026-12-21T06:27:11.724Z",
+  "expiresAt": "2026-12-21T07:12:11.724Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 186,
+    "pass": 188,
     "skip": 0,
-    "pending": 3,
-    "warning": 0
+    "pending": 0,
+    "warning": 1
   },
   "checks": [
     {
@@ -963,24 +963,22 @@
     },
     {
       "id": "volume:0050.TW",
-      "status": "pending",
-      "message": "2026-12-18 0050 全市場成交股數：網站日線缺少可比對的官方口徑成交量",
-      "session": "2026-12-18",
-      "occurrences": 1
+      "status": "pass",
+      "message": "2026-12-18 0050 全市場成交股數：網站 153,891,949 股／證交所 153,891,949 股",
+      "session": "2026-12-18"
     },
     {
       "id": "volume:2330.TW",
-      "status": "pending",
-      "message": "2026-12-18 2330 全市場成交股數：網站日線缺少可比對的官方口徑成交量",
-      "session": "2026-12-18",
-      "occurrences": 1
+      "status": "pass",
+      "message": "2026-12-18 2330 全市場成交股數：網站 54,350,348 股／證交所 54,350,348 股",
+      "session": "2026-12-18"
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-21",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
