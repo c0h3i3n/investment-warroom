@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T02:38:17.618Z",
-  "expiresAt": "2026-12-21T03:23:17.618Z",
-  "status": "warning",
+  "checkedAt": "2026-12-21T05:55:06.355Z",
+  "expiresAt": "2026-12-21T06:40:06.355Z",
+  "status": "pending",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 188,
+    "pass": 186,
     "skip": 0,
-    "pending": 0,
-    "warning": 1
+    "pending": 3,
+    "warning": 0
   },
   "checks": [
     {
@@ -69,7 +69,7 @@
     {
       "id": "quote:0050.TW:time",
       "status": "pass",
-      "message": "0050.TW 來源時間 2026-12-21T02:34:19.000Z／交易日檢查"
+      "message": "0050.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:0050.TW:change",
@@ -79,7 +79,7 @@
     {
       "id": "quote:2330.TW:time",
       "status": "pass",
-      "message": "2330.TW 來源時間 2026-12-21T02:32:05.000Z／交易日檢查"
+      "message": "2330.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:2330.TW:change",
@@ -89,7 +89,7 @@
     {
       "id": "quote:00679B.TW:time",
       "status": "pass",
-      "message": "00679B.TW 來源時間 2026-12-21T02:31:17.000Z／交易日檢查"
+      "message": "00679B.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:00679B.TW:change",
@@ -99,7 +99,7 @@
     {
       "id": "quote:00878.TW:time",
       "status": "pass",
-      "message": "00878.TW 來源時間 2026-12-21T02:33:54.000Z／交易日檢查"
+      "message": "00878.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:00878.TW:change",
@@ -109,7 +109,7 @@
     {
       "id": "quote:00929.TW:time",
       "status": "pass",
-      "message": "00929.TW 來源時間 2026-12-21T02:33:58.000Z／交易日檢查"
+      "message": "00929.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:00929.TW:change",
@@ -119,7 +119,7 @@
     {
       "id": "quote:00933B.TW:time",
       "status": "pass",
-      "message": "00933B.TW 來源時間 2026-12-21T02:32:33.000Z／交易日檢查"
+      "message": "00933B.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:00933B.TW:change",
@@ -129,7 +129,7 @@
     {
       "id": "quote:00937B.TW:time",
       "status": "pass",
-      "message": "00937B.TW 來源時間 2026-12-21T02:31:53.000Z／交易日檢查"
+      "message": "00937B.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:00937B.TW:change",
@@ -139,7 +139,7 @@
     {
       "id": "quote:009800.TW:time",
       "status": "pass",
-      "message": "009800.TW 來源時間 2026-12-21T02:30:57.000Z／交易日檢查"
+      "message": "009800.TW 來源時間 2026-12-21T05:30:00.000Z／交易日檢查"
     },
     {
       "id": "quote:009800.TW:change",
@@ -319,7 +319,7 @@
     {
       "id": "quote:^TWII:time",
       "status": "pass",
-      "message": "^TWII 來源時間 2026-12-21T02:34:20.000Z／交易日檢查"
+      "message": "^TWII 來源時間 2026-12-21T05:33:00.000Z／交易日檢查"
     },
     {
       "id": "quote:^TWII:change",
@@ -329,7 +329,7 @@
     {
       "id": "quote:^TWOII:time",
       "status": "pass",
-      "message": "^TWOII 來源時間 2026-12-21T02:34:10.000Z／交易日檢查"
+      "message": "^TWOII 來源時間 2026-12-21T05:33:00.000Z／交易日檢查"
     },
     {
       "id": "quote:^TWOII:change",
@@ -963,22 +963,24 @@
     },
     {
       "id": "volume:0050.TW",
-      "status": "pass",
-      "message": "2026-12-18 0050 全市場成交股數：網站 153,891,949 股／證交所 153,891,949 股",
-      "session": "2026-12-18"
+      "status": "pending",
+      "message": "2026-12-18 0050 全市場成交股數：網站日線缺少可比對的官方口徑成交量",
+      "session": "2026-12-18",
+      "occurrences": 1
     },
     {
       "id": "volume:2330.TW",
-      "status": "pass",
-      "message": "2026-12-18 2330 全市場成交股數：網站 54,350,348 股／證交所 54,350,348 股",
-      "session": "2026-12-18"
+      "status": "pending",
+      "message": "2026-12-18 2330 全市場成交股數：網站日線缺少可比對的官方口徑成交量",
+      "session": "2026-12-18",
+      "occurrences": 1
     },
     {
       "id": "night:tx",
-      "status": "warning",
+      "status": "pending",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-21",
-      "occurrences": 3
+      "occurrences": 1
     },
     {
       "id": "news:feeds",
@@ -989,13 +991,13 @@
       "id": "technical:0050.TW",
       "status": "pass",
       "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 驗算相符",
-      "session": "2026-12-18"
+      "session": "2026-12-21"
     },
     {
       "id": "technical:2330.TW",
       "status": "pass",
       "message": "2330.TW 日線 MA20／60、RSI、MACD、KD 驗算相符",
-      "session": "2026-12-18"
+      "session": "2026-12-21"
     }
   ]
 }
