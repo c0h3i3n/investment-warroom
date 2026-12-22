@@ -1,473 +1,483 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T18:51:24.440Z",
-  "checkedAt": 1797879084440,
+  "generatedAt": "2026-12-22T01:20:41.533Z",
+  "checkedAt": 1797902441533,
   "data": [
     {
-      "headline": "美中科技戰下一站是新藥？大藥廠逾半授權押中國 華府擬出手設限",
-      "link": "https://news.cnyes.com/news/id/6700836",
-      "publishedAt": 1797878833000,
+      "headline": "盤中速報 - 揚智(3041)股價拉至漲停，漲停價19.15元，成交696張",
+      "link": "https://news.cnyes.com/news/id/6701202",
+      "publishedAt": 1797902240000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 千附精密(6829)股價拉至漲停，漲停價188.0元，成交562張",
+      "link": "https://news.cnyes.com/news/id/6701201",
+      "publishedAt": 1797902156000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 北極星藥業-KY(6550)股價拉至漲停，漲停價19.0元，成交858張",
+      "link": "https://news.cnyes.com/news/id/6701197",
+      "publishedAt": 1797902005000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 詠昇(6418)股價拉至漲停，漲停價44.8元，成交640張",
+      "link": "https://news.cnyes.com/news/id/6701196",
+      "publishedAt": 1797902004000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 浩鼎(4174)股價拉至漲停，漲停價132.5元，成交1,181張",
+      "link": "https://news.cnyes.com/news/id/6701195",
+      "publishedAt": 1797902003000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - GOGOLOOK(6902)股價拉至漲停，漲停價141.0元，成交424張",
+      "link": "https://news.cnyes.com/news/id/6701194",
+      "publishedAt": 1797901933000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 瑞昱(2379)股價拉至漲停，漲停價850.0元，成交4,759張",
+      "link": "https://news.cnyes.com/news/id/6701193",
+      "publishedAt": 1797901889000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 立積(4968)股價拉至漲停，漲停價89.2元，成交1,228張",
+      "link": "https://news.cnyes.com/news/id/6701192",
+      "publishedAt": 1797901871000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 程曦資訊(6898)股價拉至漲停，漲停價73.7元，成交201張",
+      "link": "https://news.cnyes.com/news/id/6701191",
+      "publishedAt": 1797901870000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 全景軟體(8272)股價拉至漲停，漲停價200.5元，成交453張",
+      "link": "https://news.cnyes.com/news/id/6701190",
+      "publishedAt": 1797901845000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 東捷資訊(6697)股價拉至漲停，漲停價81.7元，成交3,487張",
+      "link": "https://news.cnyes.com/news/id/6701189",
+      "publishedAt": 1797901812000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股盤中"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "巨額債務+高槓桿！《大賣空》艾斯曼警告：CoreWeave恐破產",
+      "link": "https://news.cnyes.com/news/id/6701163",
+      "publishedAt": 1797901803000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "美國擬收緊對中晶片管制 輝達為何還能漲？",
-      "link": "https://news.cnyes.com/news/id/6701011",
-      "publishedAt": 1797877802000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：達登餐廳DRI-US的目標價調升至265元，幅度約4.95%",
-      "link": "https://news.cnyes.com/news/id/6701008",
-      "publishedAt": 1797876923000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "盤中速報 - 目標百貨(TGT-US)大跌5.01%，報158.48美元",
-      "link": "https://news.cnyes.com/news/id/6701005",
-      "publishedAt": 1797876896000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股盤中"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "AI基建股遭錯殺？老手點名13檔 從記憶體到發電設備",
-      "link": "https://news.cnyes.com/news/id/6700991",
-      "publishedAt": 1797876006000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "盤中速報 - DODO大跌8.87%，報0.04美元",
-      "link": "https://news.cnyes.com/news/id/6700990",
-      "publishedAt": 1797874519000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "美眾院辯論落幕！對中晶片管制案預計台灣周二清晨5時表決",
-      "link": "https://news.cnyes.com/news/id/6700925",
-      "publishedAt": 1797872410000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "AI支出放緩也不怕！美銀看好這族群迎「新黃金時代」 點名7大受惠股",
-      "link": "https://news.cnyes.com/news/id/6700244",
-      "publishedAt": 1797872410000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "擋了ChatGPT、告了Perplexity 亞馬遜卻找24歲創辦人的AI新創合作",
-      "link": "https://news.cnyes.com/news/id/6700909",
-      "publishedAt": 1797871937000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：Pearson plc - ADRPSO-US的目標價調降至16.76元，幅度約3.5%",
-      "link": "https://news.cnyes.com/news/id/6700965",
-      "publishedAt": 1797869728000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：洛基特集團RKT-US的目標價調升至16.5元，幅度約3.13%",
-      "link": "https://news.cnyes.com/news/id/6700964",
-      "publishedAt": 1797869726000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "納入那指100首日！Anthropic盤中重挫11% 六連漲恐止步",
-      "link": "https://news.cnyes.com/news/id/6700928",
-      "publishedAt": 1797869638000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "盤中速報 - Arbitrum大跌8.47%，報0.1美元",
-      "link": "https://news.cnyes.com/news/id/6700961",
-      "publishedAt": 1797869123000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "盤中速報 - LUNA大跌17.08%，報0.03美元",
-      "link": "https://news.cnyes.com/news/id/6700960",
-      "publishedAt": 1797869122000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "盤中速報 - 阿拉貢大跌8.51%，報0.0989美元",
-      "link": "https://news.cnyes.com/news/id/6700959",
-      "publishedAt": 1797869122000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "Anthropic納入那指100首日 早盤股價大跌11%",
-      "link": "https://www.cna.com.tw/news/afe/202612210311.aspx",
-      "publishedAt": 1797868406000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "讓AI替你炒股？Robinhood開放Grok自己下單 券商警告：最慘恐賠光本金",
-      "link": "https://news.cnyes.com/news/id/6700908",
-      "publishedAt": 1797868178000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "廣達伺服器事業交棒 研發出身趙茂贊明年1/5接任",
-      "link": "https://www.cna.com.tw/news/afe/202612210310.aspx",
-      "publishedAt": 1797867083000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "Jeep母公司省錢不去CES了！Stellantis取消參展、執行長演說也喊卡",
-      "link": "https://news.cnyes.com/news/id/6700885",
-      "publishedAt": 1797867004000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "全球最大主權基金53%押美國 前執行長示警：該大砍了",
-      "link": "https://news.cnyes.com/news/id/6700783",
-      "publishedAt": 1797866871000,
+      "headline": "美國人跳槽要價創歷史新高！最低年薪9萬美元 企業開價卻啪啪打臉",
+      "link": "https://news.cnyes.com/news/id/6701101",
+      "publishedAt": 1797901802000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - 和康電訊(MTSI-US)大跌5.08%，報258美元",
-      "link": "https://news.cnyes.com/news/id/6700917",
-      "publishedAt": 1797866504000,
+      "headline": "盤中速報 - 鑫創(3259)股價拉至漲停，漲停價10.05元，成交200張",
+      "link": "https://news.cnyes.com/news/id/6701188",
+      "publishedAt": 1797901795000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "路透：輝達面臨2份股東提案 要求降低罷免董事門檻揭露遊說金額",
-      "link": "https://www.cna.com.tw/news/aopl/202612210309.aspx",
-      "publishedAt": 1797866481000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "盤中速報 - 安可(AMKR-US)大跌5.01%，報31.49美元",
-      "link": "https://news.cnyes.com/news/id/6700916",
-      "publishedAt": 1797866442000,
+      "headline": "盤中速報 - 合勤控(3704)股價拉至漲停，漲停價55.8元，成交25,963張",
+      "link": "https://news.cnyes.com/news/id/6701187",
+      "publishedAt": 1797901763000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - 科林研發(LRCX-US)大跌5.01%，報187.3美元",
-      "link": "https://news.cnyes.com/news/id/6700915",
-      "publishedAt": 1797866330000,
+      "headline": "盤中速報 - 神準(3558)股價拉至漲停，漲停價130.5元，成交856張",
+      "link": "https://news.cnyes.com/news/id/6701186",
+      "publishedAt": 1797901717000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - 應用材料(AMAT-US)大跌5.01%，報311.81美元",
-      "link": "https://news.cnyes.com/news/id/6700914",
-      "publishedAt": 1797866310000,
+      "headline": "盤中速報 - 普萊德(6263)股價拉至漲停，漲停價218.0元，成交1,827張",
+      "link": "https://news.cnyes.com/news/id/6701185",
+      "publishedAt": 1797901687000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - 科磊(KLAC-US)大跌5.09%，報145.04美元",
-      "link": "https://news.cnyes.com/news/id/6700913",
-      "publishedAt": 1797866261000,
+      "headline": "盤中速報 - 智易(3596)股價拉至漲停，漲停價189.5元，成交5,765張",
+      "link": "https://news.cnyes.com/news/id/6701184",
+      "publishedAt": 1797901625000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "外匯速報 - 美元/瑞郎(USDCHF) 大跌0.51%，報0.8647元",
-      "link": "https://news.cnyes.com/news/id/6700893",
-      "publishedAt": 1797865223000,
+      "headline": "盤中速報 - 東典(6588)股價拉至漲停，漲停價82.2元，成交201張",
+      "link": "https://news.cnyes.com/news/id/6701182",
+      "publishedAt": 1797901540000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "外匯盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大漲5.01%，報8.38美元",
-      "link": "https://news.cnyes.com/news/id/6700889",
-      "publishedAt": 1797864615000,
+      "headline": "盤中速報 - 偉康科技(6865)股價拉至漲停，漲停價60.1元，成交225張",
+      "link": "https://news.cnyes.com/news/id/6701180",
+      "publishedAt": 1797901303000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - Alphabet公司(A)(GOOGL-US)大漲5%，報296.62美元",
-      "link": "https://news.cnyes.com/news/id/6700888",
-      "publishedAt": 1797864560000,
+      "headline": "盤中速報 - 凌網(5212)股價拉至漲停，漲停價70.4元，成交367張",
+      "link": "https://news.cnyes.com/news/id/6701179",
+      "publishedAt": 1797901257000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - Alphabet公司(C)(GOOG-US)大漲5.02%，報292.59美元",
-      "link": "https://news.cnyes.com/news/id/6700887",
-      "publishedAt": 1797864559000,
+      "headline": "盤中速報 - 中磊(5388)股價拉至漲停，漲停價93.2元，成交8,000張",
+      "link": "https://news.cnyes.com/news/id/6701178",
+      "publishedAt": 1797901255000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股盤中"
+        "台股盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "〈美股早盤〉年末行情有戲？科技股帶隊走高 三大指數挑戰連四漲",
-      "link": "https://news.cnyes.com/news/id/6700696",
-      "publishedAt": 1797863996000,
+      "headline": "大摩Wilson：美股修正告終！ 2027年底標普500上看8,700點 首選AI與半導體股",
+      "link": "https://news.cnyes.com/news/id/6701051",
+      "publishedAt": 1797901206000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "公共鋼琴彈奏須授權？智慧局將邀台鐵、集管團體討論",
-      "link": "https://www.cna.com.tw/news/afe/202612210302.aspx",
-      "publishedAt": 1797862923000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：斯必克科技SPXC-US的目標價調降至200元，幅度約6.98%",
-      "link": "https://news.cnyes.com/news/id/6700870",
-      "publishedAt": 1797862524000,
+      "headline": "盤中速報 - DODO大跌8.07%，報0.04美元",
+      "link": "https://news.cnyes.com/news/id/6701164",
+      "publishedAt": 1797900621000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "美股預估"
+        "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "最強AI誰先用？OpenAI、Anthropic洽談上億美元合作案",
-      "link": "https://news.cnyes.com/news/id/6700867",
-      "publishedAt": 1797862521000,
+      "headline": "輝達GPU改賣為租更賺？伯恩斯坦：黃仁勳新招厲害 1GW出租5年現金流是賣斷2.17倍",
+      "link": "https://news.cnyes.com/news/id/6701134",
+      "publishedAt": 1797900603000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "今彩539第115307期 頭獎2注中獎",
-      "link": "https://www.cna.com.tw/news/ahel/202612210300.aspx",
-      "publishedAt": 1797862018000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "威力彩第115102期 頭獎槓龜",
-      "link": "https://www.cna.com.tw/news/ahel/202612210298.aspx",
-      "publishedAt": 1797861954000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "廣達伺服器大將楊麒令明年1/4退休 繼任人選待拍板",
-      "link": "https://www.cna.com.tw/news/afe/202612210297.aspx",
-      "publishedAt": 1797861652000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1797879084440
-    },
-    {
-      "headline": "外匯速報 - 美元/墨西哥披索(USDMXN) 大跌0.8%，報19.9489元",
-      "link": "https://news.cnyes.com/news/id/6700837",
-      "publishedAt": 1797861620000,
+      "headline": "「晶片美元」概念興起！華爾街探討AI能否接棒石油支撐美元地位",
+      "link": "https://news.cnyes.com/news/id/6701147",
+      "publishedAt": 1797900003000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "外匯盤中"
+        "國際政經"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - 比特幣現金大跌8.01%，報173.4美元",
-      "link": "https://news.cnyes.com/news/id/6700835",
-      "publishedAt": 1797861252000,
+      "headline": "大摩喊進美股！首席策略師：多頭重新啟動 標普500還有20%漲幅",
+      "link": "https://news.cnyes.com/news/id/6701102",
+      "publishedAt": 1797900003000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "Anthropic納入那斯達克100首日收黑！2兆美元市值僅維持一天",
+      "link": "https://news.cnyes.com/news/id/6701113",
+      "publishedAt": 1797899403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "〈ESG狂潮〉守護台灣海岸線！彰銀由董總領軍淨灘接力 6場次清理近噸海廢",
+      "link": "https://news.cnyes.com/news/id/6700929",
+      "publishedAt": 1797898803000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "首屆綠色證券認證結果揭曉 44家上市櫃公司獲證",
+      "link": "https://www.cna.com.tw/news/afe/202612220016.aspx",
+      "publishedAt": 1797898452000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "出國換匯免排！來這家線上24小時結匯還免手續費 業續爆增2成換越南盾飆增83%",
+      "link": "https://news.cnyes.com/news/id/6700819",
+      "publishedAt": 1797898203000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "銀行"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "盤中速報 - 阿拉貢大跌9.74%，報0.0964美元",
+      "link": "https://news.cnyes.com/news/id/6701132",
+      "publishedAt": 1797897920000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
     },
     {
-      "headline": "盤中速報 - 大零幣大跌8.85%，報642.8美元",
-      "link": "https://news.cnyes.com/news/id/6700834",
-      "publishedAt": 1797861252000,
+      "headline": "盤中速報 - 大零幣大跌8.71%，報609.3美元",
+      "link": "https://news.cnyes.com/news/id/6701131",
+      "publishedAt": 1797897920000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "虛擬貨幣盤中"
       ],
-      "fetchedAt": 1797879084440
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "美股重點新聞摘要2026年12月22日",
+      "link": "https://news.cnyes.com/news/id/6701053",
+      "publishedAt": 1797897607000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "費半跌0.67% 投顧：台股聚焦量能與美通膨數據",
+      "link": "https://www.cna.com.tw/news/afe/202612220013.aspx",
+      "publishedAt": 1797897485000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "跨境收付秒入帳！台灣穩定幣支付「落地」日倒數 KPMG揭商業化最大關鍵",
+      "link": "https://news.cnyes.com/news/id/6701012",
+      "publishedAt": 1797896402000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "銀行"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "ICE砸上億建監控系統！Palantir拿逾2.4億美元 目標每日逮捕3000人",
+      "link": "https://news.cnyes.com/news/id/6701099",
+      "publishedAt": 1797895808000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "馬斯克與SpaceX送耶誕大禮！已啟用川普帳戶每戶2股入帳 價值約新台幣1萬元",
+      "link": "https://news.cnyes.com/news/id/6701048",
+      "publishedAt": 1797895205000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "川普祭100%無煙煤關稅！台灣等貿易夥伴設15%上限、英國10%",
+      "link": "https://news.cnyes.com/news/id/6701080",
+      "publishedAt": 1797894604000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1797902441533
+    },
+    {
+      "headline": "索尼打贏關稅退款官司消費者別想分一杯羹！ 法官：付錢買PS也拿到PS了",
+      "link": "https://news.cnyes.com/news/id/6701079",
+      "publishedAt": 1797893403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1797902441533
     }
   ],
   "failedSources": [],
