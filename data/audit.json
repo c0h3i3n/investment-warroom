@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T08:03:35.449Z",
-  "expiresAt": "2026-12-22T08:48:35.449Z",
-  "status": "pending",
+  "checkedAt": "2026-12-22T08:45:19.189Z",
+  "expiresAt": "2026-12-22T09:30:19.189Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,16 +40,17 @@
     ]
   },
   "counts": {
-    "pass": 186,
-    "skip": 0,
-    "pending": 3,
-    "warning": 0
+    "pass": 174,
+    "skip": 12,
+    "pending": 1,
+    "warning": 2
   },
   "checks": [
     {
       "id": "calendar:annual",
-      "status": "pass",
-      "message": "2026 年官方日曆已確認"
+      "status": "pending",
+      "message": "2026 年官方日曆年份、格式或查核時間待確認",
+      "occurrences": 1
     },
     {
       "id": "calendar:notices",
@@ -68,8 +69,8 @@
     },
     {
       "id": "quote:0050.TW:time",
-      "status": "pass",
-      "message": "0050.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "0050.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:0050.TW:change",
@@ -78,8 +79,8 @@
     },
     {
       "id": "quote:2330.TW:time",
-      "status": "pass",
-      "message": "2330.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "2330.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:2330.TW:change",
@@ -88,8 +89,8 @@
     },
     {
       "id": "quote:00679B.TW:time",
-      "status": "pass",
-      "message": "00679B.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "00679B.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:00679B.TW:change",
@@ -98,8 +99,8 @@
     },
     {
       "id": "quote:00878.TW:time",
-      "status": "pass",
-      "message": "00878.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "00878.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:00878.TW:change",
@@ -108,8 +109,8 @@
     },
     {
       "id": "quote:00929.TW:time",
-      "status": "pass",
-      "message": "00929.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "00929.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:00929.TW:change",
@@ -118,8 +119,8 @@
     },
     {
       "id": "quote:00933B.TW:time",
-      "status": "pass",
-      "message": "00933B.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "00933B.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:00933B.TW:change",
@@ -128,8 +129,8 @@
     },
     {
       "id": "quote:00937B.TW:time",
-      "status": "pass",
-      "message": "00937B.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "00937B.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:00937B.TW:change",
@@ -138,8 +139,8 @@
     },
     {
       "id": "quote:009800.TW:time",
-      "status": "pass",
-      "message": "009800.TW 來源時間 2026-12-22T05:30:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "009800.TW：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:009800.TW:change",
@@ -318,8 +319,8 @@
     },
     {
       "id": "quote:^TWII:time",
-      "status": "pass",
-      "message": "^TWII 來源時間 2026-12-22T05:33:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "^TWII：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:^TWII:change",
@@ -328,8 +329,8 @@
     },
     {
       "id": "quote:^TWOII:time",
-      "status": "pass",
-      "message": "^TWOII 來源時間 2026-12-22T05:33:00.000Z／交易日檢查"
+      "status": "skip",
+      "message": "^TWOII：年度日曆未確認，暫不判定交易日新鮮度"
     },
     {
       "id": "quote:^TWOII:change",
@@ -963,23 +964,20 @@
     },
     {
       "id": "volume:0050.TW",
-      "status": "pending",
-      "message": "2026-12-21 0050 全市場成交股數：網站日線缺少可比對的官方口徑成交量",
-      "session": "2026-12-21",
-      "occurrences": 1
+      "status": "skip",
+      "message": "0050 官方行事曆尚未確認，暫不判定成交量交易日"
     },
     {
       "id": "volume:2330.TW",
-      "status": "pass",
-      "message": "2026-12-21 2330 全市場成交股數：網站 28,841,692 股／證交所 28,841,692 股",
-      "session": "2026-12-21"
+      "status": "skip",
+      "message": "2330 官方行事曆尚未確認，暫不判定成交量交易日"
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-23",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
@@ -988,10 +986,10 @@
     },
     {
       "id": "technical:0050.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 資料或計算待確認",
       "session": "2026-12-22",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "technical:2330.TW",
