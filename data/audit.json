@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T22:07:42.698Z",
-  "expiresAt": "2026-12-23T22:52:42.698Z",
-  "status": "pending",
+  "checkedAt": "2026-12-23T22:49:43.261Z",
+  "expiresAt": "2026-12-23T23:34:43.261Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 187,
     "skip": 0,
-    "pending": 2,
-    "warning": 0
+    "pending": 0,
+    "warning": 2
   },
   "checks": [
     {
@@ -349,7 +349,7 @@
     {
       "id": "quote:^IXIC:time",
       "status": "pass",
-      "message": "^IXIC 來源時間 2026-12-23T22:05:35.000Z／交易日檢查"
+      "message": "^IXIC 來源時間 2026-12-23T22:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^IXIC:change",
@@ -359,7 +359,7 @@
     {
       "id": "quote:^SOX:time",
       "status": "pass",
-      "message": "^SOX 來源時間 2026-12-23T22:05:41.000Z／交易日檢查"
+      "message": "^SOX 來源時間 2026-12-23T22:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^SOX:change",
@@ -975,10 +975,10 @@
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-24",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
@@ -987,10 +987,10 @@
     },
     {
       "id": "technical:0050.TW",
-      "status": "pending",
+      "status": "warning",
       "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 資料或計算待確認",
       "session": "2026-12-23",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "technical:2330.TW",
