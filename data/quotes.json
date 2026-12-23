@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-23T09:48:20.325579+00:00",
-  "generatedAt": "2026-12-23T09:48:20.325579+00:00",
+  "timestamp": "2026-12-23T14:03:00.316059+00:00",
+  "generatedAt": "2026-12-23T14:03:00.316059+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-23",
-    "attemptedAt": 1798019297320,
+    "attemptedAt": 1798034578802,
     "annual": {
       "year": 2026,
       "closed": [
@@ -33,7 +33,7 @@
         "2026-10-26",
         "2026-12-25"
       ],
-      "checkedAt": 1797946617048,
+      "checkedAt": 1798034578802,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     },
     "annuals": {
@@ -65,7 +65,7 @@
           "2026-10-26",
           "2026-12-25"
         ],
-        "checkedAt": 1797946617048,
+        "checkedAt": 1798034578802,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       },
       "2027": {
@@ -99,7 +99,7 @@
           "2027-12-25",
           "2027-12-31"
         ],
-        "checkedAt": 1797946617048,
+        "checkedAt": 1798034578802,
         "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
       }
     },
@@ -121,25 +121,25 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1798019297320,
+        "checkedAt": 1798034578802,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1798019297320,
+        "checkedAt": 1798034578802,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1798019297320,
+        "checkedAt": 1798034578802,
         "error": null
       }
     },
     "preload": {
       "year": 2027,
       "status": "ready",
-      "attemptedAt": 1797946617048,
-      "verifiedAt": 1797946617048,
+      "attemptedAt": 1798034578802,
+      "verifiedAt": 1798034578802,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json"
     }
   },
