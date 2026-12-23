@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T06:16:32.676Z",
-  "expiresAt": "2026-12-23T07:01:32.676Z",
+  "checkedAt": "2026-12-23T07:25:05.850Z",
+  "expiresAt": "2026-12-23T08:10:05.850Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -978,7 +978,7 @@
       "id": "night:tx",
       "status": "pending",
       "message": "夜盤交易日、報價時間或漲跌待確認",
-      "session": "2026-12-23",
+      "session": "2026-12-24",
       "occurrences": 1
     },
     {
