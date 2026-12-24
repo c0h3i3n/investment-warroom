@@ -1,459 +1,447 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T06:24:31.195Z",
-  "checkedAt": 1798093471195,
+  "generatedAt": "2026-12-24T11:21:45.148Z",
+  "checkedAt": 1798111305148,
   "data": [
     {
-      "headline": "俄烏三階段聖誕停火協議啟動 持久和平仍難實現",
-      "link": "https://news.cnyes.com/news/id/6703786",
-      "publishedAt": 1798092604000,
+      "headline": "隆中子公司Vivid Gaming逾50款遊戲通過認證 積極拓展歐洲、拉美市場",
+      "link": "https://news.cnyes.com/news/id/6704254",
+      "publishedAt": 1798110839000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "國際政經"
+        "台股新聞"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "中國宣布了！美中貿易休兵再延半年",
-      "link": "https://news.cnyes.com/news/id/6703810",
-      "publishedAt": 1798092077000,
+      "headline": "〈台幣〉美中貿易休兵點火！台股狂飆768點重返3萬8 新台幣強升5.3分",
+      "link": "https://news.cnyes.com/news/id/6704253",
+      "publishedAt": 1798110784000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "國際政經"
+        "台股新聞"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "1月台股期指漲942點",
-      "link": "https://www.cna.com.tw/news/afe/202612240150.aspx",
-      "publishedAt": 1798091846000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "1月電子期金融期齊漲",
-      "link": "https://www.cna.com.tw/news/afe/202612240149.aspx",
-      "publishedAt": 1798091783000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "台積電上漲55元 台股收漲768點站穩38000點大關",
-      "link": "https://www.cna.com.tw/news/afe/202612240146.aspx",
-      "publishedAt": 1798091537000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "台股漲768.89點",
-      "link": "https://www.cna.com.tw/news/afe/202612240145.aspx",
-      "publishedAt": 1798091355000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "自行車與電子產品遭美列強迫勞動清單！經部：借鏡「巨大經驗」當產業後盾",
-      "link": "https://news.cnyes.com/news/id/6703802",
-      "publishedAt": 1798090815000,
+      "headline": "2026年標普500回購規模1.2兆美元 創歷史新高",
+      "link": "https://news.cnyes.com/news/id/6704117",
+      "publishedAt": 1798110008000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
-        "台灣政經"
+        "美股雷達"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "日本2年期公債標售平穩過關 投資人關注央行後續升息節奏",
-      "link": "https://news.cnyes.com/news/id/6703781",
-      "publishedAt": 1798090802000,
+      "headline": "強化防衛韌性 經長：民生物資推無償配給 安全存量提高至4個月",
+      "link": "https://www.cna.com.tw/news/afe/202612240307.aspx",
+      "publishedAt": 1798109703000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "台股反彈外資買超252億元 加碼華南金12萬餘張居冠",
+      "link": "https://www.cna.com.tw/news/afe/202612240300.aspx",
+      "publishedAt": 1798109028000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "技嘉旺年會 葉培城：就算明年不計東南亞業績仍高度成長",
+      "link": "https://www.cna.com.tw/news/afe/202612240293.aspx",
+      "publishedAt": 1798108113000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "美中貿易休兵激勵股匯雙漲 新台幣連2升收33.043元",
+      "link": "https://www.cna.com.tw/news/afe/202612240292.aspx",
+      "publishedAt": 1798108051000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "AI正在加速網路攻擊 入侵時間大幅縮減 專家警告明年損害將持續擴大",
+      "link": "https://news.cnyes.com/news/id/6704116",
+      "publishedAt": 1798107603000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "Arm：AI分散部署日益普及 整個系統高效協作成關鍵",
+      "link": "https://www.cna.com.tw/news/afe/202612240290.aspx",
+      "publishedAt": 1798107266000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "Disney+深化與電信三雄合作 推電信帳單代收服務",
+      "link": "https://news.cnyes.com/news/id/6704119",
+      "publishedAt": 1798107173000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "李洋親頒金控最狂！華南金連15年奪運動推手獎 深耕棒球20年躍升「銀質」",
+      "link": "https://news.cnyes.com/news/id/6704132",
+      "publishedAt": 1798106932000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "美國擴大晶片出口管制 輝達中國業務添變數",
+      "link": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
+      "publishedAt": 1798106778000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "009836爆IPO責任額爭議上市首日遭大賣 金管會要求調查",
+      "link": "https://www.cna.com.tw/news/afe/202612240285.aspx",
+      "publishedAt": 1798106716000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "耶誕前夕科技股反彈 亞股隨美股漲勢多收紅",
+      "link": "https://www.cna.com.tw/news/afe/202612240284.aspx",
+      "publishedAt": 1798106713000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "〈技嘉尾牙〉歐美與地端AI雙引擎撐腰 董座葉培城喊不計東南亞明年照樣高成長",
+      "link": "https://news.cnyes.com/news/id/6704118",
+      "publishedAt": 1798106703000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "台股本週下跌397點 上市公司總市值減少1.29兆元",
+      "link": "https://www.cna.com.tw/news/afe/202612240281.aspx",
+      "publishedAt": 1798106647000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "全漢看好IPC、地端AI需求升溫 明年營運可望優於今年",
+      "link": "https://news.cnyes.com/news/id/6704049",
+      "publishedAt": 1798106485000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "東森因應AI浪潮 王令麟：2029年起集團員工週休3日",
+      "link": "https://www.cna.com.tw/news/afe/202612240274.aspx",
+      "publishedAt": 1798105792000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "明年最低工資調漲 兩大外送平台調升外送員基本報酬",
+      "link": "https://www.cna.com.tw/news/afe/202612240269.aspx",
+      "publishedAt": 1798105482000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "3大國際賽轉播挹注 中華電雙平台收視告捷",
+      "link": "https://www.cna.com.tw/news/afe/202612240267.aspx",
+      "publishedAt": 1798105417000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "華航相伴國手踏上世界舞台 獲運動推手獎雙項殊榮",
+      "link": "https://news.cnyes.com/news/id/6704046",
+      "publishedAt": 1798105084000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "11月建築貸款餘額終止連8降 年減幅仍創近10年半最大",
+      "link": "https://www.cna.com.tw/news/afe/202612240262.aspx",
+      "publishedAt": 1798104927000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "槓桿資金迎利多！DTCC與芝商所擬擴大交叉保證金機制 抵押品要求最高可降八成",
+      "link": "https://news.cnyes.com/news/id/6703821",
+      "publishedAt": 1798104604000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "債券"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "〈焦點股〉東典光電搶進半導體供應鏈 爆量衝上漲停價進逼百元大關",
-      "link": "https://news.cnyes.com/news/id/6703789",
-      "publishedAt": 1798090240000,
+      "headline": "東森瞄準林口消費大商機 將與這些連鎖飯店、商場合作",
+      "link": "https://news.cnyes.com/news/id/6704030",
+      "publishedAt": 1798104461000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "財政部9大新制明年上路 5月報稅基本生活費、免稅額調高",
-      "link": "https://www.cna.com.tw/news/afe/202612240133.aspx",
-      "publishedAt": 1798089949000,
+      "headline": "好市多870筆會員個資外洩 已通知受影響會員全力保障權益",
+      "link": "https://www.cna.com.tw/news/ahel/202612240257.aspx",
+      "publishedAt": 1798104436000,
       "source": "中央通訊社",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "11月製造業測驗點回升 台經院點出3大轉折明年下半年添變數",
-      "link": "https://www.cna.com.tw/news/afe/202612240122.aspx",
-      "publishedAt": 1798088966000,
+      "headline": "財部：統籌稅款收入優於預期 明年地方紅包上看1300億元",
+      "link": "https://www.cna.com.tw/news/afe/202612240254.aspx",
+      "publishedAt": 1798104190000,
       "source": "中央通訊社",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "AI禁令收緊台鏈走向分歧！台積電先進製程與散熱廠迎轉單紅利？",
-      "link": "https://news.cnyes.com/news/id/6703779",
-      "publishedAt": 1798088814000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "ETF"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "川習達成協議帶動輝達漲4%？財經名嘴另提一原因、點名OpenAI",
-      "link": "https://news.cnyes.com/news/id/6703641",
-      "publishedAt": 1798088403000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "過年前多領1萬大紅包 普發現金1/26首批入帳、5管道一次看",
-      "link": "https://www.cna.com.tw/news/ahel/202612240118.aspx",
-      "publishedAt": 1798088355000,
+      "headline": "東森國際前3季每股賺近1元 明年加速AI轉型",
+      "link": "https://www.cna.com.tw/news/afe/202612240250.aspx",
+      "publishedAt": 1798103521000,
       "source": "中央通訊社",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "〈焦點股〉可成庫藏股發威 漲逾半根停板填息達陣",
-      "link": "https://news.cnyes.com/news/id/6703771",
-      "publishedAt": 1798088196000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "DeepSeek招人 年薪開到人民幣1,000萬",
-      "link": "https://news.cnyes.com/news/id/6703459",
-      "publishedAt": 1798087348000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "大陸政經"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "66歲波拉德 聯合國史上首位女領導人",
-      "link": "https://news.cnyes.com/news/id/6703456",
-      "publishedAt": 1798086659000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "反對開源AI模型！孫正義憂無人擔責：G20應盡速立法監管 2040年ASI與機器人佔全球GDP兩成",
-      "link": "https://news.cnyes.com/news/id/6703691",
-      "publishedAt": 1798086604000,
+      "headline": "外資撤資創紀錄 越南股市遭遇連四年賣壓",
+      "link": "https://news.cnyes.com/news/id/6703813",
+      "publishedAt": 1798103404000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "歐亞股"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "電廠轉供資料中心大戶 美國最大電網警告：明年6,700萬人面臨斷電風險",
-      "link": "https://news.cnyes.com/news/id/6703429",
-      "publishedAt": 1798086228000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "美中貿易休戰晶片戰未歇 學者：AI供應鏈迎合規新挑戰",
-      "link": "https://www.cna.com.tw/news/afe/202612240103.aspx",
-      "publishedAt": 1798086043000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "微星品牌價值達2.26億美元年增4% 連3年成長穩居台灣第16大國際品牌",
-      "link": "https://news.cnyes.com/news/id/6703740",
-      "publishedAt": 1798085577000,
+      "headline": "士紙持續推進資產活化 兩大旅館資產開發案明年試營運將挹注現金流",
+      "link": "https://news.cnyes.com/news/id/6704024",
+      "publishedAt": 1798103296000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "鉅亨速報 - Factset 最新調查：京元電子(2449-TW)目標價調降至300元，幅度約4.76%",
-      "link": "https://news.cnyes.com/news/id/6703739",
-      "publishedAt": 1798085423000,
+      "headline": "日銀總裁稱緊盯AI發展 視為制定政策關鍵因素",
+      "link": "https://www.cna.com.tw/news/aopl/202612240235.aspx",
+      "publishedAt": 1798102588000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "台北君悅今年住房率破8成 營收將創高 明年商務吃住需求續熱",
+      "link": "https://news.cnyes.com/news/id/6703970",
+      "publishedAt": 1798101661000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "〈港股盤後〉大盤開低走高 恒指升0.46% 機器人概念與應用軟體強勢領跑",
+      "link": "https://news.cnyes.com/news/id/6703966",
+      "publishedAt": 1798101634000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "港股"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "央行人事異動 發行局長屆齡退休吳桂華升任",
+      "link": "https://www.cna.com.tw/news/afe/202612240229.aspx",
+      "publishedAt": 1798101615000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "Tesla台灣：將啟動TAD在台道路測試 預計明年首季完成",
+      "link": "https://www.cna.com.tw/news/ahel/202612240228.aspx",
+      "publishedAt": 1798101613000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "〈陸股盤後〉 中國宣布美中貿易休兵再延半年 三大指數走高",
+      "link": "https://news.cnyes.com/news/id/6703428",
+      "publishedAt": 1798101007000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "A股"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "AI資料中心建置熱潮 前11月機械及電機產品出口雙創高",
+      "link": "https://www.cna.com.tw/news/afe/202612240221.aspx",
+      "publishedAt": 1798100218000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "大同旗下群曜數位與APMIC策略合作 搶攻主權AI及智慧城市商機",
+      "link": "https://news.cnyes.com/news/id/6703949",
+      "publishedAt": 1798100076000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798111305148
+    },
+    {
+      "headline": "鉅亨速報 - Factset 最新調查：文曄(3036-TW)目標價調降至230元，幅度約3.36%",
+      "link": "https://news.cnyes.com/news/id/6703948",
+      "publishedAt": 1798099823000,
       "source": "鉅亨台股",
       "region": "TW",
       "feedRegion": "TW",
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "新台幣午盤貶1.5分 暫收33.111元",
-      "link": "https://www.cna.com.tw/news/afe/202612240095.aspx",
-      "publishedAt": 1798085066000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "最低工資調漲 foodpanda調升外送員每筆訂單基本報酬",
-      "link": "https://news.cnyes.com/news/id/6703716",
-      "publishedAt": 1798085007000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "研調：電動車成長趨緩 東元、富田與和大跨足機器人關節",
-      "link": "https://www.cna.com.tw/news/afe/202612240090.aspx",
-      "publishedAt": 1798084515000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "〈台經院看景氣〉央行對房市祭組合拳 是「精準引導軟著陸」",
-      "link": "https://news.cnyes.com/news/id/6703659",
-      "publishedAt": 1798084496000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "惠譽估2027全球GDP放緩至2.7% 逾25%產業面臨惡化 要特別小心這2個地區",
-      "link": "https://news.cnyes.com/news/id/6703671",
-      "publishedAt": 1798083888000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "逸達與Mitovera簽署ALDH2活化劑全球授權協議 可取得500萬美元簽約金",
-      "link": "https://news.cnyes.com/news/id/6703690",
-      "publishedAt": 1798083830000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "輝達、CoreWeave便宜到不能忽視？華爾街投資人看法分歧",
-      "link": "https://news.cnyes.com/news/id/6703370",
-      "publishedAt": 1798083009000,
+      "headline": "美股出現罕見「恐慌訊號」 歷史經驗預示2027年有機會大漲",
+      "link": "https://news.cnyes.com/news/id/6703812",
+      "publishedAt": 1798099804000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     },
     {
-      "headline": "台灣PCB第3季產值年增4成 全年估破1.2兆創新高",
-      "link": "https://www.cna.com.tw/news/afe/202612240064.aspx",
-      "publishedAt": 1798082120000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "物價上漲民眾壓力巨大 耶誕季歐洲人捂緊錢包",
-      "link": "https://news.cnyes.com/news/id/6703442",
-      "publishedAt": 1798081908000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "台積電盤中漲55元 台股站上38000點",
-      "link": "https://www.cna.com.tw/news/afe/202612240058.aspx",
-      "publishedAt": 1798081388000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "SK海力士宣布2027年投資100億美元 布局AI與半導體",
-      "link": "https://www.cna.com.tw/news/aopl/202612240056.aspx",
-      "publishedAt": 1798081323000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "美強迫勞動清單納台灣3產業 經部：非貿易禁令不具扣貨加稅強制力",
-      "link": "https://www.cna.com.tw/news/afe/202612240054.aspx",
-      "publishedAt": 1798081259000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "美銀每季多燒2億美元防AI網攻 執行長首曝具體帳單：每花3美元1美元自保",
-      "link": "https://news.cnyes.com/news/id/6703614",
-      "publishedAt": 1798081215000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "〈台經院看景氣〉11月服務業營業氣候跌至1年來低點 證券業較悲觀",
-      "link": "https://news.cnyes.com/news/id/6703630",
-      "publishedAt": 1798080682000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "烏克蘭襲擊煉油廠 俄羅斯今年油氣收入估降至六年低點",
-      "link": "https://news.cnyes.com/news/id/6703440",
-      "publishedAt": 1798080120000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "韓分析師：AI邁向物理AI階段 記憶體需求將爆炸式成長",
-      "link": "https://news.cnyes.com/news/id/6703613",
-      "publishedAt": 1798080008000,
+      "headline": "許家印「最偉大作品」海花島易主 海南國資海墾集團牽頭百億接盤",
+      "link": "https://news.cnyes.com/news/id/6703877",
+      "publishedAt": 1798098603000,
       "source": "鉅亨頭條",
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [
         "歐亞股"
       ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "網銀簡訊OTP退場 來毅數位看金融業迎來重塑數位信任架構的轉捩點",
-      "link": "https://news.cnyes.com/news/id/6703559",
-      "publishedAt": 1798079222000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
-    },
-    {
-      "headline": "〈焦點股〉博晟愛膝康進軍美國市場 跳空漲停",
-      "link": "https://news.cnyes.com/news/id/6703611",
-      "publishedAt": 1798078875000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798093471195
+      "fetchedAt": 1798111305148
     }
   ],
   "failedSources": [],
