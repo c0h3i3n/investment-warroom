@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T22:49:43.261Z",
-  "expiresAt": "2026-12-23T23:34:43.261Z",
-  "status": "warning",
+  "checkedAt": "2026-12-24T00:47:29.034Z",
+  "expiresAt": "2026-12-24T01:32:29.034Z",
+  "status": "pending",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 187,
+    "pass": 186,
     "skip": 0,
-    "pending": 0,
-    "warning": 2
+    "pending": 3,
+    "warning": 0
   },
   "checks": [
     {
@@ -803,8 +803,9 @@
     },
     {
       "id": "sessions:ANET:post",
-      "status": "pass",
-      "message": "ANET 盤後報價類型、時間與時段邊界"
+      "status": "pending",
+      "message": "ANET 盤後報價類型、時間與時段邊界",
+      "occurrences": 1
     },
     {
       "id": "sessions:ANET:baseline",
@@ -975,10 +976,10 @@
     },
     {
       "id": "night:tx",
-      "status": "warning",
+      "status": "pending",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-24",
-      "occurrences": 2
+      "occurrences": 1
     },
     {
       "id": "news:feeds",
@@ -987,10 +988,10 @@
     },
     {
       "id": "technical:0050.TW",
-      "status": "warning",
+      "status": "pending",
       "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 資料或計算待確認",
       "session": "2026-12-23",
-      "occurrences": 2
+      "occurrences": 1
     },
     {
       "id": "technical:2330.TW",
