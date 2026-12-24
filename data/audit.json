@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T18:39:39.790Z",
-  "expiresAt": "2026-12-24T19:24:39.790Z",
+  "checkedAt": "2026-12-24T20:13:22.404Z",
+  "expiresAt": "2026-12-24T20:58:22.404Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -40,9 +40,9 @@
     ]
   },
   "counts": {
-    "pass": 184,
+    "pass": 185,
     "skip": 0,
-    "pending": 5,
+    "pending": 4,
     "warning": 0
   },
   "checks": [
@@ -339,7 +339,7 @@
     {
       "id": "quote:^GSPC:time",
       "status": "pass",
-      "message": "^GSPC 來源時間 2026-12-24T18:20:01.000Z／交易日檢查"
+      "message": "^GSPC 來源時間 2026-12-24T18:41:06.000Z／交易日檢查"
     },
     {
       "id": "quote:^GSPC:change",
@@ -349,7 +349,7 @@
     {
       "id": "quote:^IXIC:time",
       "status": "pass",
-      "message": "^IXIC 來源時間 2026-12-24T18:35:38.000Z／交易日檢查"
+      "message": "^IXIC 來源時間 2026-12-24T19:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^IXIC:change",
@@ -359,7 +359,7 @@
     {
       "id": "quote:^SOX:time",
       "status": "pass",
-      "message": "^SOX 來源時間 2026-12-24T18:35:43.000Z／交易日檢查"
+      "message": "^SOX 來源時間 2026-12-24T19:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^SOX:change",
@@ -463,9 +463,8 @@
     },
     {
       "id": "sessions:TSM:compare",
-      "status": "pending",
-      "message": "TSM 同來源時間：自選股 348.84／正常盤 348.11",
-      "occurrences": 1
+      "status": "pass",
+      "message": "TSM 同來源時間：自選股 348.11／正常盤 348.11"
     },
     {
       "id": "sessions:TSM:previous-close",
@@ -804,8 +803,9 @@
     },
     {
       "id": "sessions:ANET:post",
-      "status": "pass",
-      "message": "ANET 盤後報價類型、時間與時段邊界"
+      "status": "pending",
+      "message": "ANET 盤後報價類型、時間與時段邊界",
+      "occurrences": 1
     },
     {
       "id": "sessions:ANET:baseline",
@@ -814,9 +814,8 @@
     },
     {
       "id": "sessions:ANET:compare",
-      "status": "pending",
-      "message": "ANET 同來源時間：自選股 234.38／正常盤 234.54",
-      "occurrences": 1
+      "status": "pass",
+      "message": "ANET 同來源時間：自選股 234.54／正常盤 234.54"
     },
     {
       "id": "sessions:ANET:previous-close",
@@ -850,9 +849,8 @@
     },
     {
       "id": "sessions:VRT:compare",
-      "status": "pending",
-      "message": "VRT 同來源時間：自選股 186.09／正常盤 185.55",
-      "occurrences": 1
+      "status": "pass",
+      "message": "VRT 同來源時間：自選股 185.55／正常盤 185.55"
     },
     {
       "id": "sessions:VRT:previous-close",
@@ -917,12 +915,12 @@
     {
       "id": "sessions:ORCL:baseline",
       "status": "pass",
-      "message": "ORCL 盤後基準應為正常盤 119.9，實際 119.9"
+      "message": "ORCL 盤後基準應為正常盤 120.04，實際 120.04"
     },
     {
       "id": "sessions:ORCL:compare",
       "status": "pass",
-      "message": "ORCL 同來源時間：自選股 119.9／正常盤 119.9"
+      "message": "ORCL 同來源時間：自選股 120.04／正常盤 120.04"
     },
     {
       "id": "sessions:ORCL:previous-close",
@@ -946,8 +944,9 @@
     },
     {
       "id": "sessions:PLTR:post",
-      "status": "pass",
-      "message": "PLTR 盤後報價類型、時間與時段邊界"
+      "status": "pending",
+      "message": "PLTR 盤後報價類型、時間與時段邊界",
+      "occurrences": 1
     },
     {
       "id": "sessions:PLTR:baseline",
