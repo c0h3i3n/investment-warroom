@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T03:02:48.327Z",
-  "expiresAt": "2026-12-24T03:47:48.327Z",
+  "checkedAt": "2026-12-24T03:11:14.820Z",
+  "expiresAt": "2026-12-24T03:56:14.820Z",
   "status": "warning",
   "scope": {
     "quotes": [
@@ -69,7 +69,7 @@
     {
       "id": "quote:0050.TW:time",
       "status": "pass",
-      "message": "0050.TW 來源時間 2026-12-24T03:01:39.000Z／交易日檢查"
+      "message": "0050.TW 來源時間 2026-12-24T03:09:49.000Z／交易日檢查"
     },
     {
       "id": "quote:0050.TW:change",
@@ -79,7 +79,7 @@
     {
       "id": "quote:2330.TW:time",
       "status": "pass",
-      "message": "2330.TW 來源時間 2026-12-24T03:01:13.000Z／交易日檢查"
+      "message": "2330.TW 來源時間 2026-12-24T03:07:37.000Z／交易日檢查"
     },
     {
       "id": "quote:2330.TW:change",
@@ -89,7 +89,7 @@
     {
       "id": "quote:00679B.TW:time",
       "status": "pass",
-      "message": "00679B.TW 來源時間 2026-12-24T03:00:31.000Z／交易日檢查"
+      "message": "00679B.TW 來源時間 2026-12-24T03:10:01.000Z／交易日檢查"
     },
     {
       "id": "quote:00679B.TW:change",
@@ -99,7 +99,7 @@
     {
       "id": "quote:00878.TW:time",
       "status": "pass",
-      "message": "00878.TW 來源時間 2026-12-24T03:01:19.000Z／交易日檢查"
+      "message": "00878.TW 來源時間 2026-12-24T03:08:53.000Z／交易日檢查"
     },
     {
       "id": "quote:00878.TW:change",
@@ -109,7 +109,7 @@
     {
       "id": "quote:00929.TW:time",
       "status": "pass",
-      "message": "00929.TW 來源時間 2026-12-24T02:59:39.000Z／交易日檢查"
+      "message": "00929.TW 來源時間 2026-12-24T03:09:09.000Z／交易日檢查"
     },
     {
       "id": "quote:00929.TW:change",
@@ -119,7 +119,7 @@
     {
       "id": "quote:00933B.TW:time",
       "status": "pass",
-      "message": "00933B.TW 來源時間 2026-12-24T03:01:52.000Z／交易日檢查"
+      "message": "00933B.TW 來源時間 2026-12-24T03:09:59.000Z／交易日檢查"
     },
     {
       "id": "quote:00933B.TW:change",
@@ -129,7 +129,7 @@
     {
       "id": "quote:00937B.TW:time",
       "status": "pass",
-      "message": "00937B.TW 來源時間 2026-12-24T02:59:26.000Z／交易日檢查"
+      "message": "00937B.TW 來源時間 2026-12-24T03:09:12.000Z／交易日檢查"
     },
     {
       "id": "quote:00937B.TW:change",
@@ -139,7 +139,7 @@
     {
       "id": "quote:009800.TW:time",
       "status": "pass",
-      "message": "009800.TW 來源時間 2026-12-24T02:59:00.000Z／交易日檢查"
+      "message": "009800.TW 來源時間 2026-12-24T03:07:40.000Z／交易日檢查"
     },
     {
       "id": "quote:009800.TW:change",
@@ -319,7 +319,7 @@
     {
       "id": "quote:^TWII:time",
       "status": "pass",
-      "message": "^TWII 來源時間 2026-12-24T03:02:00.000Z／交易日檢查"
+      "message": "^TWII 來源時間 2026-12-24T03:10:25.000Z／交易日檢查"
     },
     {
       "id": "quote:^TWII:change",
@@ -329,7 +329,7 @@
     {
       "id": "quote:^TWOII:time",
       "status": "pass",
-      "message": "^TWOII 來源時間 2026-12-24T03:02:00.000Z／交易日檢查"
+      "message": "^TWOII 來源時間 2026-12-24T03:10:20.000Z／交易日檢查"
     },
     {
       "id": "quote:^TWOII:change",
@@ -978,7 +978,7 @@
       "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-24",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "id": "news:feeds",
@@ -990,7 +990,7 @@
       "status": "warning",
       "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 資料或計算待確認",
       "session": "2026-12-23",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "id": "technical:2330.TW",
