@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-24T18:39:00.063740+00:00",
-  "generatedAt": "2026-12-24T18:39:00.063740+00:00",
+  "timestamp": "2026-12-24T23:25:18.189802+00:00",
+  "generatedAt": "2026-12-24T23:25:18.189802+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-25",
-    "attemptedAt": 1798137538972,
+    "attemptedAt": 1798154717233,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,18 +121,18 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1798137538972,
+        "checkedAt": 1798154717233,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1798137538972,
+        "checkedAt": 1798154717233,
         "error": null
       },
       "futures": {
-        "ok": true,
+        "ok": false,
         "checkedAt": 1798137538972,
-        "error": null
+        "error": "Official source HTTP 403"
       }
     },
     "preload": {
@@ -179,7 +179,7 @@
       "price": 7430.93,
       "change": 52.49,
       "changePct": 0.71,
-      "asOf": "2026-12-24T18:20:01+00:00",
+      "asOf": "2026-12-24T18:41:06+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -192,7 +192,7 @@
       "price": 25187.15,
       "change": 158.19,
       "changePct": 0.63,
-      "asOf": "2026-12-24T18:38:58+00:00",
+      "asOf": "2026-12-24T19:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -205,7 +205,7 @@
       "price": 9743.253,
       "change": -88.01,
       "changePct": -0.9,
-      "asOf": "2026-12-24T18:38:56+00:00",
+      "asOf": "2026-12-24T19:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }
