@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T02:55:02.733Z",
-  "expiresAt": "2026-12-25T03:40:02.733Z",
+  "checkedAt": "2026-12-25T05:46:29.648Z",
+  "expiresAt": "2026-12-25T06:31:29.648Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -340,7 +340,7 @@
     {
       "id": "quote:^GSPC:time",
       "status": "pass",
-      "message": "^GSPC 來源時間 2026-12-24T18:41:06.000Z／交易日檢查"
+      "message": "^GSPC 來源時間 2026-12-24T21:00:00.000Z／交易日檢查"
     },
     {
       "id": "quote:^GSPC:change",
