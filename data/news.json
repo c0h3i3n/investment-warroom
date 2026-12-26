@@ -1,10 +1,120 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T05:39:56.411Z",
-  "checkedAt": 1798263596411,
+  "generatedAt": "2026-12-26T12:50:48.721Z",
+  "checkedAt": 1798289448721,
   "data": [
     {
-      "headline": "芬蘭一周兩度通報俄軍涉侵犯領空！斯圖布：無蓄意證據、北約表態力挺",
+      "headline": "外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點",
+      "link": "https://news.cnyes.com/news/id/6705440",
+      "publishedAt": 1798287003000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "倉頡輸入法發明人朱邦復辭世 享壽89歲",
+      "link": "https://www.cna.com.tw/news/ait/202612260140.aspx",
+      "publishedAt": 1798283462000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "南韓海關遭AI網攻！86萬人個資恐外洩、含護照號碼與申報資料",
+      "link": "https://news.cnyes.com/news/id/6705523",
+      "publishedAt": 1798283403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元",
+      "link": "https://news.cnyes.com/news/id/6705371",
+      "publishedAt": 1798279804000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "晶豪科資訊系統遭駭 已採取必要防護及風險控管措施",
+      "link": "https://www.cna.com.tw/news/afe/202612260127.aspx",
+      "publishedAt": 1798279414000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "中油：12/28起汽柴油價格不調整 累計吸收385億元",
+      "link": "https://www.cna.com.tw/news/ahel/202612260116.aspx",
+      "publishedAt": 1798276390000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+      "link": "https://news.cnyes.com/news/id/6705370",
+      "publishedAt": 1798276207000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "雄獅系統遭異常存取 已更新防護機制",
+      "link": "https://www.cna.com.tw/news/afe/202612260078.aspx",
+      "publishedAt": 1798268506000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "工業富聯鄭弘孟：2027年聚焦「3S」策略 強化四大核心競爭力",
+      "link": "https://news.cnyes.com/news/id/6705393",
+      "publishedAt": 1798266605000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "打造主權基金強化經濟安全 專家建議：300億國家自有資本起步",
+      "link": "https://www.cna.com.tw/news/afe/202612260072.aspx",
+      "publishedAt": 1798266393000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "芬蘭一周兩度通報俄軍涉侵犯領空！斯圖布：無蓄意證據 北約表態力挺",
       "link": "https://news.cnyes.com/news/id/6705342",
       "publishedAt": 1798261803000,
       "source": "鉅亨頭條",
@@ -13,7 +123,17 @@
       "categories": [
         "國際政經"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
+    },
+    {
+      "headline": "金價今年重挫後可望明年回升 華爾街預估漲2成",
+      "link": "https://www.cna.com.tw/news/afe/202612260057.aspx",
+      "publishedAt": 1798261680000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "國家隊成形！無人機產值3年翻4倍 龔明鑫揭5年砸逾440億元採購5萬架",
@@ -25,7 +145,7 @@
       "categories": [
         "台灣政經"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "〈熱門股〉機器人點火+投信作帳 上銀2周飆漲逾3成創5年半新高",
@@ -37,7 +157,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "孫正義看好AI革命！估2040年產業規模達46兆美元、未來14年成長50倍",
@@ -49,7 +169,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "非約定轉帳OTP退場倒數 公股銀推生物辨識、搖一搖強化資安",
@@ -59,7 +179,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "2026台股ETF績效排行榜 半導體主題型包辦前5名",
@@ -69,7 +189,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "川普擬簽新法收緊晶片出口 中國商務部：嚴重破壞國際經貿秩序",
@@ -79,7 +199,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
@@ -91,7 +211,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "2026台灣五大消費趨勢 網家：高階3C產品需求成長",
@@ -103,7 +223,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
@@ -115,7 +235,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "4大投顧高層展望2027年台股：慢牛走勢 5萬點不是夢",
@@ -125,7 +245,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "主管、員工認知兩樣情 研究揭多數Z世代批AI反增工作難度",
@@ -135,7 +255,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Coinbase Global Inc - Class A(COIN-US)EPS預估上修至-0.23元，預估目標價為151.00元",
@@ -147,7 +267,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：Anthropic, PBC Class A(ANT-US)EPS預估下修至0.28元，預估目標價為150.00元",
@@ -159,7 +279,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "台灣大尾牙登場 蔡明忠再喊年營收拚兆元",
@@ -169,7 +289,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "大樂透第115117期 頭獎槓龜",
@@ -179,7 +299,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "今彩539第115311期 頭獎槓龜",
@@ -189,7 +309,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
@@ -201,7 +321,7 @@
       "categories": [
         "台股新聞"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "大樂透第115117期開獎",
@@ -211,7 +331,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "戰爭推升燃料成本 能源進口國今年多付6800億美元",
@@ -221,7 +341,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "今彩539第115311期開獎",
@@ -231,7 +351,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：天狼星XM控股SIRI-US的目標價調升至36元，幅度約4.35%",
@@ -243,7 +363,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：安可AMKR-US的目標價調降至59.5元，幅度約5.56%",
@@ -255,7 +375,7 @@
       "categories": [
         "美股預估"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "龔明鑫：不擔心AI短期風雨 有廠商預定2030年後土地",
@@ -265,7 +385,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "資誠高層與黃仁勳在台上共飲威士忌 引發審計疑慮",
@@ -275,7 +395,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "中國半導體設備進口額創新高！蝕刻與薄膜沉積採購增、曝光機反降",
@@ -287,7 +407,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "日本5年砸754億開發深海稀土 力拚2031年度商業化",
@@ -297,7 +417,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     },
     {
       "headline": "中國獵取台灣晶片技術 紐時揭間諜、人頭公司與走私手法",
@@ -319,133 +439,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "美中延長貿易休戰 亞股收盤互有漲跌",
-      "link": "https://www.cna.com.tw/news/afe/202612250165.aspx",
-      "publishedAt": 1798188150000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "記憶體價格反轉？NAND Flash高點崩跌59%、DDR5跌了18%",
-      "link": "https://news.cnyes.com/news/id/6704636",
-      "publishedAt": 1798182603000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "耶誕節交投清淡 日股微幅收跌",
-      "link": "https://www.cna.com.tw/news/afe/202612250132.aspx",
-      "publishedAt": 1798182259000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "美國《MATCH法案》引爆盟友反彈！歐洲痛批霸權行徑、日本半導體業恐遭中美夾擊",
-      "link": "https://news.cnyes.com/news/id/6704679",
-      "publishedAt": 1798179003000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "歐亞股"
-      ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "〈熱門股〉台泥再祭4.3萬張庫藏股護盤 股價帶量收復月線",
-      "link": "https://news.cnyes.com/news/id/6704838",
-      "publishedAt": 1798178863000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "美國晶片出口管制趨嚴 台廠帳上庫存與資金壓力漸增",
-      "link": "https://www.cna.com.tw/news/afe/202612250074.aspx",
-      "publishedAt": 1798172052000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "〈ESG狂潮〉普惠金融再進化！臺企銀全行配備友善輔具包+失智友善 邀身障聯盟檢視",
-      "link": "https://news.cnyes.com/news/id/6704802",
-      "publishedAt": 1798172051000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：來億-KY(6890-TW)EPS預估下修至10.7元，預估目標價為170元",
-      "link": "https://news.cnyes.com/news/id/6704804",
-      "publishedAt": 1798171832000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：全新(2455-TW)目標價調降至431元，幅度約6.41%",
-      "link": "https://news.cnyes.com/news/id/6704803",
-      "publishedAt": 1798171824000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "環球晶明年展望超預期、外銷訂單連22紅、台灣11月失業率3.31% 本周大事回顧",
-      "link": "https://news.cnyes.com/news/id/6704416",
-      "publishedAt": 1798171803000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798263596411
-    },
-    {
-      "headline": "華爾街押注聯準會2027年利率走向分歧擴大！最鷹派與最鴿派預測差125個基點",
-      "link": "https://news.cnyes.com/news/id/6704637",
-      "publishedAt": 1798170603000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1798263596411
+      "fetchedAt": 1798289448721
     }
   ],
   "failedSources": [],
