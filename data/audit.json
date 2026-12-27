@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-27T20:56:52.778Z",
-  "expiresAt": "2026-12-27T21:41:52.778Z",
-  "status": "warning",
+  "checkedAt": "2026-12-27T22:08:40.824Z",
+  "expiresAt": "2026-12-27T22:53:40.824Z",
+  "status": "pending",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 186,
+    "pass": 187,
     "skip": 0,
-    "pending": 0,
-    "warning": 3
+    "pending": 2,
+    "warning": 0
   },
   "checks": [
     {
@@ -58,9 +58,8 @@
     },
     {
       "id": "calendar:futures",
-      "status": "warning",
-      "message": "期交所公告查核結果與時間",
-      "occurrences": 2
+      "status": "pass",
+      "message": "期交所公告查核結果與時間"
     },
     {
       "id": "market:response",
@@ -976,10 +975,10 @@
     },
     {
       "id": "night:tx",
-      "status": "warning",
+      "status": "pending",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-28",
-      "occurrences": 2
+      "occurrences": 1
     },
     {
       "id": "news:feeds",
@@ -988,10 +987,10 @@
     },
     {
       "id": "technical:0050.TW",
-      "status": "warning",
+      "status": "pending",
       "message": "0050.TW 日線 MA20／60、RSI、MACD、KD 資料或計算待確認",
       "session": "2026-12-24",
-      "occurrences": 2
+      "occurrences": 1
     },
     {
       "id": "technical:2330.TW",
