@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-27T20:33:45.665809+00:00",
-  "generatedAt": "2026-12-27T20:33:45.665809+00:00",
+  "timestamp": "2026-12-28T00:55:31.866088+00:00",
+  "generatedAt": "2026-12-28T00:55:31.866088+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-28",
-    "attemptedAt": 1798403623985,
+    "attemptedAt": 1798419330841,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,18 +121,18 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1798403623985,
+        "checkedAt": 1798419330841,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1798403623985,
+        "checkedAt": 1798419330841,
         "error": null
       },
       "futures": {
-        "ok": false,
-        "checkedAt": 1798137538972,
-        "error": "Official source HTTP 403"
+        "ok": true,
+        "checkedAt": 1798419330841,
+        "error": null
       }
     },
     "preload": {
@@ -150,8 +150,8 @@
       "price": 89.25,
       "change": 2.2,
       "changePct": 2.53,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:01+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -160,8 +160,8 @@
       "price": 2120.0,
       "change": 55.0,
       "changePct": 2.66,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:06+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -170,8 +170,8 @@
       "price": 26.29,
       "change": 0.02,
       "changePct": 0.08,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:01+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -180,8 +180,8 @@
       "price": 27.71,
       "change": 0.26,
       "changePct": 0.95,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:02+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -190,8 +190,8 @@
       "price": 23.08,
       "change": 0.19,
       "changePct": 0.83,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:07+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -200,8 +200,8 @@
       "price": 15.68,
       "change": 0.02,
       "changePct": 0.13,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:25+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -210,8 +210,8 @@
       "price": 14.27,
       "change": 0.02,
       "changePct": 0.14,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:25+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -220,8 +220,8 @@
       "price": 12.82,
       "change": 0.18,
       "changePct": 1.42,
-      "asOf": "2026-12-24T06:30:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-24T05:30:15+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {

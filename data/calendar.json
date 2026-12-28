@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2026-12-28",
-  "attemptedAt": 1798403623985,
+  "attemptedAt": 1798419330841,
   "annual": {
     "year": 2026,
     "closed": [
@@ -118,18 +118,18 @@
   "checks": {
     "annual": {
       "ok": true,
-      "checkedAt": 1798403623985,
+      "checkedAt": 1798419330841,
       "error": null
     },
     "notices": {
       "ok": true,
-      "checkedAt": 1798403623985,
+      "checkedAt": 1798419330841,
       "error": null
     },
     "futures": {
-      "ok": false,
-      "checkedAt": 1798137538972,
-      "error": "Official source HTTP 403"
+      "ok": true,
+      "checkedAt": 1798419330841,
+      "error": null
     }
   },
   "preload": {
