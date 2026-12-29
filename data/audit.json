@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T22:52:39.637Z",
-  "expiresAt": "2026-12-29T23:37:39.637Z",
+  "checkedAt": "2026-12-29T23:47:53.931Z",
+  "expiresAt": "2026-12-30T00:32:53.931Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -40,9 +40,9 @@
     ]
   },
   "counts": {
-    "pass": 166,
+    "pass": 186,
     "skip": 0,
-    "pending": 5,
+    "pending": 3,
     "warning": 0
   },
   "checks": [
@@ -403,9 +403,38 @@
     },
     {
       "id": "sessions:NVDA",
-      "status": "pending",
-      "message": "NVDA 資料取得失敗，重試後仍無法驗證",
-      "occurrences": 1
+      "status": "pass",
+      "message": "NVDA 三時段交易日與資料取得時間"
+    },
+    {
+      "id": "sessions:NVDA:pre",
+      "status": "pass",
+      "message": "NVDA 盤前報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:NVDA:regular",
+      "status": "pass",
+      "message": "NVDA 盤中報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:NVDA:post",
+      "status": "pass",
+      "message": "NVDA 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:NVDA:baseline",
+      "status": "pass",
+      "message": "NVDA 盤後基準應為正常盤 140.11，實際 140.11"
+    },
+    {
+      "id": "sessions:NVDA:compare",
+      "status": "pass",
+      "message": "NVDA 同來源時間：自選股 140.11／正常盤 140.11"
+    },
+    {
+      "id": "sessions:NVDA:previous-close",
+      "status": "pass",
+      "message": "NVDA 盤前及正常盤漲跌基準應為前收 141.85"
     },
     {
       "id": "sessions:TSM",
@@ -479,9 +508,38 @@
     },
     {
       "id": "sessions:MSFT",
-      "status": "pending",
-      "message": "MSFT 資料取得失敗，重試後仍無法驗證",
-      "occurrences": 1
+      "status": "pass",
+      "message": "MSFT 三時段交易日與資料取得時間"
+    },
+    {
+      "id": "sessions:MSFT:pre",
+      "status": "pass",
+      "message": "MSFT 盤前報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:MSFT:regular",
+      "status": "pass",
+      "message": "MSFT 盤中報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:MSFT:post",
+      "status": "pass",
+      "message": "MSFT 盤後報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:MSFT:baseline",
+      "status": "pass",
+      "message": "MSFT 盤後基準應為正常盤 461.84，實際 461.84"
+    },
+    {
+      "id": "sessions:MSFT:compare",
+      "status": "pass",
+      "message": "MSFT 同來源時間：自選股 461.84／正常盤 461.84"
+    },
+    {
+      "id": "sessions:MSFT:previous-close",
+      "status": "pass",
+      "message": "MSFT 盤前及正常盤漲跌基準應為前收 463.73"
     },
     {
       "id": "sessions:GOOGL",
@@ -745,9 +803,8 @@
     },
     {
       "id": "sessions:ANET:post",
-      "status": "pending",
-      "message": "ANET 盤後報價類型、時間與時段邊界",
-      "occurrences": 1
+      "status": "pass",
+      "message": "ANET 盤後報價類型、時間與時段邊界"
     },
     {
       "id": "sessions:ANET:baseline",
@@ -781,8 +838,9 @@
     },
     {
       "id": "sessions:VRT:post",
-      "status": "pass",
-      "message": "VRT 盤後報價類型、時間與時段邊界"
+      "status": "pending",
+      "message": "VRT 盤後報價類型、時間與時段邊界",
+      "occurrences": 1
     },
     {
       "id": "sessions:VRT:baseline",
@@ -801,9 +859,39 @@
     },
     {
       "id": "sessions:ASML",
+      "status": "pass",
+      "message": "ASML 三時段交易日與資料取得時間"
+    },
+    {
+      "id": "sessions:ASML:pre",
+      "status": "pass",
+      "message": "ASML 盤前報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:ASML:regular",
+      "status": "pass",
+      "message": "ASML 盤中報價類型、時間與時段邊界"
+    },
+    {
+      "id": "sessions:ASML:post",
       "status": "pending",
-      "message": "ASML 資料取得失敗，重試後仍無法驗證",
+      "message": "ASML 盤後報價類型、時間與時段邊界",
       "occurrences": 1
+    },
+    {
+      "id": "sessions:ASML:baseline",
+      "status": "pass",
+      "message": "ASML 盤後基準應為正常盤 1375.28，實際 1375.28"
+    },
+    {
+      "id": "sessions:ASML:compare",
+      "status": "pass",
+      "message": "ASML 同來源時間：自選股 1375.28／正常盤 1375.28"
+    },
+    {
+      "id": "sessions:ASML:previous-close",
+      "status": "pass",
+      "message": "ASML 盤前及正常盤漲跌基準應為前收 1402.11"
     },
     {
       "id": "sessions:ORCL",
