@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T04:35:01.403Z",
-  "expiresAt": "2026-12-29T05:20:01.403Z",
-  "status": "pending",
+  "checkedAt": "2026-12-29T04:36:14.740Z",
+  "expiresAt": "2026-12-29T05:21:14.740Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 188,
     "skip": 0,
-    "pending": 1,
-    "warning": 0
+    "pending": 0,
+    "warning": 1
   },
   "checks": [
     {
@@ -119,7 +119,7 @@
     {
       "id": "quote:00933B.TW:time",
       "status": "pass",
-      "message": "00933B.TW 來源時間 2026-12-29T04:30:04.000Z／交易日檢查"
+      "message": "00933B.TW 來源時間 2026-12-29T04:34:04.000Z／交易日檢查"
     },
     {
       "id": "quote:00933B.TW:change",
@@ -139,7 +139,7 @@
     {
       "id": "quote:009800.TW:time",
       "status": "pass",
-      "message": "009800.TW 來源時間 2026-12-29T04:30:04.000Z／交易日檢查"
+      "message": "009800.TW 來源時間 2026-12-29T04:34:04.000Z／交易日檢查"
     },
     {
       "id": "quote:009800.TW:change",
@@ -975,10 +975,10 @@
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-29",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
