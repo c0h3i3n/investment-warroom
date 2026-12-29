@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T02:18:02.213Z",
-  "expiresAt": "2026-12-29T03:03:02.213Z",
-  "status": "pending",
+  "checkedAt": "2026-12-29T02:21:07.600Z",
+  "expiresAt": "2026-12-29T03:06:07.600Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 188,
+    "pass": 186,
     "skip": 0,
     "pending": 1,
-    "warning": 0
+    "warning": 1
   },
   "checks": [
     {
@@ -77,14 +77,10 @@
       "message": "0050.TW 漲跌金額與百分比驗算"
     },
     {
-      "id": "quote:2330.TW:time",
-      "status": "pass",
-      "message": "2330.TW 來源時間 2026-12-29T02:11:40.000Z／交易日檢查"
-    },
-    {
-      "id": "quote:2330.TW:change",
-      "status": "pass",
-      "message": "2330.TW 漲跌金額與百分比驗算"
+      "id": "quote:2330.TW",
+      "status": "pending",
+      "message": "2330.TW 報價缺失、重複或格式無效",
+      "occurrences": 1
     },
     {
       "id": "quote:00679B.TW:time",
@@ -975,10 +971,10 @@
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-29",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
