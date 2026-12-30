@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T23:47:53.931Z",
-  "expiresAt": "2026-12-30T00:32:53.931Z",
-  "status": "pending",
+  "checkedAt": "2026-12-30T00:25:11.211Z",
+  "expiresAt": "2026-12-30T01:10:11.211Z",
+  "status": "warning",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -40,10 +40,10 @@
     ]
   },
   "counts": {
-    "pass": 186,
+    "pass": 187,
     "skip": 0,
-    "pending": 3,
-    "warning": 0
+    "pending": 0,
+    "warning": 2
   },
   "checks": [
     {
@@ -838,9 +838,8 @@
     },
     {
       "id": "sessions:VRT:post",
-      "status": "pending",
-      "message": "VRT 盤後報價類型、時間與時段邊界",
-      "occurrences": 1
+      "status": "pass",
+      "message": "VRT 盤後報價類型、時間與時段邊界"
     },
     {
       "id": "sessions:VRT:baseline",
@@ -874,9 +873,9 @@
     },
     {
       "id": "sessions:ASML:post",
-      "status": "pending",
+      "status": "warning",
       "message": "ASML 盤後報價類型、時間與時段邊界",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "sessions:ASML:baseline",
@@ -977,10 +976,10 @@
     },
     {
       "id": "night:tx",
-      "status": "pending",
+      "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2026-12-30",
-      "occurrences": 1
+      "occurrences": 2
     },
     {
       "id": "news:feeds",
