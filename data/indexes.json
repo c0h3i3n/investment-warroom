@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-29T18:43:50.874901+00:00",
-  "generatedAt": "2026-12-29T18:43:50.874901+00:00",
+  "timestamp": "2026-12-30T00:24:42.765372+00:00",
+  "generatedAt": "2026-12-30T00:24:42.765372+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-30",
-    "attemptedAt": 1798569828450,
+    "attemptedAt": 1798590280339,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,17 +121,17 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1798569828450,
+        "checkedAt": 1798590280339,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1798569828450,
+        "checkedAt": 1798590280339,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1798569828450,
+        "checkedAt": 1798590280339,
         "error": null
       }
     },
@@ -153,8 +153,8 @@
       "price": 38774.44,
       "change": 904.1,
       "changePct": 2.39,
-      "asOf": "2026-12-29T05:33:00+00:00",
-      "source": "TWSE MIS",
+      "asOf": "2026-12-29T05:33:15+00:00",
+      "source": "Yahoo Finance",
       "priceType": "trade"
     },
     {
@@ -163,12 +163,12 @@
       "name": "OTC 櫃買指數",
       "region": "TW",
       "currency": "NT$",
-      "price": 300.75,
-      "change": 11.88,
-      "changePct": 4.11,
-      "asOf": "2026-12-29T05:33:00+00:00",
-      "source": "TWSE MIS",
-      "priceType": "trade"
+      "price": null,
+      "change": null,
+      "changePct": null,
+      "asOf": null,
+      "source": null,
+      "priceType": null
     },
     {
       "id": "spx",
@@ -176,10 +176,10 @@
       "name": "S&P 500",
       "region": "US",
       "currency": "$",
-      "price": 7378.11,
-      "change": -40.86,
-      "changePct": -0.55,
-      "asOf": "2026-12-29T18:43:50+00:00",
+      "price": 7393.4,
+      "change": -25.57,
+      "changePct": -0.34,
+      "asOf": "2026-12-29T21:36:57+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -189,10 +189,10 @@
       "name": "NASDAQ",
       "region": "US",
       "currency": "$",
-      "price": 24907.445,
-      "change": -183.19,
-      "changePct": -0.73,
-      "asOf": "2026-12-29T18:43:48+00:00",
+      "price": 24936.332,
+      "change": -154.3,
+      "changePct": -0.61,
+      "asOf": "2026-12-29T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -202,10 +202,10 @@
       "name": "費城半導體 SOX",
       "region": "US",
       "currency": "$",
-      "price": 9635.009,
-      "change": -190.07,
-      "changePct": -1.93,
-      "asOf": "2026-12-29T18:43:49+00:00",
+      "price": 9634.797,
+      "change": -190.28,
+      "changePct": -1.94,
+      "asOf": "2026-12-29T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }
