@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T21:59:43.294Z",
-  "expiresAt": "2026-12-30T22:44:43.294Z",
+  "checkedAt": "2026-12-30T23:56:32.304Z",
+  "expiresAt": "2026-12-31T00:41:32.304Z",
   "status": "pending",
   "scope": {
     "quotes": [
@@ -349,7 +349,7 @@
     {
       "id": "quote:^IXIC:time",
       "status": "pass",
-      "message": "^IXIC 來源時間 2026-12-30T21:55:44.000Z／交易日檢查"
+      "message": "^IXIC 來源時間 2026-12-30T22:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^IXIC:change",
@@ -359,7 +359,7 @@
     {
       "id": "quote:^SOX:time",
       "status": "pass",
-      "message": "^SOX 來源時間 2026-12-30T21:55:43.000Z／交易日檢查"
+      "message": "^SOX 來源時間 2026-12-30T22:15:59.000Z／交易日檢查"
     },
     {
       "id": "quote:^SOX:change",
