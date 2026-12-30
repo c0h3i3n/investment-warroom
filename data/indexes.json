@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-30T07:49:18.423172+00:00",
-  "generatedAt": "2026-12-30T07:49:18.423172+00:00",
+  "timestamp": "2026-12-30T14:45:02.361019+00:00",
+  "generatedAt": "2026-12-30T14:45:02.361019+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2026-12-30",
-    "attemptedAt": 1798616957385,
+    "attemptedAt": 1798641901055,
     "annual": {
       "year": 2026,
       "closed": [
@@ -121,17 +121,17 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1798616957385,
+        "checkedAt": 1798641901055,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1798616957385,
+        "checkedAt": 1798641901055,
         "error": null
       },
       "futures": {
         "ok": true,
-        "checkedAt": 1798616957385,
+        "checkedAt": 1798641901055,
         "error": null
       }
     },
@@ -176,10 +176,10 @@
       "name": "S&P 500",
       "region": "US",
       "currency": "$",
-      "price": 7393.4,
-      "change": -25.57,
-      "changePct": -0.34,
-      "asOf": "2026-12-29T21:36:57+00:00",
+      "price": 7398.75,
+      "change": 5.35,
+      "changePct": 0.07,
+      "asOf": "2026-12-30T14:45:02+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -189,10 +189,10 @@
       "name": "NASDAQ",
       "region": "US",
       "currency": "$",
-      "price": 24936.332,
-      "change": -154.3,
-      "changePct": -0.61,
-      "asOf": "2026-12-29T22:15:59+00:00",
+      "price": 24953.457,
+      "change": 17.12,
+      "changePct": 0.07,
+      "asOf": "2026-12-30T14:45:00+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -202,10 +202,10 @@
       "name": "費城半導體 SOX",
       "region": "US",
       "currency": "$",
-      "price": 9634.797,
-      "change": -190.28,
-      "changePct": -1.94,
-      "asOf": "2026-12-29T22:15:59+00:00",
+      "price": 9618.882,
+      "change": -15.92,
+      "changePct": -0.17,
+      "asOf": "2026-12-30T14:44:58+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }
