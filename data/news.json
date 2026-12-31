@@ -1,8 +1,434 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T02:28:52.919Z",
-  "checkedAt": 1798684132919,
+  "generatedAt": "2026-12-31T06:51:42.015Z",
+  "checkedAt": 1798699902015,
   "data": [
+    {
+      "headline": "〈港股盤後〉2026收官 恒指全年跌11.15% 封關日銅業股集體狂歡",
+      "link": "https://news.cnyes.com/news/id/6710180",
+      "publishedAt": 1798699204000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "港股"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "台達電創辦人暨榮譽董事長鄭崇華辭世 享耆壽92歲",
+      "link": "https://news.cnyes.com/news/id/6710202",
+      "publishedAt": 1798698188000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "川普簽署中國汽車禁令！至少禁至2042年 商務部可無限期延長",
+      "link": "https://news.cnyes.com/news/id/6710124",
+      "publishedAt": 1798698003000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "2026年油市劇烈震盪 2027年面臨供過於求考驗",
+      "link": "https://news.cnyes.com/news/id/6710173",
+      "publishedAt": 1798697404000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "能源"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "迎接2027年 電信三雄導入AI備戰全台跨年活動",
+      "link": "https://news.cnyes.com/news/id/6710177",
+      "publishedAt": 1798696018000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "對安全升級達初步共識 比特幣強彈突破5.1萬美元 造成空單大爆倉",
+      "link": "https://news.cnyes.com/news/id/6710154",
+      "publishedAt": 1798695679000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "幣圈"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "iPhone遭2,000個網站惡意攻擊 竊取手機保存密碼",
+      "link": "https://news.cnyes.com/news/id/6710163",
+      "publishedAt": 1798695340000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "〈焦點股〉中國光通訊模組2027報價喊漲！ 波若威、東典聯袂飆漲逾8%",
+      "link": "https://news.cnyes.com/news/id/6710162",
+      "publishedAt": 1798694888000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "台灣自製水下遙控無人載具突破千米海深 明年挑戰1500公尺",
+      "link": "https://www.cna.com.tw/news/afe/202612310118.aspx",
+      "publishedAt": 1798692640000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "AI配置模型越偏向美股該減碼？ 鉅亨買基金攜手陽明交大揭股債配置新思維",
+      "link": "https://news.cnyes.com/news/id/6710136",
+      "publishedAt": 1798692286000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "基金"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "美國元旦起對進口精煉銅課15%關稅！2028年升至30% 紐約銅價一度飆18%",
+      "link": "https://news.cnyes.com/news/id/6710123",
+      "publishedAt": 1798692133000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "原物料"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "桑德斯邀六大AI執行長赴參議院作證 罵他們一邊開發AI一邊準備末日",
+      "link": "https://news.cnyes.com/news/id/6710026",
+      "publishedAt": 1798691411000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "2013年來最差！美伊戰爭+升息打擊 2026年金價崩跌37% 劇烈震盪後走向何方？",
+      "link": "https://news.cnyes.com/news/id/6709986",
+      "publishedAt": 1798691410000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "Snap砸5億美元和解青少年成癮案 Snapchat每天限用90分鐘、夜間還要家長點頭",
+      "link": "https://news.cnyes.com/news/id/6710068",
+      "publishedAt": 1798690807000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "金正恩：2027年要更加重視發展北韓、中國關係",
+      "link": "https://news.cnyes.com/news/id/6709851",
+      "publishedAt": 1798690451000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "11月製造業景氣燈號續亮黃紅燈 台經院示警業者面臨3挑戰",
+      "link": "https://www.cna.com.tw/news/afe/202612310103.aspx",
+      "publishedAt": 1798690207000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "上看萬點！華爾街2027年標普500目標創史上最樂觀",
+      "link": "https://news.cnyes.com/news/id/6709797",
+      "publishedAt": 1798690203000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "新台幣午盤貶5分 暫收33.1元",
+      "link": "https://www.cna.com.tw/news/afe/202612310100.aspx",
+      "publishedAt": 1798689901000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "〈焦點股〉川普拍板精煉銅關稅推升銅價大漲 線纜族群急拉走揚",
+      "link": "https://news.cnyes.com/news/id/6710100",
+      "publishedAt": 1798689819000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "AI恐慌讓「末世地堡」成富豪剛需！傳祖克柏、奧特曼都有 SpaceX高層砸500萬美元買 蓋茲竟有11座！",
+      "link": "https://news.cnyes.com/news/id/6709974",
+      "publishedAt": 1798689607000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "AI狂熱退燒及升息陰影籠罩 全球股市震盪迎接2027年",
+      "link": "https://www.cna.com.tw/news/afe/202612310092.aspx",
+      "publishedAt": 1798689044000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "今年全球油市劇烈震盪！專家：2027年兩股力量陷拉鋸戰 恐再迎過剩考驗",
+      "link": "https://news.cnyes.com/news/id/6709993",
+      "publishedAt": 1798689010000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "美超微晶片走私案爆內幕 訴狀指輝達員工遭收買",
+      "link": "https://www.cna.com.tw/news/aopl/202612310091.aspx",
+      "publishedAt": 1798688862000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "法國考慮在烏克蘭領空攔截俄羅斯飛彈",
+      "link": "https://news.cnyes.com/news/id/6709852",
+      "publishedAt": 1798688489000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "美中稀土戰恐爆骨牌效應？獲美軍支持澳礦商示警：軍工民用製造都受創",
+      "link": "https://news.cnyes.com/news/id/6709798",
+      "publishedAt": 1798688403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "國際政經"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "美議員籲祖克柏撤換Meta AI主管Alexandr Wang 為爭議言論道歉",
+      "link": "https://news.cnyes.com/news/id/6710058",
+      "publishedAt": 1798687805000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "AI搶人大戰續燒！勞部調查職缺飆30萬個年增3.5萬 招募期拉長至3.2月",
+      "link": "https://news.cnyes.com/news/id/6710066",
+      "publishedAt": 1798687717000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台灣政經"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "台積電攜94家供應商聯合徵才 今年共錄取1002人",
+      "link": "https://www.cna.com.tw/news/afe/202612310057.aspx",
+      "publishedAt": 1798685430000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "2027三大變數襲來！政治干預、政府停擺與預算緊縮夾擊 美經濟數據還能信嗎？",
+      "link": "https://news.cnyes.com/news/id/6709890",
+      "publishedAt": 1798685403000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "AI攻擊威脅升溫 誠雲科技推自主研發PQC加密平台",
+      "link": "https://www.cna.com.tw/news/afe/202612310054.aspx",
+      "publishedAt": 1798685243000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "因應AI時代網路威脅 金總邀14金控成立資安論壇",
+      "link": "https://www.cna.com.tw/news/afe/202612310051.aspx",
+      "publishedAt": 1798685177000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "〈焦點股〉2026封關日 製藥三雄帶旺生技族群走揚",
+      "link": "https://news.cnyes.com/news/id/6710041",
+      "publishedAt": 1798684949000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "台股下跌逾500點失守39000點大關 上櫃指數率先翻紅",
+      "link": "https://www.cna.com.tw/news/afe/202612310049.aspx",
+      "publishedAt": 1798684933000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "沒一家能獨善其身！今年資安重訊飆破171件 董瑞斌召14金控組資安聯防國家隊",
+      "link": "https://news.cnyes.com/news/id/6710037",
+      "publishedAt": 1798684902000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "VIX跌破16 美股真的沒事了？3個訊號看懂為何1月可能再起波動",
+      "link": "https://news.cnyes.com/news/id/6709787",
+      "publishedAt": 1798684804000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "Palantir深化美國國防合作 2027五角大廈AI相關營收料翻倍",
+      "link": "https://news.cnyes.com/news/id/6709765",
+      "publishedAt": 1798684203000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798699902015
+    },
+    {
+      "headline": "中國製造業活動連三個月萎縮 2026以疲軟態勢收尾",
+      "link": "https://news.cnyes.com/news/id/6709316",
+      "publishedAt": 1798683938000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "大陸政經"
+      ],
+      "fetchedAt": 1798699902015
+    },
     {
       "headline": "台股主動式ETF風光不再！8檔績效全輸0050 投資人掀撤退潮",
       "link": "https://news.cnyes.com/news/id/6709610",
@@ -13,475 +439,27 @@
       "categories": [
         "ETF"
       ],
-      "fetchedAt": 1798684132919
+      "fetchedAt": 1798699902015
     },
     {
-      "headline": "鉅亨買幣速報 - USDC(USDC)24小時成交量超過16.84億美元，BETA(BETA)24小時漲幅達64%",
-      "link": "https://news.cnyes.com/news/id/6710024",
-      "publishedAt": 1798683320000,
-      "source": "鉅亨頭條",
+      "headline": "美餐飲業破產潮創新高 2026年至少790家餐廳聲請破產",
+      "link": "https://www.cna.com.tw/news/afe/202612310041.aspx",
+      "publishedAt": 1798683776000,
+      "source": "中央通訊社",
       "region": "INTL",
       "feedRegion": "INTL",
-      "categories": [
-        "虛擬貨幣盤中"
-      ],
-      "fetchedAt": 1798684132919
+      "categories": [],
+      "fetchedAt": 1798699902015
     },
     {
-      "headline": "AI助攻企金！一銀創公股之先 攜手穆迪導入生成式AI徵信",
-      "link": "https://news.cnyes.com/news/id/6709996",
-      "publishedAt": 1798683289000,
-      "source": "鉅亨頭條",
+      "headline": "長榮海運前3季賺逾3股本 年終獎金傳平均18個月",
+      "link": "https://www.cna.com.tw/news/afe/202612310038.aspx",
+      "publishedAt": 1798683649000,
+      "source": "中央通訊社",
       "region": "INTL",
       "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 連宇(2482)股價拉至漲停，漲停價15.15元，成交205張",
-      "link": "https://news.cnyes.com/news/id/6710021",
-      "publishedAt": 1798683164000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "還有職缺嗎？長榮給出年終獎金18個月 員工又被百萬獎金砸醒",
-      "link": "https://news.cnyes.com/news/id/6710019",
-      "publishedAt": 1798683145000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 通信網路類股表現強勁，漲幅2.28%，總成交額243.20億",
-      "link": "https://news.cnyes.com/news/id/6709998",
-      "publishedAt": 1798682662000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 海柏特(6884)股價拉至漲停，漲停價43.65元，成交1,010張",
-      "link": "https://news.cnyes.com/news/id/6709997",
-      "publishedAt": 1798682649000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "川普被告知：伊朗向古巴交付無人機 「海湖莊園」是潛在目標",
-      "link": "https://news.cnyes.com/news/id/6709836",
-      "publishedAt": 1798682379000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 智易(3596)股價拉至漲停，漲停價226.0元，成交5,735張",
-      "link": "https://news.cnyes.com/news/id/6709985",
-      "publishedAt": 1798682056000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 智邦(2345)股價拉至漲停，漲停價1875.0元，成交4,172張",
-      "link": "https://news.cnyes.com/news/id/6709983",
-      "publishedAt": 1798681966000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 油電燃氣類股表現疲軟，跌幅3.71%，總成交額1.95億",
-      "link": "https://news.cnyes.com/news/id/6709982",
-      "publishedAt": 1798681762000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 聰泰(5474)股價拉至漲停，漲停價174.5元，成交647張",
-      "link": "https://news.cnyes.com/news/id/6709981",
-      "publishedAt": 1798681715000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 安瑞-KY(3664)股價拉至漲停，漲停價10.05元，成交341張",
-      "link": "https://news.cnyes.com/news/id/6709980",
-      "publishedAt": 1798681505000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 宸曜(6922)股價拉至漲停，漲停價261.0元，成交455張",
-      "link": "https://news.cnyes.com/news/id/6709976",
-      "publishedAt": 1798681273000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "2027年市場會有哪些意外？投顧看好非美股市報酬逾20% AI贏家恐換人",
-      "link": "https://news.cnyes.com/news/id/6709796",
-      "publishedAt": 1798681213000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 宏益(1452)股價拉至漲停，漲停價12.1元，成交2,536張",
-      "link": "https://news.cnyes.com/news/id/6709973",
-      "publishedAt": 1798681129000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 泰碩(3338)股價拉至漲停，漲停價43.8元，成交203張",
-      "link": "https://news.cnyes.com/news/id/6709972",
-      "publishedAt": 1798681110000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 築間(7723)股價拉至漲停，漲停價18.45元，成交372張",
-      "link": "https://news.cnyes.com/news/id/6709971",
-      "publishedAt": 1798681107000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 中華資安(7765)股價拉至漲停，漲停價854.0元，成交1,248張",
-      "link": "https://news.cnyes.com/news/id/6709970",
-      "publishedAt": 1798681087000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "〈焦點股〉智邦美國出口管制警報解除 股價跳空大漲重返1800元",
-      "link": "https://news.cnyes.com/news/id/6709967",
-      "publishedAt": 1798681060000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 藍新資訊(6938)股價拉至漲停，漲停價128.0元，成交678張",
-      "link": "https://news.cnyes.com/news/id/6709969",
-      "publishedAt": 1798681016000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 友勁(6142)股價拉至漲停，漲停價10.05元，成交1,733張",
-      "link": "https://news.cnyes.com/news/id/6709968",
-      "publishedAt": 1798680989000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 直得(1597)股價拉至漲停，漲停價141.5元，成交4,011張",
-      "link": "https://news.cnyes.com/news/id/6709966",
-      "publishedAt": 1798680865000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 全球傳動(4540)股價拉至漲停，漲停價81.1元，成交14,838張",
-      "link": "https://news.cnyes.com/news/id/6709965",
-      "publishedAt": 1798680862000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 威聯通(7805)股價拉至漲停，漲停價513.0元，成交221張",
-      "link": "https://news.cnyes.com/news/id/6709964",
-      "publishedAt": 1798680782000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 威強電(3022)股價拉至漲停，漲停價111.0元，成交5,402張",
-      "link": "https://news.cnyes.com/news/id/6709963",
-      "publishedAt": 1798680743000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "陽明看2027年市況保守偏中庸 塞港和汰舊二個理由可緩和供給壓力",
-      "link": "https://news.cnyes.com/news/id/6709944",
-      "publishedAt": 1798680586000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 盟立(2464)股價拉至漲停，漲停價223.5元，成交30,637張",
-      "link": "https://news.cnyes.com/news/id/6709946",
-      "publishedAt": 1798680566000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 和大(1536)股價拉至漲停，漲停價51.3元，成交8,708張",
-      "link": "https://news.cnyes.com/news/id/6709945",
-      "publishedAt": 1798680285000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 慶騰(4534)股價拉至漲停，漲停價32.2元，成交458張",
-      "link": "https://news.cnyes.com/news/id/6709943",
-      "publishedAt": 1798680213000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 凌華(6166)股價拉至漲停，漲停價151.0元，成交3,816張",
-      "link": "https://news.cnyes.com/news/id/6709941",
-      "publishedAt": 1798680100000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 鋼鐵股價指數類股表現疲軟，跌幅3.39%，總成交額0.20億",
-      "link": "https://news.cnyes.com/news/id/6709939",
-      "publishedAt": 1798679961000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 倉和(6538)股價拉至漲停，漲停價207.0元，成交3,118張",
-      "link": "https://news.cnyes.com/news/id/6709938",
-      "publishedAt": 1798679903000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 環球晶(6488)股價拉至漲停，漲停價628.0元，成交7,958張",
-      "link": "https://news.cnyes.com/news/id/6709937",
-      "publishedAt": 1798679874000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "古巴局勢牽動加勒比兩大航道！全球近三成LNG出貨來自墨西哥灣 歐亞買家恐多付運費",
-      "link": "https://news.cnyes.com/news/id/6709829",
-      "publishedAt": 1798679839000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "國際政經"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 同方友友-DR(911868)股價拉至漲停，漲停價0.92元，成交429張",
-      "link": "https://news.cnyes.com/news/id/6709936",
-      "publishedAt": 1798679734000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 精誠金融(7819)股價拉至漲停，漲停價72.0元，成交388張",
-      "link": "https://news.cnyes.com/news/id/6709933",
-      "publishedAt": 1798679540000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "長江存儲機會來了？三星SK海力士2027年NAND投資轉向製程升級 固態硬碟更便宜？",
-      "link": "https://news.cnyes.com/news/id/6709877",
-      "publishedAt": 1798679463000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "歐亞股"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 閎暉(3311)股價拉至漲停，漲停價44.05元，成交2,839張",
-      "link": "https://news.cnyes.com/news/id/6709928",
-      "publishedAt": 1798679375000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
-    },
-    {
-      "headline": "盤中速報 - 精誠(6214)股價拉至漲停，漲停價260.5元，成交3,034張",
-      "link": "https://news.cnyes.com/news/id/6709926",
-      "publishedAt": 1798679295000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股盤中"
-      ],
-      "fetchedAt": 1798684132919
+      "categories": [],
+      "fetchedAt": 1798699902015
     }
   ],
   "failedSources": [],
