@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01T08:03:28.021687+00:00",
-  "generatedAt": "2027-01-01T08:03:28.021687+00:00",
+  "timestamp": "2027-01-01T16:35:16.114357+00:00",
+  "generatedAt": "2027-01-01T16:35:16.114357+00:00",
   "calendar": {
     "schemaVersion": 1,
-    "date": "2027-01-01",
-    "attemptedAt": 1798790606418,
+    "date": "2027-01-02",
+    "attemptedAt": 1798821314753,
     "annual": {
       "year": 2027,
       "closed": [
@@ -124,12 +124,12 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1798790606418,
+        "checkedAt": 1798821314753,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1798790606418,
+        "checkedAt": 1798821314753,
         "error": null
       },
       "futures": {
@@ -141,7 +141,7 @@
     "preload": {
       "year": 2028,
       "status": "unavailable",
-      "attemptedAt": 1798790606418,
+      "attemptedAt": 1798821314753,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json",
       "error": "Official calendar year/shape mismatch"
     }
