@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T17:18:19.800Z",
-  "expiresAt": "2027-01-01T18:03:19.800Z",
+  "checkedAt": "2027-01-01T17:46:19.370Z",
+  "expiresAt": "2027-01-01T18:31:19.370Z",
   "status": "warning",
   "scope": {
     "quotes": [
@@ -60,7 +60,7 @@
       "id": "calendar:futures",
       "status": "warning",
       "message": "期交所公告查核結果與時間",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "id": "market:response",
@@ -979,7 +979,7 @@
       "status": "warning",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2027-01-04",
-      "occurrences": 2
+      "occurrences": 3
     },
     {
       "id": "news:feeds",
