@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "date": "2027-01-01",
-  "attemptedAt": 1798742173073,
+  "attemptedAt": 1798762683047,
   "annual": {
     "year": 2027,
     "closed": [
@@ -121,24 +121,24 @@
   "checks": {
     "annual": {
       "ok": true,
-      "checkedAt": 1798742173073,
+      "checkedAt": 1798762683047,
       "error": null
     },
     "notices": {
       "ok": true,
-      "checkedAt": 1798742173073,
+      "checkedAt": 1798762683047,
       "error": null
     },
     "futures": {
-      "ok": true,
+      "ok": false,
       "checkedAt": 1798742173073,
-      "error": null
+      "error": "Official source HTTP 403"
     }
   },
   "preload": {
     "year": 2028,
     "status": "unavailable",
-    "attemptedAt": 1798742173073,
+    "attemptedAt": 1798762683047,
     "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json",
     "error": "Official calendar year/shape mismatch"
   }

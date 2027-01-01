@@ -1,8 +1,218 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T18:36:32.443Z",
-  "checkedAt": 1798742192443,
+  "generatedAt": "2027-01-01T00:18:06.721Z",
+  "checkedAt": 1798762686721,
   "data": [
+    {
+      "headline": "台股2026封關寫六大紀錄 量價齊締新猷、外資提款創高、市值衝127兆元",
+      "link": "https://news.cnyes.com/news/id/6710847",
+      "publishedAt": 1798762206000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "台股新聞"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "美光連跌9個交易日 庫藏股買回利多熱度已快速消退",
+      "link": "https://news.cnyes.com/news/id/6710932",
+      "publishedAt": 1798758603000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "〈貴金屬盤後〉Fed升息預期發酵 金價2026年下挫17%創2013年來最慘、銀價崩40%",
+      "link": "https://news.cnyes.com/news/id/6710404",
+      "publishedAt": 1798758209000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "黃金"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "〈能源盤後〉傳川普擬再攻伊朗！布蘭特飆7%站上90美元 年漲48%創五年最大",
+      "link": "https://news.cnyes.com/news/id/6710405",
+      "publishedAt": 1798757322000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "能源"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "白宮：對加拿大汽車及零組件關稅將提高至35%",
+      "link": "https://www.cna.com.tw/news/aopl/202701010019.aspx",
+      "publishedAt": 1798756731000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
+      "link": "https://news.cnyes.com/news/id/6710487",
+      "publishedAt": 1798755109000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "資安業者也成駭客攻擊目標！Datadog傳遭入侵股價下挫",
+      "link": "https://news.cnyes.com/news/id/6710925",
+      "publishedAt": 1798755004000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "AI下一個戰場是CPU？SemiAnalysis看好超微2027年稱霸 力壓輝達、英特爾",
+      "link": "https://news.cnyes.com/news/id/6710858",
+      "publishedAt": 1798754404000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "美股封關日收黑 標普500全年漲幅收斂至6%",
+      "link": "https://www.cna.com.tw/news/afe/202701010018.aspx",
+      "publishedAt": 1798753908000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "美軍即將再轟伊朗？川普親回「尚未決定」",
+      "link": "https://news.cnyes.com/news/id/6710906",
+      "publishedAt": 1798753204000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "美伊戰爭推升油價 全年漲幅逾40%創2021年以來最大",
+      "link": "https://www.cna.com.tw/news/afe/202701010017.aspx",
+      "publishedAt": 1798752885000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "中國車連赴美設廠都不行！賓士、Volvo為何逃過一劫？看懂川普最新禁令5大重點",
+      "link": "https://news.cnyes.com/news/id/6710846",
+      "publishedAt": 1798752604000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - 恩金幣大跌10.02%，報0.019美元",
+      "link": "https://news.cnyes.com/news/id/6710917",
+      "publishedAt": 1798751121000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "iPhone快更新！駭客盯上3.5億支舊版iOS 不用點連結也可能中招",
+      "link": "https://news.cnyes.com/news/id/6710861",
+      "publishedAt": 1798750205000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "川普銅關稅讓誰笑、讓誰哭？美銅暴漲10% 2027年還有3大變數",
+      "link": "https://news.cnyes.com/news/id/6710801",
+      "publishedAt": 1798744659000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "輝達2027年新武器？專家看好自家免費AI模型叫板OpenAI、Anthropic",
+      "link": "https://news.cnyes.com/news/id/6710859",
+      "publishedAt": 1798743605000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "美股雷達"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - AMP大漲12.38%，報0美元",
+      "link": "https://news.cnyes.com/news/id/6710887",
+      "publishedAt": 1798742117000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "焦點速報 - 美元指數(DXY) 大漲0.4%，報107.428點",
+      "link": "https://news.cnyes.com/news/id/6710886",
+      "publishedAt": 1798741818000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "外匯盤中"
+      ],
+      "fetchedAt": 1798762686721
+    },
     {
       "headline": "川普封殺中國車15年！全球車廠誰是贏家、誰是輸家？一次看",
       "link": "https://news.cnyes.com/news/id/6710802",
@@ -13,7 +223,29 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "歐股收盤漲跌互見 告別2026震盪年",
+      "link": "https://www.cna.com.tw/news/afe/202701010010.aspx",
+      "publishedAt": 1798739007000,
+      "source": "中央通訊社",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "外匯速報 - 歐元/美元(EURUSD) 大跌0.47%，報1.0549元",
+      "link": "https://news.cnyes.com/news/id/6710860",
+      "publishedAt": 1798737020000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "外匯盤中"
+      ],
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "不准再拿人命下注！川普簽署《死亡賭注法》 預測市場禁押戰爭、暗殺",
@@ -25,19 +257,31 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "盤中速報 - 道瓊指數大跌1%，報49464.14點",
       "link": "https://news.cnyes.com/news/id/6710839",
       "publishedAt": 1798734157000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - 阿拉貢大跌8.02%，報0.1101美元",
+      "link": "https://news.cnyes.com/news/id/6710838",
+      "publishedAt": 1798734019000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "台北101跨年煙火迎2027 五大章節點亮夜空",
@@ -47,7 +291,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "美國安局再示警！AI威脅讓比特幣挨打 卻讓7檔資安股2026年翻倍",
@@ -59,7 +303,55 @@
       "categories": [
         "美股"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - Mina大漲18.08%，報0.04美元",
+      "link": "https://news.cnyes.com/news/id/6710835",
+      "publishedAt": 1798733120000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - Worldcoin大跌8.7%，報0.23美元",
+      "link": "https://news.cnyes.com/news/id/6710834",
+      "publishedAt": 1798733119000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - 恩金幣大漲35.73%，報0.021美元",
+      "link": "https://news.cnyes.com/news/id/6710833",
+      "publishedAt": 1798733119000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - 大零幣大漲8.24%，報1,025.7美元",
+      "link": "https://news.cnyes.com/news/id/6710832",
+      "publishedAt": 1798733118000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "AI五巨頭2月赴美國會作證！安全規範愈嚴 為何可能更有利科技巨頭？",
@@ -71,19 +363,31 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大漲5.04%，報8.24美元",
       "link": "https://news.cnyes.com/news/id/6710792",
       "publishedAt": 1798730517000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
         "美股盤中"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
+    },
+    {
+      "headline": "盤中速報 - Worldcoin大跌8.39%，報0.23美元",
+      "link": "https://news.cnyes.com/news/id/6710791",
+      "publishedAt": 1798730420000,
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
+      "categories": [
+        "虛擬貨幣盤中"
+      ],
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "明明是營利公司 裝什麼實驗室？馬斯克開砲：別再自稱研究員",
@@ -95,7 +399,7 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "美國股市2026年最後交易日 三大指數開盤走低",
@@ -105,7 +409,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "〈美股早盤〉伊朗戰火恐再起！油價、銅價大漲 美股封關日四大指數齊跌",
@@ -117,31 +421,31 @@
       "categories": [
         "美股雷達"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：來億-KY(6890-TW)EPS預估下修至10.53元，預估目標價為165元",
       "link": "https://news.cnyes.com/news/id/6710763",
       "publishedAt": 1798726304000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "鉅亨速報 - Factset 最新調查：創意(3443-TW)EPS預估上修至62.76元，預估目標價為9000元",
       "link": "https://news.cnyes.com/news/id/6710762",
       "publishedAt": 1798726302000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
+      "source": "鉅亨頭條",
+      "region": "INTL",
+      "feedRegion": "INTL",
       "categories": [
         "台股預估"
       ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "今彩539第115316期 頭獎1注中獎",
@@ -151,7 +455,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     },
     {
       "headline": "威力彩第115105期 頭獎槓龜",
@@ -161,301 +465,7 @@
       "region": "INTL",
       "feedRegion": "INTL",
       "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "美上周初領失業金微升至 18.8 萬人 仍近 57 年低點",
-      "link": "https://news.cnyes.com/news/id/6710674",
-      "publishedAt": 1798724597000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "AI搶走科技業工作？2026年職缺不減反增19% 硬體工程師需求翻倍",
-      "link": "https://news.cnyes.com/news/id/6710709",
-      "publishedAt": 1798724141000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "台股11月大跌壽險業連2月虧損 前11月獲利同期次高",
-      "link": "https://www.cna.com.tw/news/afe/202612310306.aspx",
-      "publishedAt": 1798723410000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "川普突襲課銅關稅！元旦起精煉銅徵15%、2028年翻倍 美銅一度狂飆11%",
-      "link": "https://news.cnyes.com/news/id/6710690",
-      "publishedAt": 1798723360000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "國研院研發無人艇載具下潛超過千米 為海洋研究締造新里程碑",
-      "link": "https://news.cnyes.com/news/id/6710711",
-      "publishedAt": 1798721892000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台灣政經"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "威力彩第115105期開獎",
-      "link": "https://www.cna.com.tw/news/ahel/202612310303.aspx",
-      "publishedAt": 1798721541000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
-      "link": "https://news.cnyes.com/news/id/6710708",
-      "publishedAt": 1798721350000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "美國經濟2027年面臨4大考驗！市場押注Fed連續升息 AI投資熱潮能撐多久？",
-      "link": "https://news.cnyes.com/news/id/6710688",
-      "publishedAt": 1798721234000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "今彩539第115316期開獎",
-      "link": "https://www.cna.com.tw/news/ahel/202612310302.aspx",
-      "publishedAt": 1798721059000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "CryptoQuant預測比特幣2027年走勢：三種情境最高上看9.9萬美元",
-      "link": "https://news.cnyes.com/news/id/6710588",
-      "publishedAt": 1798720804000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "幣圈"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：PETROLEO BRASI(PBR.A-US)EPS預估下修至4.77元，預估目標價為21.00元",
-      "link": "https://news.cnyes.com/news/id/6710687",
-      "publishedAt": 1798719333000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：Coinbase Global Inc - Class A(COIN-US)EPS預估上修至-0.22元，預估目標價為151.00元",
-      "link": "https://news.cnyes.com/news/id/6710686",
-      "publishedAt": 1798719331000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：Roblox公司RBLX-US的目標價調升至59元，幅度約4.42%",
-      "link": "https://news.cnyes.com/news/id/6710685",
-      "publishedAt": 1798719325000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：Transocean有限公司RIG-US的目標價調升至6.75元，幅度約3.85%",
-      "link": "https://news.cnyes.com/news/id/6710684",
-      "publishedAt": 1798719322000,
-      "source": "鉅亨美股",
-      "region": "US",
-      "feedRegion": "US",
-      "categories": [
-        "美股預估"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "鉅亨速報 - Factset 最新調查：和碩(4938-TW)EPS預估下修至5.75元，預估目標價為99元",
-      "link": "https://news.cnyes.com/news/id/6710675",
-      "publishedAt": 1798719075000,
-      "source": "鉅亨台股",
-      "region": "TW",
-      "feedRegion": "TW",
-      "categories": [
-        "台股預估"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "美元強勢壓頂 英鎊迎2022年以來最慘淡年度表現",
-      "link": "https://news.cnyes.com/news/id/6710575",
-      "publishedAt": 1798719005000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "外匯"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "17家券商前10月增資744億元 歷年同期新高",
-      "link": "https://www.cna.com.tw/news/afe/202612310293.aspx",
-      "publishedAt": 1798718939000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "演算法非言論保障！美聯邦法官裁定加州保護青少年新法如期生效",
-      "link": "https://news.cnyes.com/news/id/6710522",
-      "publishedAt": 1798717203000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "美股雷達"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "智邦獲確認不適用美出口管制 感謝台美協助釐清",
-      "link": "https://www.cna.com.tw/news/afe/202612310287.aspx",
-      "publishedAt": 1798716886000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "台股封關全年大漲34% 金管會2027年推3項新制",
-      "link": "https://www.cna.com.tw/news/afe/202612310286.aspx",
-      "publishedAt": 1798716824000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "〈2026封關〉南亞受惠AI電子材料需求強勁 年漲2倍為傳產表現最佳",
-      "link": "https://news.cnyes.com/news/id/6710629",
-      "publishedAt": 1798716707000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "2027年先看這篇！0至18歲月領5千 首周身分證尾數分流懶人包",
-      "link": "https://news.cnyes.com/news/id/6710628",
-      "publishedAt": 1798716541000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台灣政經"
-      ],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "櫃買全年漲9.4% 成交值翻倍衝破51兆寫新高",
-      "link": "https://www.cna.com.tw/news/afe/202612310283.aspx",
-      "publishedAt": 1798716337000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "林榮錦更一審獲判無罪 東洋將請求檢方上訴",
-      "link": "https://www.cna.com.tw/news/afe/202612310280.aspx",
-      "publishedAt": 1798715851000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "個資外洩頻傳 金管會：聯徵擬增註記民眾可要求金融機構加強查核",
-      "link": "https://www.cna.com.tw/news/afe/202612310278.aspx",
-      "publishedAt": 1798715486000,
-      "source": "中央通訊社",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [],
-      "fetchedAt": 1798742192443
-    },
-    {
-      "headline": "〈2026封關〉AI滑軌雙雄獲利大增 川湖年漲65.3%一度登股后",
-      "link": "https://news.cnyes.com/news/id/6710401",
-      "publishedAt": 1798715404000,
-      "source": "鉅亨頭條",
-      "region": "INTL",
-      "feedRegion": "INTL",
-      "categories": [
-        "台股新聞"
-      ],
-      "fetchedAt": 1798742192443
+      "fetchedAt": 1798762686721
     }
   ],
   "failedSources": [],

@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-31T18:36:15.041123+00:00",
-  "generatedAt": "2026-12-31T18:36:15.041123+00:00",
+  "timestamp": "2027-01-01T00:18:04.936660+00:00",
+  "generatedAt": "2027-01-01T00:18:04.936660+00:00",
   "calendar": {
     "schemaVersion": 1,
     "date": "2027-01-01",
-    "attemptedAt": 1798742173073,
+    "attemptedAt": 1798762683047,
     "annual": {
       "year": 2027,
       "closed": [
@@ -124,24 +124,24 @@
     "checks": {
       "annual": {
         "ok": true,
-        "checkedAt": 1798742173073,
+        "checkedAt": 1798762683047,
         "error": null
       },
       "notices": {
         "ok": true,
-        "checkedAt": 1798742173073,
+        "checkedAt": 1798762683047,
         "error": null
       },
       "futures": {
-        "ok": true,
+        "ok": false,
         "checkedAt": 1798742173073,
-        "error": null
+        "error": "Official source HTTP 403"
       }
     },
     "preload": {
       "year": 2028,
       "status": "unavailable",
-      "attemptedAt": 1798742173073,
+      "attemptedAt": 1798762683047,
       "source": "https://www.twse.com.tw/holidaySchedule/holidaySchedule?response=json",
       "error": "Official calendar year/shape mismatch"
     }
@@ -179,10 +179,10 @@
       "name": "S&P 500",
       "region": "US",
       "currency": "$",
-      "price": 7242.21,
-      "change": -89.23,
-      "changePct": -1.22,
-      "asOf": "2026-12-31T18:36:14+00:00",
+      "price": 7265.61,
+      "change": -65.83,
+      "changePct": -0.9,
+      "asOf": "2026-12-31T21:30:26+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -192,10 +192,10 @@
       "name": "NASDAQ",
       "region": "US",
       "currency": "$",
-      "price": 24382.238,
-      "change": -347.58,
-      "changePct": -1.41,
-      "asOf": "2026-12-31T18:36:14+00:00",
+      "price": 24493.168,
+      "change": -236.65,
+      "changePct": -0.96,
+      "asOf": "2026-12-31T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     },
@@ -205,10 +205,10 @@
       "name": "費城半導體 SOX",
       "region": "US",
       "currency": "$",
-      "price": 9305.006,
-      "change": -186.34,
-      "changePct": -1.96,
-      "asOf": "2026-12-31T18:36:11+00:00",
+      "price": 9339.921,
+      "change": -151.43,
+      "changePct": -1.6,
+      "asOf": "2026-12-31T22:15:59+00:00",
       "source": "Yahoo Finance",
       "priceType": "trade"
     }
