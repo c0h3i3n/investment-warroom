@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02T03:19:59.967Z",
-  "expiresAt": "2027-01-02T04:04:59.967Z",
-  "status": "warning",
+  "checkedAt": "2027-01-02T10:12:42.414Z",
+  "expiresAt": "2027-01-02T10:57:42.414Z",
+  "status": "pending",
   "scope": {
     "quotes": [
       "0050.TW",
@@ -42,8 +42,8 @@
   "counts": {
     "pass": 187,
     "skip": 0,
-    "pending": 0,
-    "warning": 2
+    "pending": 2,
+    "warning": 0
   },
   "checks": [
     {
@@ -58,9 +58,9 @@
     },
     {
       "id": "calendar:futures",
-      "status": "warning",
+      "status": "pending",
       "message": "期交所公告查核結果與時間",
-      "occurrences": 4
+      "occurrences": 1
     },
     {
       "id": "market:response",
@@ -976,10 +976,10 @@
     },
     {
       "id": "night:tx",
-      "status": "warning",
+      "status": "pending",
       "message": "夜盤交易日、報價時間或漲跌待確認",
       "session": "2027-01-04",
-      "occurrences": 4
+      "occurrences": 1
     },
     {
       "id": "news:feeds",
